@@ -17,7 +17,7 @@
   <meta property="og:image" content="Files/Profile.png">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="styles/styles.css?v=1.4">
+  <link rel="stylesheet" href="styles/styles.css?v=1.5">
   <link rel="icon" type="image/png" href="Files/Profile.png">
 
   <!-- Early Theme Init Script (Zero-Flicker) -->
@@ -35,6 +35,8 @@
 </head>
 
 <body>
+
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
 
   <!-- ==========================================================================
        SITE PRIMARY NAVIGATION BAR (STICKY WITH THEME TOGGLE)
@@ -89,6 +91,7 @@
        ========================================================================== -->
   <header class="hero-cover" id="hero">
     <div class="hero-interactive-spotlight" id="heroSpotlight"></div>
+    <canvas id="heroConstellationCanvas" aria-hidden="true"></canvas>
 
     <div class="hero-inner-container">
 
@@ -96,16 +99,27 @@
       <div class="hero-body">
         <div class="hero-titles">
           <div class="hero-role-meta">
-            MITS Gwalior · B.TECH Electronics & Telecommunication Engineering
+            MITS Gwalior · B.Tech Electronics &amp; Telecommunication Engineering
           </div>
 
           <h1 class="hero-giant-heading">
-            Medhavi Agrawal - <span class="hero-headline-role" id="decryptedHeroTitle">Data &amp; BI Engineer.</span>
+            Medhavi Agrawal — <span class="hero-headline-role" id="decryptedHeroTitle">Data &amp; BI Engineer.</span>
           </h1>
 
           <p class="hero-subheadline">
             Building sub-second Power BI architectures, spatial intelligence systems, and predictive pipelines. Institute Rank 1 (9.84 CGPA) &amp; KSP Datathon Finalist.
           </p>
+
+          <div class="hero-cta-row">
+            <a href="#featured" class="corner-btn corner-btn-fill">
+              <span class="c-mark c-tl"></span><span class="c-mark c-tr"></span>
+              <span class="c-mark c-bl"></span><span class="c-mark c-br"></span>
+              EXPLORE WORK ↓
+            </a>
+            <a href="#contact" class="btn-card-link" style="padding: 12px 18px;">
+              GET IN TOUCH →
+            </a>
+          </div>
         </div>
 
         <!-- Right Column: Atmospheric Portrait Frame with 3D Parallax & Magnetic Badges -->
@@ -170,7 +184,7 @@
         <div class="about-intro-grid">
           <p class="about-bio-text">
             I am <strong>Medhavi Agrawal</strong> — Data Analyst, BI Developer, and Department Rank 1 Scholar in
-            Electronics &amp; Telecommunication at MITS Gwalior (9.84 CGPA). Top 30 Finalist in Karnataka State Police
+            Electronics &amp; Telecommunication at MITS Gwalior (9.84 CGPA). Rank 29 Finalist in Karnataka State Police
             Datathon 2026, Eastman PowerUp Scholar (Top 0.3% Nationwide), and Reliance Foundation Scholar. I design
             end-to-end telemetry platforms that turn messy datasets into high-conviction decisions.
           </p>
@@ -316,6 +330,7 @@
             <div class="featured-img-stage"
               onclick="openImageLightbox('Files/Project Img/ksp-dashboard.png', 'Karnataka State Police Crime Intelligence Platform — Spatial AI &amp; DAX')">
               <img src="Files/Project Img/ksp-dashboard.png" alt="KSP Crime Intelligence Platform" loading="lazy">
+              <span class="stage-zoom-badge">INSPECT FULLSCREEN ⤢</span>
             </div>
 
             <div class="featured-split-content">
@@ -354,6 +369,15 @@
                       <span class="metric-tag">Zoho Catalyst</span>
                       <span class="metric-tag">React Frontend</span>
                       <span class="metric-tag">PostGIS</span>
+                    </div>
+                    <div class="pipeline-blueprint" aria-label="KSP Data Pipeline">
+                      <span class="pipe-node">FIR Logs</span>
+                      <span class="pipe-arrow">→</span>
+                      <span class="pipe-node">Spatial AI</span>
+                      <span class="pipe-arrow">→</span>
+                      <span class="pipe-node highlight">Kannada / EN AI</span>
+                      <span class="pipe-arrow">→</span>
+                      <span class="pipe-node">Officer Brief</span>
                     </div>
                   </div>
                 </div>
@@ -409,6 +433,7 @@
                 <div class="featured-img-stage"
                   onclick="openImageLightbox('Files/Project Img/Dashboard.jpg', 'Smart Gullak — AI-Powered Personal Finance Assistant &amp; ESP32 RFID 2FA')">
                   <img src="Files/Project Img/Dashboard.jpg" alt="Smart Gullak Personal Finance Dashboard" loading="lazy">
+                  <span class="stage-zoom-badge">INSPECT ⤢</span>
                 </div>
               </div>
 
@@ -477,19 +502,26 @@
                   onclick="openImageLightbox('Files/Project Img/Road Accidents.png', 'National Highway Accident Severity Forensics — Power BI &amp; RandomForest')">
                   <img src="Files/Project Img/Road Accidents.png" alt="Highway Accident Severity Forensics"
                     loading="lazy">
+                  <span class="stage-zoom-badge">INSPECT ⤢</span>
                 </div>
               </div>
 
               <div class="dossier-tab-content" id="accidents-tab-schema">
                 <div class="dossier-panel-box">
                   <h4 class="dossier-panel-heading">Relational Star Schema &amp; VertiPaq</h4>
-                  <p class="dossier-panel-copy" style="margin-bottom: 12px;">
-                    Modeled 1.4M+ incident rows using strict 1:N surrogate dimensions (Weather, RoadType, Vehicle,
-                    Location) isolating Fact_Accident for sub-second slicing.
+                  <p class="dossier-panel-copy" style="margin-bottom: 10px;">
+                    Modeled 1.4M+ incident rows using strict 1:N surrogate dimensions isolating Fact_Accident for sub-second slicing.
                   </p>
-                  <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                    <span class="metric-tag">1.4M+ Rows</span>
-                    <span class="metric-tag">Star Schema</span>
+                  <div class="schema-diagram" aria-label="Star Schema Relational Diagram">
+                    <div class="schema-dim-col">
+                      <div class="schema-box">Dim_Weather</div>
+                      <div class="schema-box">Dim_RoadType</div>
+                    </div>
+                    <div class="schema-fact">Fact_Accident<br><span style="font-weight:400;font-size:0.56rem;">1:N Isolated</span></div>
+                    <div class="schema-dim-col">
+                      <div class="schema-box">Dim_Vehicle</div>
+                      <div class="schema-box">Dim_Location</div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1558,6 +1590,105 @@
       row.classList.add('reveal-row');
       revealObs.observe(row);
     });
+
+    // Scroll Progress Bar & Navbar Scroll-Spy
+    const scrollProgressEl = document.getElementById('scrollProgressBar');
+    window.addEventListener('scroll', () => {
+      if (!scrollProgressEl) return;
+      const docMax = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docMax > 0 ? (window.scrollY / docMax) * 100 : 0;
+      scrollProgressEl.style.width = `${pct}%`;
+    }, { passive: true });
+
+    const navAnchors = document.querySelectorAll('#siteNavLinks a[href^="#"]');
+    const spySections = Array.from(navAnchors).map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const spyObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === `#${id}`));
+        }
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    spySections.forEach(sec => spyObserver.observe(sec));
+
+    // Ambient Hero Spatial Constellation Canvas
+    (function initHeroCanvas() {
+      const canvas = document.getElementById('heroConstellationCanvas');
+      const hero = document.getElementById('hero');
+      if (!canvas || !hero) return;
+      const ctx = canvas.getContext('2d');
+      let w, h, nodes = [];
+      let mouse = { x: -999, y: -999 };
+
+      function resize() {
+        w = canvas.width = hero.offsetWidth;
+        h = canvas.height = hero.offsetHeight;
+        const count = Math.min(44, Math.floor((w * h) / 25000));
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - 0.5) * 0.32,
+          vy: (Math.random() - 0.5) * 0.32,
+          r: Math.random() * 1.4 + 0.8
+        }));
+      }
+
+      hero.addEventListener('mousemove', e => {
+        const rect = hero.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+      });
+      hero.addEventListener('mouseleave', () => { mouse.x = -999; mouse.y = -999; });
+      window.addEventListener('resize', resize);
+      resize();
+
+      function tick() {
+        ctx.clearRect(0, 0, w, h);
+        const isLight = document.body.classList.contains('light-theme');
+        const dotColor = isLight ? 'rgba(10, 10, 10, 0.18)' : 'rgba(255, 255, 255, 0.18)';
+        const linkColor = isLight ? 'rgba(10, 10, 10, 0.055)' : 'rgba(255, 255, 255, 0.045)';
+        const emberLink = 'rgba(255, 90, 0, 0.28)';
+
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          n.x += n.vx;
+          n.y += n.vy;
+          if (n.x < 0 || n.x > w) n.vx *= -1;
+          if (n.y < 0 || n.y > h) n.vy *= -1;
+
+          ctx.fillStyle = dotColor;
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+          ctx.fill();
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const m = nodes[j];
+            const dist = Math.hypot(n.x - m.x, n.y - m.y);
+            if (dist < 130) {
+              ctx.strokeStyle = linkColor;
+              ctx.lineWidth = 1;
+              ctx.beginPath();
+              ctx.moveTo(n.x, n.y);
+              ctx.lineTo(m.x, m.y);
+              ctx.stroke();
+            }
+          }
+
+          const mDist = Math.hypot(n.x - mouse.x, n.y - mouse.y);
+          if (mDist < 165) {
+            ctx.strokeStyle = emberLink;
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(n.x, n.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.stroke();
+          }
+        }
+        requestAnimationFrame(tick);
+      }
+      tick();
+    })();
 
     // 10. Decrypted Text Trigger on Page Ready
     window.addEventListener('DOMContentLoaded', () => {
