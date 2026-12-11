@@ -17,7 +17,7 @@
   <meta property="og:image" content="Files/img.png">
 
   <!-- Stylesheet & Favicon -->
-  <link rel="stylesheet" href="styles/styles.css?v=4.4">
+  <link rel="stylesheet" href="styles/styles.css?v=4.6">
   <link rel="icon" type="image/svg+xml" href="Files/Icons/favicon.svg">
 
   <!-- Zero-Flicker Theme Init (Light Default matching editorial specification) -->
@@ -544,6 +544,23 @@
               <span class="archive-row-trigger">→</span>
             </div>
 
+            <div class="archive-row" data-key="water" data-category="hardware" tabindex="0" role="button"
+              onmouseenter="previewArchiveProject('water', this)" onfocus="previewArchiveProject('water', this)"
+              onclick="openProjectModal('water')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">Water Quality Monitoring System (Rural Communities)</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">Arduino UNO</span>
+                    <span class="mono-tag-pill">Sensors</span>
+                    <span class="mono-tag-pill">16x2 LCD</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">Demo Video &amp; Report included · Real-time pH, turbidity &amp; TDS sensor telemetry.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
+            </div>
+
             <div class="archive-row" data-key="india-election" data-category="dashboards" tabindex="0"
               role="button" onmouseenter="previewArchiveProject('india-election', this)"
               onfocus="previewArchiveProject('india-election', this)" onclick="openProjectModal('india-election')">
@@ -625,23 +642,6 @@
               <span class="archive-row-trigger">→</span>
             </div>
 
-            <div class="archive-row" data-key="water" data-category="hardware" tabindex="0" role="button"
-              onmouseenter="previewArchiveProject('water', this)" onfocus="previewArchiveProject('water', this)"
-              onclick="openProjectModal('water')">
-              <div>
-                <div class="archive-row-top">
-                  <span class="archive-row-title">Water Quality Monitoring System (Rural Communities)</span>
-                  <div class="archive-row-tags">
-                    <span class="mono-tag-pill">Arduino UNO</span>
-                    <span class="mono-tag-pill">Sensors</span>
-                    <span class="mono-tag-pill">16x2 LCD</span>
-                  </div>
-                </div>
-                <p class="archive-row-summary">Demo Video &amp; Report included · Real-time pH, turbidity &amp; TDS sensor telemetry.</p>
-              </div>
-              <span class="archive-row-trigger">→</span>
-            </div>
-
             <div class="archive-row" data-key="roff" data-category="hardware" tabindex="0" role="button"
               onmouseenter="previewArchiveProject('roff', this)" onfocus="previewArchiveProject('roff', this)"
               onclick="openProjectModal('roff')">
@@ -656,6 +656,13 @@
                 <p class="archive-row-summary">NCSC 2020 · State Rank 5 · Exhaust carbon particulate capture &amp; ink synthesis.</p>
               </div>
               <span class="archive-row-trigger">→</span>
+            </div>
+
+            <div class="archive-expand-bar" id="archiveExpandBar">
+              <button type="button" class="honors-expand-btn" id="archiveExpandBtn" aria-expanded="false"
+                onclick="toggleArchiveExpand()">
+                View All 11 Projects (+6 More) ↓
+              </button>
             </div>
           </div>
 
@@ -1011,6 +1018,13 @@
             <div class="honor-org">StudentMitra</div>
             <span class="honor-pill emerald">1st Place</span>
           </div>
+
+          <div class="honors-expand-bar" id="honorsExpandBar">
+            <button type="button" class="honors-expand-btn" id="honorsExpandBtn" aria-expanded="false"
+              onclick="toggleHonorsExpand()">
+              View All 17 Honors (+11 More) ↓
+            </button>
+          </div>
         </div>
 
         <!-- Credential Subsection -->
@@ -1341,15 +1355,52 @@
       });
     });
 
-    // 3. Honors Category Filter
+    // 3. Honors Category Filter & Compress/Expand Toggle
+    const HONORS_PREVIEW_COUNT = 6;
+    let honorsExpanded = false;
+    let activeHonorsCategory = 'all';
+
+    function renderHonorsLedger() {
+      const rows = Array.from(document.querySelectorAll('#honors .honor-row'));
+      const expandBar = document.getElementById('honorsExpandBar');
+      const expandBtn = document.getElementById('honorsExpandBtn');
+
+      if (activeHonorsCategory === 'all') {
+        rows.forEach((row, idx) => {
+          const show = honorsExpanded || idx < HONORS_PREVIEW_COUNT;
+          row.classList.toggle('is-hidden', !show);
+        });
+        if (expandBar && expandBtn) {
+          const hasOverflow = rows.length > HONORS_PREVIEW_COUNT;
+          expandBar.style.display = hasOverflow ? 'block' : 'none';
+          const hiddenCount = Math.max(0, rows.length - HONORS_PREVIEW_COUNT);
+          expandBtn.textContent = honorsExpanded
+            ? 'Show Fewer Honors ↑'
+            : `View All ${rows.length} Honors (+${hiddenCount} More) ↓`;
+          expandBtn.setAttribute('aria-expanded', honorsExpanded ? 'true' : 'false');
+        }
+      } else {
+        rows.forEach(row => {
+          const show = row.dataset.category === activeHonorsCategory;
+          row.classList.toggle('is-hidden', !show);
+        });
+        if (expandBar) expandBar.style.display = 'none';
+      }
+    }
+
     function filterHonors(category, btn) {
+      activeHonorsCategory = category;
       document.querySelectorAll('.honors-filter-bar .filter-pill-btn').forEach(b => b.classList.remove('active'));
       if (btn) btn.classList.add('active');
-      document.querySelectorAll('#honors .honor-row').forEach(row => {
-        const show = category === 'all' || row.dataset.category === category;
-        row.classList.toggle('is-hidden', !show);
-      });
+      renderHonorsLedger();
     }
+
+    function toggleHonorsExpand() {
+      honorsExpanded = !honorsExpanded;
+      renderHonorsLedger();
+    }
+
+    renderHonorsLedger();
 
     // 4. FAQ Accordion Toggles (+ / −)
     function toggleFaqCard(triggerBtn) {
@@ -1769,17 +1820,25 @@
       }
     }
 
-    function filterArchive(category, btn) {
-      document.querySelectorAll('.archive-filter-bar .filter-pill-btn').forEach(b => b.classList.remove('active'));
-      if (btn) btn.classList.add('active');
+    const ARCHIVE_PREVIEW_COUNT = 5;
+    let archiveExpanded = false;
+    let activeArchiveCategory = 'all';
 
+    function renderArchiveList() {
       const rows = Array.from(document.querySelectorAll('#archiveListCol .archive-row'));
+      const expandBar = document.getElementById('archiveExpandBar');
+      const expandBtn = document.getElementById('archiveExpandBtn');
       let firstVisible = null;
       let activeStillVisible = false;
 
-      rows.forEach(row => {
+      rows.forEach((row, idx) => {
         const cats = (row.dataset.category || '').split(/\s+/);
-        const show = category === 'all' || cats.includes(category);
+        let show = false;
+        if (activeArchiveCategory === 'all') {
+          show = archiveExpanded || idx < ARCHIVE_PREVIEW_COUNT;
+        } else {
+          show = cats.includes(activeArchiveCategory);
+        }
         row.classList.toggle('is-hidden', !show);
         if (show) {
           if (!firstVisible) firstVisible = row;
@@ -1787,10 +1846,37 @@
         }
       });
 
+      if (expandBar && expandBtn) {
+        if (activeArchiveCategory === 'all' && rows.length > ARCHIVE_PREVIEW_COUNT) {
+          expandBar.style.display = 'block';
+          const hiddenCount = Math.max(0, rows.length - ARCHIVE_PREVIEW_COUNT);
+          expandBtn.textContent = archiveExpanded
+            ? 'Show Fewer Projects ↑'
+            : `View All ${rows.length} Projects (+${hiddenCount} More) ↓`;
+          expandBtn.setAttribute('aria-expanded', archiveExpanded ? 'true' : 'false');
+        } else {
+          expandBar.style.display = 'none';
+        }
+      }
+
       if (!activeStillVisible && firstVisible) {
         previewArchiveProject(firstVisible.dataset.key, firstVisible);
       }
     }
+
+    function filterArchive(category, btn) {
+      activeArchiveCategory = category;
+      document.querySelectorAll('.archive-filter-bar .filter-pill-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      renderArchiveList();
+    }
+
+    function toggleArchiveExpand() {
+      archiveExpanded = !archiveExpanded;
+      renderArchiveList();
+    }
+
+    renderArchiveList();
 
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape') closeProjectModal();
