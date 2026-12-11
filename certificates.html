@@ -7,19 +7,19 @@
     <title>Certificates | Medhavi Agrawal — Data Analyst</title>
     <script>
         (function () {
-            const savedTheme = localStorage.getItem('theme') || localStorage.getItem('portfolio-theme') || 'dark';
+            const savedTheme = localStorage.getItem('theme') || localStorage.getItem('portfolio-theme') || 'light';
             document.documentElement.setAttribute('data-theme', savedTheme);
             if (savedTheme === 'light') {
                 document.documentElement.classList.add('light-theme');
             }
         })();
     </script>
-    <link rel="stylesheet" href="styles/styles.css?v=1.5">
+    <link rel="stylesheet" href="styles/styles.css?v=2.0">
     <link rel="icon" href="Files/Icons/Certificate icon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
 </head>
 <style>
@@ -124,9 +124,9 @@
     .certificate-card {
         background: var(--bg-surface);
         border: 1px solid var(--border-rule);
-        border-radius: 12px;
+        border-radius: 14px;
         overflow: hidden;
-        transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+        transition: transform 0.2s ease, border-color 0.2s ease;
         cursor: pointer;
         display: flex;
         flex-direction: column;
@@ -135,9 +135,8 @@
 
     .certificate-card:hover,
     .certificate-card:focus-visible {
-        transform: translateY(-4px);
+        transform: translateY(-2px);
         border-color: var(--accent-coral);
-        box-shadow: 0 16px 32px -8px rgba(0, 0, 0, 0.35);
         outline: none;
     }
 
@@ -193,7 +192,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+        border: 1px solid var(--border-rule);
     }
 
     /* Lightbox Modal */
@@ -230,9 +229,8 @@
         max-width: 100%;
         max-height: 82vh;
         object-fit: contain;
-        border-radius: 12px;
+        border-radius: 14px;
         border: 1px solid var(--border-rule-strong);
-        box-shadow: 0 24px 48px rgba(0, 0, 0, 0.6);
     }
 
     .modal-caption {
@@ -354,7 +352,7 @@
 
     <section id="certificates1" class="cert-page-section">
         <div class="cert-header-block">
-            <span class="section-annotation">CREDENTIAL VERIFICATION // DOSSIER</span>
+            <span class="section-annotation">CREDENTIAL VERIFICATION · DOSSIER</span>
             <h1 class="page-title">CERTIFICATES</h1>
             <p class="page-subtitle">Curated credentials highlighting expertise across Data Analytics, Hackathons, and
                 Technical Engineering</p>
@@ -1138,19 +1136,6 @@
 
 
     <script>
-        // Back to top button logic
-        const backToTopButton = document.getElementById('backToTop');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 500) {
-                backToTopButton.classList.add('visible');
-            } else {
-                backToTopButton.classList.remove('visible');
-            }
-        });
-        backToTopButton.addEventListener('click', () => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-
         // Lightbox modal logic
         const modal = document.getElementById('certificateModal');
         const modalImg = document.getElementById('modalImg');
@@ -1207,17 +1192,21 @@
         const themeToggleBtn = document.getElementById("themeToggle");
         function setTheme(theme) {
             document.documentElement.setAttribute("data-theme", theme);
-            localStorage.setItem("theme", theme);
-        }
-
-        // Theme toggle & persistence logic
-        const themeToggleBtn = document.getElementById("themeToggle");
-        function setTheme(theme) {
-            document.documentElement.setAttribute("data-theme", theme);
             document.documentElement.classList.toggle("light-theme", theme === "light");
             document.body.classList.toggle("light-theme", theme === "light");
             localStorage.setItem("theme", theme);
             localStorage.setItem("portfolio-theme", theme);
+        }
+
+        const initialTheme = document.documentElement.getAttribute("data-theme") || "light";
+        setTheme(initialTheme);
+
+        if (themeToggleBtn) {
+            themeToggleBtn.addEventListener("click", () => {
+                const currentTheme = document.documentElement.getAttribute("data-theme") || "light";
+                const nextTheme = currentTheme === "light" ? "dark" : "light";
+                setTheme(nextTheme);
+            });
         }
 
         // Back to top scroll observer
@@ -1240,7 +1229,7 @@
     <footer class="desk-footer">
         <div class="footer-inner">
             <span>MEDHAVI AGRAWAL — THE ANALYST'S DESK</span>
-            <span>2026 // CREDENTIALS &amp; CERTIFICATIONS</span>
+            <span>2026 · CREDENTIALS &amp; CERTIFICATIONS</span>
         </div>
     </footer>
 </body>

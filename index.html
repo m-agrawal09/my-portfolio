@@ -4,27 +4,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Medhavi Agrawal — Data &amp; BI Intelligence Portfolio</title>
+  <title>Medhavi Agrawal — Data &amp; BI Engineer</title>
   <meta name="description"
-    content="Medhavi Agrawal — Data Analyst, BI Developer, and ETE Scholar at MITS Gwalior (9.84 CGPA, Department Rank 1). Top 30 KSP Police Datathon 2026 Finalist, Eastman PowerUp Scholar, and Reliance Foundation Scholar.">
+    content="Medhavi Agrawal — Data &amp; BI Engineer / Analyst. B.Tech in Electronics &amp; Telecommunication at MITS Gwalior (9.84 CGPA, Institute Rank 1). KSP Datathon Rank 29 Finalist, Eastman Scholar, Reliance Foundation Scholar.">
   <link rel="canonical" href="https://m-agrawal09.github.io/">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Medhavi Agrawal — Data &amp; BI Intelligence Portfolio">
+  <meta property="og:title" content="Medhavi Agrawal — Data &amp; BI Engineer">
   <meta property="og:description"
-    content="Data Analyst &amp; BI Developer. Department Rank 1 (9.84 CGPA), KSP Datathon 2026 Top 30 Finalist, Eastman PowerUp Scholar.">
+    content="Building sub-second Power BI architectures, spatial intelligence systems, and predictive ML pipelines. Institute Rank 1 (9.84 CGPA) &amp; KSP Datathon Finalist.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="Files/Profile.png">
+  <meta property="og:image" content="Files/img.png">
 
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="styles/styles.css?v=1.5">
-  <link rel="icon" type="image/png" href="Files/Profile.png">
+  <!-- Stylesheet & Favicon -->
+  <link rel="stylesheet" href="styles/styles.css?v=2.0">
+  <link rel="icon" type="image/png" href="Files/img.png">
 
-  <!-- Early Theme Init Script (Zero-Flicker) -->
+  <!-- Zero-Flicker Theme Init (Light Default matching editorial specification) -->
   <script>
     (function () {
       try {
-        const savedTheme = localStorage.getItem('theme') || localStorage.getItem('portfolio-theme') || 'dark';
+        const savedTheme = localStorage.getItem('theme') || localStorage.getItem('portfolio-theme') || 'light';
         document.documentElement.setAttribute('data-theme', savedTheme);
         if (savedTheme === 'light') {
           document.documentElement.classList.add('light-theme');
@@ -34,30 +34,38 @@
   </script>
 </head>
 
-<body>
-
-  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+<body id="top">
 
   <!-- ==========================================================================
-       SITE PRIMARY NAVIGATION BAR (STICKY WITH THEME TOGGLE)
+       TOP NAVIGATION BAR
        ========================================================================== -->
   <nav class="site-nav" id="siteNav" aria-label="Main Navigation">
     <div class="site-nav-container">
-      <a href="#hero" class="site-nav-brand">
-        <span class="nav-brand-prefix">MEDHAVI</span> AGRAWAL
+      <a href="#top" class="site-nav-brand">
+        <span class="brand-geo-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect x="2" y="2" width="11" height="11" rx="3" fill="#249E5A" stroke="#141413" stroke-width="1.2" />
+            <circle cx="20.5" cy="7.5" r="5.5" fill="#F2A900" stroke="#141413" stroke-width="1.2" />
+            <path d="M2 16H14L2 26V16Z" fill="#E85D2A" stroke="#141413" stroke-width="1.2" stroke-linejoin="round" />
+            <rect x="16" y="16" width="10" height="10" rx="5" fill="currentColor" opacity="0.9" />
+          </svg>
+        </span>
+        <span>MEDHAVI AGRAWAL</span>
       </a>
 
       <div class="site-nav-links" id="siteNavLinks">
-        <a href="#featured" class="nav-link">Work</a>
+        <a href="#work" class="nav-link">Work</a>
         <a href="#about" class="nav-link">About</a>
         <a href="#honors" class="nav-link">Honors</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </div>
 
       <div class="site-nav-actions">
-        <!-- Theme Toggle Button (Icon Only) -->
-        <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Dark / Light Theme"
-          title="Toggle Dark / Light Theme" onclick="togglePortfolioTheme()">
-          <span class="theme-icon sun-icon" id="sunIcon">
+        <a href="#contact" class="nav-coral-btn">Get in Touch</a>
+
+        <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Light / Dark Theme"
+          title="Toggle Light / Dark Theme" onclick="togglePortfolioTheme()">
+          <span class="theme-icon" id="sunIcon" style="display: none;">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="5"></circle>
@@ -71,7 +79,7 @@
               <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
             </svg>
           </span>
-          <span class="theme-icon moon-icon" id="moonIcon">
+          <span class="theme-icon" id="moonIcon" style="display: inline-flex;">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
@@ -79,1630 +87,857 @@
           </span>
         </button>
 
-        <a href="Files/Resume_Medhavi Agrawal [Nov 2026].pdf" target="_blank" rel="noopener" class="nav-cta-btn">
-          Resume ↗
-        </a>
+        <button class="mobile-menu-btn" aria-label="Toggle navigation menu" onclick="toggleMobileMenu()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
       </div>
     </div>
   </nav>
 
   <!-- ==========================================================================
-       01. HERO COVER (ATMOSPHERIC HEADER & HERO)
+       HERO SECTION (2-COLUMN EDITORIAL SPLIT)
        ========================================================================== -->
-  <header class="hero-cover" id="hero">
-    <div class="hero-interactive-spotlight" id="heroSpotlight"></div>
-    <canvas id="heroConstellationCanvas" aria-hidden="true"></canvas>
+  <header class="hero-section" id="hero">
+    <div class="container">
+      <div class="hero-grid">
 
-    <div class="hero-inner-container">
+        <!-- Left Column -->
+        <div>
+          <div class="hero-eyebrow-pill">DATA &amp; BI ENGINEER / ANALYST</div>
 
-      <!-- Center Hero Body -->
-      <div class="hero-body">
-        <div class="hero-titles">
-          <div class="hero-role-meta">
-            MITS Gwalior · B.Tech Electronics &amp; Telecommunication Engineering
-          </div>
-
-          <h1 class="hero-giant-heading">
-            Medhavi Agrawal — <span class="hero-headline-role" id="decryptedHeroTitle">Data &amp; BI Engineer.</span>
+          <h1 class="hero-display-headline">
+            Data Into Clear<br>
+            <span class="ochre-word-pill">Decisions.</span>
           </h1>
 
-          <p class="hero-subheadline">
-            Building sub-second Power BI architectures, spatial intelligence systems, and predictive pipelines. Institute Rank 1 (9.84 CGPA) &amp; KSP Datathon Finalist.
+          <p class="hero-intro-copy">
+            Building sub-second Power BI architectures, spatial intelligence systems, and predictive ML pipelines.
+            B.Tech in Electronics &amp; Telecommunication at MITS Gwalior (9.84 CGPA, Institute Rank 1). KSP Datathon
+            Finalist.
           </p>
 
           <div class="hero-cta-row">
-            <a href="#featured" class="corner-btn corner-btn-fill">
-              <span class="c-mark c-tl"></span><span class="c-mark c-tr"></span>
-              <span class="c-mark c-bl"></span><span class="c-mark c-br"></span>
-              EXPLORE WORK ↓
-            </a>
-            <a href="#contact" class="btn-card-link" style="padding: 12px 18px;">
-              GET IN TOUCH →
-            </a>
-          </div>
-        </div>
-
-        <!-- Right Column: Atmospheric Portrait Frame with 3D Parallax & Magnetic Badges -->
-        <div class="hero-visual-wrap" id="heroVisualWrap">
-          <div class="hero-floating-chip chip-top-left">
-            <span style="color: var(--accent-amber); font-weight: 700;">★ TOP 0.3%</span> EASTMAN SCHOLAR
+            <a href="#work" class="btn-pill-dark">Explore Work →</a>
+            <a href="Files/Resume_Medhavi Agrawal [Nov 2026].pdf" target="_blank" rel="noopener"
+              class="btn-pill-outline">Download Resume (PDF)</a>
           </div>
 
-          <div class="hero-portrait-frame" id="heroPortraitFrame">
-            <img src="Files/Profile.png" alt="Medhavi Agrawal — Data Analyst &amp; BI Developer"
-              class="hero-portrait-img" fetchpriority="high">
-            <div class="hero-portrait-badge">
-              <span>MEDHAVI AGRAWAL · ANALYST</span>
-              <span>9.84 CGPA · RANK 1</span>
+          <div class="hero-metrics-pair">
+            <div class="hero-metric-card">
+              <div class="hero-metric-top">
+                <span class="hero-metric-val">9.84 CGPA</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="#249E5A" stroke="#141413" stroke-width="1.3"
+                  aria-hidden="true">
+                  <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
+                </svg>
+              </div>
+              <div class="hero-metric-lbl">Institute Rank 1 (ETE)</div>
+            </div>
+
+            <div class="hero-metric-card">
+              <div class="hero-metric-top">
+                <span class="hero-metric-val">Rank 29</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="9" r="6" fill="#F2A900" stroke="#141413" stroke-width="1.4" />
+                  <path d="M9 14L8 22L12 19.5L16 22L15 14" fill="#E85D2A" stroke="#141413" stroke-width="1.3"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="hero-metric-lbl">KSP Police Datathon Finalist</div>
             </div>
           </div>
+        </div>
 
-          <div class="hero-floating-chip chip-bottom-right">
-            <span style="color: var(--accent-green); font-weight: 700;">● RANK 29</span> KSP POLICE DATATHON
+        <!-- Right Column: Emerald Arch Cutout Portrait + Geometric Stickers -->
+        <div class="hero-portrait-stage">
+          <div class="portrait-composition">
+            <!-- Back-Layer Flat Geometric Shapes -->
+            <div class="geo-shape geo-square-tl" aria-hidden="true"></div>
+            <div class="geo-shape geo-circle-tr" aria-hidden="true"></div>
+            <div class="geo-shape geo-circle-bl" aria-hidden="true"></div>
+            <div class="geo-shape geo-square-br" aria-hidden="true"></div>
+
+            <!-- Flat Starburst / Asterisk Stickers -->
+            <svg class="hero-sticker sticker-tl" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              aria-hidden="true">
+              <path d="M12 2V22M2 12H22M4.9 4.9L19.1 19.1M19.1 4.9L4.9 19.1" stroke="#E85D2A" stroke-width="2.2"
+                stroke-linecap="round" />
+            </svg>
+            <svg class="hero-sticker sticker-mid-l" width="26" height="26" viewBox="0 0 24 24" fill="none"
+              aria-hidden="true">
+              <path d="M12 2V22M2 12H22M4.9 4.9L19.1 19.1M19.1 4.9L4.9 19.1" stroke="#E85D2A" stroke-width="2.4"
+                stroke-linecap="round" />
+            </svg>
+            <svg class="hero-sticker sticker-mid-r" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              aria-hidden="true">
+              <path d="M12 2V22M2 12H22M4.9 4.9L19.1 19.1M19.1 4.9L4.9 19.1" stroke="#F2A900" stroke-width="2.4"
+                stroke-linecap="round" />
+            </svg>
+            <svg class="hero-sticker sticker-br" width="22" height="22" viewBox="0 0 24 24" fill="none"
+              aria-hidden="true">
+              <path d="M12 2V22M2 12H22M4.9 4.9L19.1 19.1M19.1 4.9L4.9 19.1" stroke="#249E5A" stroke-width="2.2"
+                stroke-linecap="round" />
+            </svg>
+
+            <!-- Emerald Pill / Arch Portrait Container -->
+            <div class="portrait-emerald-arch">
+              <img src="Files/img.png" alt="Medhavi Agrawal — Data &amp; BI Engineer" class="portrait-cutout-img"
+                fetchpriority="high">
+            </div>
+
+            <!-- Overlapping Lower Badges -->
+            <div class="portrait-float-badge badge-rank-1">9.84 CGPA · Rank 1</div>
+            <div class="portrait-float-badge badge-ksp">KSP Datathon · Rank 29</div>
+            <div class="portrait-float-badge badge-eastman">Eastman Scholar</div>
           </div>
         </div>
-      </div>
 
-      <!-- Hero Bottom Bar -->
-      <div class="hero-footer">
-        <div>PORTFOLIO / SELECTED INTELLIGENCE SYSTEMS</div>
-        <div class="hero-social-links">
-          <a href="https://www.linkedin.com/in/medhavi-agrawal/" target="_blank" rel="noopener">LINKEDIN</a>
-          <a href="https://github.com/m-agrawal09" target="_blank" rel="noopener">GITHUB</a>
-          <a href="mailto:magrawal09.contact@gmail.com">EMAIL</a>
-          <a href="Files/Resume_Medhavi Agrawal [Nov 2026].pdf" target="_blank" rel="noopener">RÉSUMÉ [PDF]</a>
-        </div>
       </div>
-
     </div>
   </header>
 
-  <!-- ==========================================================================
-       MAIN EDITORIAL SECTIONS (UNIFIED 2-TRACK GRID — COOL ATMOSPHERIC)
-       ========================================================================== -->
-  <main class="site-section-wrapper">
+  <main>
 
-    <!-- ================= SECTION 01: /about me ================= -->
-    <section class="editorial-row" id="about">
-      <div class="track-rail-col">
-        <span class="track-section-num">01</span>
-        <span class="track-watermark-text">/about me</span>
-      </div>
+    <!-- ==========================================================================
+         /01 FEATURED SYSTEMS (3-COLUMN EQUAL-HEIGHT GRID)
+         ========================================================================== -->
+    <section class="editorial-section" id="work">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-index-heading">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="7" height="7" rx="2" fill="#E85D2A" />
+              <rect x="11" y="2" width="7" height="7" rx="2" fill="#E85D2A" />
+              <rect x="2" y="11" width="7" height="7" rx="2" fill="#E85D2A" />
+              <circle cx="14.5" cy="14.5" r="3.5" fill="#E85D2A" />
+            </svg>
+            <span>/01 FEATURED SYSTEMS</span>
+          </h2>
 
-      <div class="track-main-col">
-        <div class="track-top-meta">INTRODUCTION</div>
-
-        <h2 class="dotted-heading" style="margin-bottom: 1.2rem;">about me</h2>
-
-        <p class="two-tone-statement">
-          I craft analytical systems where data meets executive decision.
-          <span class="muted">My work blends human curiosity with statistical precision —</span>
-          without losing meaning.
-        </p>
-
-        <!-- Author Intro Strip -->
-        <div class="about-intro-grid">
-          <p class="about-bio-text">
-            I am <strong>Medhavi Agrawal</strong> — Data Analyst, BI Developer, and Department Rank 1 Scholar in
-            Electronics &amp; Telecommunication at MITS Gwalior (9.84 CGPA). Rank 29 Finalist in Karnataka State Police
-            Datathon 2026, Eastman PowerUp Scholar (Top 0.3% Nationwide), and Reliance Foundation Scholar. I design
-            end-to-end telemetry platforms that turn messy datasets into high-conviction decisions.
-          </p>
-
-          <a href="Files/Resume_Medhavi Agrawal [Nov 2026].pdf" target="_blank" rel="noopener"
-            class="corner-btn corner-btn-fill">
-            <span class="c-mark c-tl"></span>
-            <span class="c-mark c-tr"></span>
-            <span class="c-mark c-bl"></span>
-            <span class="c-mark c-br"></span>
-            RESUME ↗
-          </a>
+          <a href="posters.html" class="contact-inline-action">View 21+ Dashboards &amp; Visuals →</a>
         </div>
 
-        <!-- 4-Domain Capabilities Matrix (Nov 2026 Resume) -->
-        <div class="skills-matrix-grid">
-          <div class="skill-domain-card">
-            <div class="skill-domain-meta">
-              <span class="skill-domain-num">01 · BUSINESS INTELLIGENCE</span>
-              <span class="metric-tag">CORE FOCUS</span>
-            </div>
-            <h3 class="skill-domain-title">BI Architecture &amp; Reporting</h3>
-            <p class="skill-domain-desc">
-              Clean star-schema semantic models, context-aware DAX, automated Power Query ETL, and KPI dashboards.
-            </p>
-            <div class="skill-chips-wrap">
-              <span class="skill-chip primary">Power BI</span>
-              <span class="skill-chip primary">DAX</span>
-              <span class="skill-chip">Power Query</span>
-              <span class="skill-chip">KPI Design</span>
-              <span class="skill-chip">Dashboard Development</span>
-            </div>
-          </div>
+        <div class="featured-systems-grid">
 
-          <div class="skill-domain-card">
-            <div class="skill-domain-meta">
-              <span class="skill-domain-num">02 · PROGRAMMING &amp; DB</span>
-              <span class="metric-tag">DATA ENGINEERING</span>
-            </div>
-            <h3 class="skill-domain-title">Programming &amp; Databases</h3>
-            <p class="skill-domain-desc">
-              Relational querying, schema normalization, analytical Python automation, and FastAPI backend services.
-            </p>
-            <div class="skill-chips-wrap">
-              <span class="skill-chip primary">Python</span>
-              <span class="skill-chip primary">SQL</span>
-              <span class="skill-chip">MySQL</span>
-              <span class="skill-chip">PostgreSQL</span>
-              <span class="skill-chip">FastAPI</span>
-            </div>
-          </div>
-
-          <div class="skill-domain-card">
-            <div class="skill-domain-meta">
-              <span class="skill-domain-num">03 · DATA ANALYTICS</span>
-              <span class="metric-tag">INSIGHTS &amp; ML</span>
-            </div>
-            <h3 class="skill-domain-title">Analytics &amp; Storytelling</h3>
-            <p class="skill-domain-desc">
-              Data profiling, advanced spreadsheet modeling, exploratory visualization, and decision-ready narratives.
-            </p>
-            <div class="skill-chips-wrap">
-              <span class="skill-chip primary">Excel</span>
-              <span class="skill-chip primary">Data Cleaning</span>
-              <span class="skill-chip">Data Visualization</span>
-              <span class="skill-chip">Data Storytelling</span>
-              <span class="skill-chip">Pandas &amp; NumPy</span>
-            </div>
-          </div>
-
-          <div class="skill-domain-card">
-            <div class="skill-domain-meta">
-              <span class="skill-domain-num">04 · WEB, IOT &amp; DESIGN</span>
-              <span class="metric-tag">PROTOTYPING</span>
-            </div>
-            <h3 class="skill-domain-title">Web, Hardware &amp; Tools</h3>
-            <p class="skill-domain-desc">
-              Interactive frontend interfaces, ESP32/RC522 RFID physical authentication, Git workflows, and UI tooling.
-            </p>
-            <div class="skill-chips-wrap">
-              <span class="skill-chip primary">HTML &amp; CSS</span>
-              <span class="skill-chip">Tailwind CSS</span>
-              <span class="skill-chip">React (Basic)</span>
-              <span class="skill-chip">ESP32 + RC522 RFID</span>
-              <span class="skill-chip">Git &amp; GitHub</span>
-              <span class="skill-chip">Canva &amp; Figma</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Industry Certifications Strip -->
-        <div class="certs-strip-wrap">
-          <div class="certs-strip-head">
-            <span class="certs-strip-title">VERIFIED CERTIFICATIONS &amp; JOB SIMULATIONS</span>
-            <a href="certificates.html" class="btn-card-link">ALL CERTIFICATES →</a>
-          </div>
-          <div class="certs-strip-grid">
-            <div class="cert-strip-cell">
-              <span class="cert-strip-name">Copilot for Power BI</span>
-              <span class="cert-strip-org">Microsoft</span>
-            </div>
-            <div class="cert-strip-cell">
-              <span class="cert-strip-name">Market Analysis &amp; Trend Forecasting</span>
-              <span class="cert-strip-org">Coursera</span>
-            </div>
-            <div class="cert-strip-cell">
-              <span class="cert-strip-name">Data Analytics Job Simulation</span>
-              <span class="cert-strip-org">Deloitte Australia</span>
-            </div>
-            <div class="cert-strip-cell">
-              <span class="cert-strip-name">Data Visualisation: Business Insights</span>
-              <span class="cert-strip-org">Tata Group Job Simulation</span>
-            </div>
-            <div class="cert-strip-cell">
-              <span class="cert-strip-name">Career Enhancement Programme</span>
-              <span class="cert-strip-org">TCS iON</span>
-            </div>
-            <div class="cert-strip-cell">
-              <span class="cert-strip-name">Power BI Workshop</span>
-              <span class="cert-strip-org">OfficeMaster</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= SECTION 02: .. best works (COOL ATMOSPHERIC DOSSIERS) ================= -->
-    <section class="editorial-row" id="featured">
-      <div class="track-rail-col">
-        <span class="track-section-num">02</span>
-        <span class="track-watermark-text">/featured</span>
-      </div>
-
-      <div class="track-main-col">
-        <div class="track-top-meta">FEATURED</div>
-
-        <h2 class="dotted-heading">best works</h2>
-
-        <div class="featured-showcase-stack">
-
-          <!-- Project 01: KSP Crime Intelligence Platform (2-Col Split Hero Card) -->
-          <article class="featured-project-card featured-hero-span" id="card-ksp">
-            <div class="featured-img-stage"
-              onclick="openImageLightbox('Files/Project Img/ksp-dashboard.png', 'Karnataka State Police Crime Intelligence Platform — Spatial AI &amp; DAX')">
-              <img src="Files/Project Img/ksp-dashboard.png" alt="KSP Crime Intelligence Platform" loading="lazy">
-              <span class="stage-zoom-badge">INSPECT FULLSCREEN ⤢</span>
-            </div>
-
-            <div class="featured-split-content">
-              <div>
-                <div class="dossier-tab-strip">
-                  <button class="dossier-tab-btn active" onclick="switchDossierTab('ksp', 'overview', this)">01 ·
-                    Overview</button>
-                  <button class="dossier-tab-btn" onclick="switchDossierTab('ksp', 'architecture', this)">02 ·
-                    Architecture</button>
-                  <button class="dossier-tab-btn" onclick="switchDossierTab('ksp', 'impact', this)">03 ·
-                    Impact</button>
-                </div>
-
-                <div class="dossier-tab-content active" id="ksp-tab-overview">
-                  <div class="dossier-panel-box">
-                    <h4 class="dossier-panel-heading">AI-Driven Crime Intelligence Platform</h4>
-                    <p class="dossier-panel-copy" style="margin-bottom: 12px;">
-                      Built an AI-powered crime intelligence platform for Karnataka State Police with geospatial crime
-                      maps, officer dashboards, and temporal forecasting.
-                    </p>
-                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                      <span class="metric-tag">Rank 29 · KSP Datathon</span>
-                      <span class="metric-tag">Geospatial Maps</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="dossier-tab-content" id="ksp-tab-architecture">
-                  <div class="dossier-panel-box">
-                    <h4 class="dossier-panel-heading">Spatial Clustering &amp; Bilingual AI</h4>
-                    <p class="dossier-panel-copy" style="margin-bottom: 12px;">
-                      Engineered with React and Zoho Catalyst serverless functions, layering a bilingual (Kannada /
-                      English) AI insights engine for field officers.
-                    </p>
-                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                      <span class="metric-tag">Zoho Catalyst</span>
-                      <span class="metric-tag">React Frontend</span>
-                      <span class="metric-tag">PostGIS</span>
-                    </div>
-                    <div class="pipeline-blueprint" aria-label="KSP Data Pipeline">
-                      <span class="pipe-node">FIR Logs</span>
-                      <span class="pipe-arrow">→</span>
-                      <span class="pipe-node">Spatial AI</span>
-                      <span class="pipe-arrow">→</span>
-                      <span class="pipe-node highlight">Kannada / EN AI</span>
-                      <span class="pipe-arrow">→</span>
-                      <span class="pipe-node">Officer Brief</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="dossier-tab-content" id="ksp-tab-impact">
-                  <div class="dossier-panel-box">
-                    <h4 class="dossier-panel-heading">Rank 29 Nationally &amp; Sub-2.5s Queries</h4>
-                    <p class="dossier-panel-copy" style="margin-bottom: 12px;">
-                      Ranked 29th nationally at KSP Datathon 2026 across 7 police ranges, converting raw FIR logs into
-                      decision-ready reports.
-                    </p>
-                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                      <span class="metric-tag">&lt; 2.5s Latency</span>
-                      <span class="metric-tag">7 Police Ranges</span>
-                    </div>
-                  </div>
-                </div>
+          <!-- Card 1: KSP Crime Intelligence -->
+          <article class="system-card" onclick="openProjectModal('ksp')" tabindex="0" role="button"
+            aria-label="Inspect KSP Crime Intelligence System">
+            <div>
+              <h3 class="system-card-title">KSP CRIME INTELLIGENCE</h3>
+              <div class="system-tags-row">
+                <span class="mono-tag-pill">Power BI</span>
+                <span class="mono-tag-pill">Python</span>
+                <span class="mono-tag-pill">Geospatial</span>
               </div>
+              <p class="system-card-desc">
+                AI-powered crime intelligence platform for Karnataka State Police, geospatial maps, officer dashboards.
+              </p>
+            </div>
 
-              <div class="featured-caption-row">
-                <div>
-                  <h3 class="featured-project-title">KSP CRIME INTELLIGENCE PLATFORM</h3>
-                  <p class="featured-project-sub">KARNATAKA STATE POLICE DATATHON · AUG–SEP 2026</p>
-                </div>
-
-                <div class="featured-action-meta">
-                  <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-                    <span class="metric-tag">RANK 29</span>
-                    <span class="metric-tag">BILINGUAL AI</span>
-                  </div>
-                  <a href="https://ksp-crime-intelligence-50044050041.development.catalystappsail.in/#/" target="_blank"
-                    rel="noopener" class="btn-card-link">
-                    LIVE APP ↗
-                  </a>
-                </div>
+            <div class="system-preview-box tint-emerald">
+              <span class="preview-badge-pill bg-emerald">Rank 29</span>
+              <div class="system-preview-img-wrap">
+                <img src="Files/Project Img/ksp-dashboard.png" alt="KSP Crime Intelligence Dashboard" loading="lazy">
               </div>
             </div>
           </article>
 
-          <!-- Project 02: Smart Gullak -->
-          <article class="featured-project-card" id="card-smartgullak">
+          <!-- Card 2: Smart Gullak -->
+          <article class="system-card" onclick="openProjectModal('gullak')" tabindex="0" role="button"
+            aria-label="Inspect Smart Gullak AI Finance System">
             <div>
-              <div class="dossier-tab-strip">
-                <button class="dossier-tab-btn active" onclick="switchDossierTab('smartgullak', 'telemetry', this)">01 ·
-                  Preview</button>
-                <button class="dossier-tab-btn" onclick="switchDossierTab('smartgullak', 'forecast', this)">02 · AI
-                  Forecast</button>
-                <button class="dossier-tab-btn" onclick="switchDossierTab('smartgullak', 'hardware', this)">03 · RFID
-                  2FA</button>
+              <h3 class="system-card-title">SMART GULLAK: AI FINANCE</h3>
+              <div class="system-tags-row">
+                <span class="mono-tag-pill">FastAPI</span>
+                <span class="mono-tag-pill">ESP32</span>
+                <span class="mono-tag-pill">RFID 2FA</span>
               </div>
-
-              <div class="dossier-tab-content active" id="smartgullak-tab-telemetry" style="padding: 0;">
-                <div class="featured-img-stage"
-                  onclick="openImageLightbox('Files/Project Img/Dashboard.jpg', 'Smart Gullak — AI-Powered Personal Finance Assistant &amp; ESP32 RFID 2FA')">
-                  <img src="Files/Project Img/Dashboard.jpg" alt="Smart Gullak Personal Finance Dashboard" loading="lazy">
-                  <span class="stage-zoom-badge">INSPECT ⤢</span>
-                </div>
-              </div>
-
-              <div class="dossier-tab-content" id="smartgullak-tab-forecast">
-                <div class="dossier-panel-box">
-                  <h4 class="dossier-panel-heading">Affordability Forecasting &amp; Insights</h4>
-                  <p class="dossier-panel-copy" style="margin-bottom: 12px;">
-                    Built an AI-powered personal finance assistant with transaction processing, affordability
-                    forecasting, and interactive Recharts analytics via FastAPI.
-                  </p>
-                  <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                    <span class="metric-tag">React &amp; Vite</span>
-                    <span class="metric-tag">Recharts</span>
-                    <span class="metric-tag">FastAPI</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="dossier-tab-content" id="smartgullak-tab-hardware">
-                <div class="dossier-panel-box">
-                  <h4 class="dossier-panel-heading">ESP32 + RC522 RFID Physical 2FA</h4>
-                  <p class="dossier-panel-copy" style="margin-bottom: 12px;">
-                    Owned frontend, UX, and hardware security integration — enforcing physical two-factor
-                    authentication via ESP32 and RC522 RFID.
-                  </p>
-                  <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                    <span class="metric-tag">ESP32</span>
-                    <span class="metric-tag">RC522 RFID</span>
-                  </div>
-                </div>
-              </div>
+              <p class="system-card-desc">
+                AI personal finance assistant with transaction analytics, forecasting, and physical RFID hardware.
+              </p>
             </div>
 
-            <div class="featured-caption-row">
-              <div>
-                <h3 class="featured-project-title">SMART GULLAK: AI FINANCE ASSISTANT</h3>
-                <p class="featured-project-sub">FINTECH ANALYTICS &amp; HARDWARE 2FA · OCT 2026</p>
-              </div>
-
-              <div class="featured-action-meta">
-                <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-                  <span class="metric-tag">FASTAPI + REACT</span>
-                  <span class="metric-tag">ESP32 2FA</span>
-                </div>
-                <a href="https://github.com/m-agrawal09" target="_blank" rel="noopener" class="btn-card-link">
-                  GITHUB ↗
-                </a>
+            <div class="system-preview-box tint-ochre">
+              <span class="preview-badge-pill bg-ochre">IoT &amp; AI</span>
+              <div class="system-preview-img-wrap">
+                <img src="Files/Project Img/Dashboard.jpg" alt="Smart Gullak Financial Dashboard" loading="lazy">
               </div>
             </div>
           </article>
 
-          <!-- Project 03: Highway Accident Severity Forensics -->
-          <article class="featured-project-card" id="card-accidents">
+          <!-- Card 3: Road Accident Forensics -->
+          <article class="system-card" onclick="openProjectModal('road')" tabindex="0" role="button"
+            aria-label="Inspect Road Accident Forensics System">
             <div>
-              <div class="dossier-tab-strip">
-                <button class="dossier-tab-btn active" onclick="switchDossierTab('accidents', 'telemetry', this)">01 ·
-                  Cockpit</button>
-                <button class="dossier-tab-btn" onclick="switchDossierTab('accidents', 'schema', this)">02 · Star
-                  Schema</button>
-                <button class="dossier-tab-btn" onclick="switchDossierTab('accidents', 'ml', this)">03 · ML (0.84
-                  AUC)</button>
+              <h3 class="system-card-title">ROAD ACCIDENT FORENSICS</h3>
+              <div class="system-tags-row">
+                <span class="mono-tag-pill">Power BI</span>
+                <span class="mono-tag-pill">DAX</span>
+                <span class="mono-tag-pill">1.4M+ Records</span>
               </div>
-
-              <div class="dossier-tab-content active" id="accidents-tab-telemetry" style="padding: 0;">
-                <div class="featured-img-stage"
-                  onclick="openImageLightbox('Files/Project Img/Road Accidents.png', 'National Highway Accident Severity Forensics — Power BI &amp; RandomForest')">
-                  <img src="Files/Project Img/Road Accidents.png" alt="Highway Accident Severity Forensics"
-                    loading="lazy">
-                  <span class="stage-zoom-badge">INSPECT ⤢</span>
-                </div>
-              </div>
-
-              <div class="dossier-tab-content" id="accidents-tab-schema">
-                <div class="dossier-panel-box">
-                  <h4 class="dossier-panel-heading">Relational Star Schema &amp; VertiPaq</h4>
-                  <p class="dossier-panel-copy" style="margin-bottom: 10px;">
-                    Modeled 1.4M+ incident rows using strict 1:N surrogate dimensions isolating Fact_Accident for sub-second slicing.
-                  </p>
-                  <div class="schema-diagram" aria-label="Star Schema Relational Diagram">
-                    <div class="schema-dim-col">
-                      <div class="schema-box">Dim_Weather</div>
-                      <div class="schema-box">Dim_RoadType</div>
-                    </div>
-                    <div class="schema-fact">Fact_Accident<br><span style="font-weight:400;font-size:0.56rem;">1:N Isolated</span></div>
-                    <div class="schema-dim-col">
-                      <div class="schema-box">Dim_Vehicle</div>
-                      <div class="schema-box">Dim_Location</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="dossier-tab-content" id="accidents-tab-ml">
-                <div class="dossier-panel-box">
-                  <h4 class="dossier-panel-heading">Predictive Severity Classifier</h4>
-                  <p class="dossier-panel-copy" style="margin-bottom: 12px;">
-                    Scikit-learn RandomForest pipeline predicting fatal vs non-fatal collision risk from road
-                    geometries and weather (0.84 ROC-AUC).
-                  </p>
-                  <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                    <span class="metric-tag">0.84 ROC-AUC</span>
-                    <span class="metric-tag">RandomForest</span>
-                  </div>
-                </div>
-              </div>
+              <p class="system-card-desc">
+                Nationwide traffic accident safety telemetry, geospatial modeling, and executive decision reports.
+              </p>
             </div>
 
-            <div class="featured-caption-row">
-              <div>
-                <h3 class="featured-project-title">ROAD ACCIDENT ANALYSIS DASHBOARD</h3>
-                <p class="featured-project-sub">POWER BI &amp; GEOSPATIAL SAFETY · DEC 2025</p>
-              </div>
-
-              <div class="featured-action-meta">
-                <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-                  <span class="metric-tag">1.4M+ RECORDS</span>
-                  <span class="metric-tag">0.84 AUC</span>
-                </div>
-                <a href="Files/accident_prediction_india.csv" download class="btn-card-link">
-                  DATASET [CSV] ↓
-                </a>
+            <div class="system-preview-box tint-coral">
+              <span class="preview-badge-pill bg-coral">Safety Analytics</span>
+              <div class="system-preview-img-wrap">
+                <img src="Files/Project Img/Road Accidents.png" alt="Road Accident Forensics Dashboard" loading="lazy">
               </div>
             </div>
           </article>
 
         </div>
-      </div>
-    </section>
 
-    <!-- ================= SECTION 03: .. work principles (PRESERVED TOP NOTCH — NO //) ================= -->
-    <section class="editorial-row" id="principles">
-      <div class="track-rail-col">
-        <span class="track-section-num">03</span>
-        <span class="track-watermark-text">/principles</span>
-      </div>
-
-      <div class="track-main-col">
-        <div class="track-top-meta">PRINCIPLES</div>
-
-        <div class="principles-header-row">
-          <h2 class="dotted-heading" style="margin-bottom: 0;">work principles</h2>
-          <p class="principles-header-sub">
-            Every model is tailored to strategic impact and high-conviction decisions
-          </p>
-        </div>
-
-        <div class="principles-bento-grid">
-
-          <!-- Bento Card 1: Transparency (Dark Ambient Glow) -->
-          <div class="bento-card bento-card-dark glow-stream">
-            <div>
-              <h3 class="bento-card-title">Transparency</h3>
-              <p class="bento-card-desc">
-                We audit data lineage, missing distributions, and model assumptions before writing a single line of DAX
-                or Python code.
-              </p>
-            </div>
-            <div
-              style="font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; color: var(--accent-amber); margin-top: 36px;">
-              AUDITED TELEMETRY PIPELINE
-            </div>
+        <div class="systems-archive-row">
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+            <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-secondary);">MORE SYSTEMS:</span>
+            <button class="mono-tag-pill" onclick="openProjectModal('ipl')">IPL Auction Valuation ↗</button>
+            <button class="mono-tag-pill" onclick="openProjectModal('ap')">AP Election Forensics ↗</button>
+            <button class="mono-tag-pill" onclick="openProjectModal('water')">Water Quality IoT ↗</button>
           </div>
-
-          <!-- Bento Card 2: Smart Aesthetics (Light) -->
-          <div class="bento-card bento-card-light">
-            <div>
-              <h3 class="bento-card-title">Smart aesthetics</h3>
-              <p class="bento-card-desc">
-                Not beauty for its own sake, but cognitive speed, high data-ink ratio, and executive storytelling
-                clarity.
-              </p>
-            </div>
-            <div class="bento-light-tag" style="font-family: var(--font-mono); font-size: 0.75rem; margin-top: 36px;">
-              SIGNAL OVER NOISE RATIO
-            </div>
-          </div>
-
-          <!-- Bottom Bento Row -->
-          <div class="bento-bottom-row">
-
-            <!-- Card 3: Honesty About Technology -->
-            <div class="bento-card bento-card-light">
-              <div>
-                <div class="bento-mini-icons">◧ ❖ ▨</div>
-                <h4 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 800; margin-bottom: 8px;">
-                  HONESTY ABOUT TECH
-                </h4>
-                <p class="bento-card-desc" style="font-size: 0.85rem;">
-                  Audited star schemas, validated DAX filters, and clear boundary limits rather than black-box opacity.
-                </p>
-              </div>
-            </div>
-
-            <!-- Card 4: Value-Driven Design -->
-            <div class="bento-card bento-card-dark">
-              <div>
-                <h4
-                  style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 800; margin-bottom: 8px; color: #FFFFFF;">
-                  VALUE-DRIVEN DESIGN
-                </h4>
-                <p class="bento-card-desc" style="font-size: 0.85rem; color: var(--text-dark-muted);">
-                  Every visual serves an executive decision, optimizing operational yield and resource allocation.
-                </p>
-              </div>
-            </div>
-
-            <!-- Card 5: Deadlines & Ownership -->
-            <div class="bento-card bento-card-dark">
-              <div>
-                <div class="bento-card-kpi">100%</div>
-                <h4
-                  style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: #FFFFFF;">
-                  Deadline &amp; Quality
-                </h4>
-                <p class="bento-card-desc" style="font-size: 0.82rem; color: var(--text-dark-muted);">
-                  Complete ownership of mathematical rigor, pipeline uptime, and reproducible artifacts.
-                </p>
-              </div>
-              <div
-                style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-dark-dim); margin-top: 14px;">
-                © Verifiable open data
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ================= SECTION 04: .. latest portfolio ================= -->
-    <section class="editorial-row" id="portfolio">
-      <div class="track-rail-col">
-        <span class="track-section-num">04</span>
-        <span class="track-watermark-text">/works</span>
-      </div>
-
-      <div class="track-main-col">
-        <div class="track-top-meta">PORTFOLIO</div>
-
-        <h2 class="dotted-heading">latest portfolio</h2>
-
-        <!-- Asymmetrical Row 1 -->
-        <div class="latest-works-grid">
-
-          <!-- IPL Player Auction Card -->
-          <div class="works-card">
-            <div class="works-img-frame"
-              onclick="openImageLightbox('Files/Project Img/IPL Dashboard.png', 'IPL Player Auction &amp; Valuation Dossier — DAX &amp; Performance Metrics')">
-              <img src="Files/Project Img/IPL Dashboard.png" alt="IPL Player Auction &amp; Valuation Dossier"
-                loading="lazy">
-            </div>
-            <div class="works-card-caption">
-              <div>
-                <h3 class="works-card-title">IPL PLAYER AUCTION &amp; VALUATION</h3>
-                <p class="works-card-sub">SPORTS ANALYTICS &amp; DAX · JAN 2026</p>
-              </div>
-              <a href="Files/IPL Dataset Final.xlsx" download class="btn-card-link">
-                DATASET [XLSX] ↓
-              </a>
-            </div>
-          </div>
-
-          <!-- AP Election Forensics Card -->
-          <div class="works-card">
-            <div class="works-img-frame"
-              onclick="openImageLightbox('Files/Project Img/AP Election.png', 'AP Election Constituency Forensics — Electoral Margin &amp; Turnout Dynamics')">
-              <img src="Files/Project Img/AP Election.png" alt="AP Election Constituency Forensics" loading="lazy">
-            </div>
-            <div class="works-card-caption">
-              <div>
-                <h3 class="works-card-title">AP ELECTION FORENSICS</h3>
-                <p class="works-card-sub">ELECTORAL DATA · JAN 2026</p>
-              </div>
-              <a href="Files/APelections.csv" download class="btn-card-link">
-                DATASET [CSV] ↓
-              </a>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Panoramic Card: Water Quality Monitoring Hardware -->
-        <div class="works-panoramic-card">
-          <div class="panoramic-frame"
-            onclick="openImageLightbox('Files/Project Img/Water Quality Monitoring.jpg', 'Autonomous Water Quality Monitoring &amp; Sensor Fusion Architecture')">
-            <img src="Files/Project Img/Water Quality Monitoring.jpg" alt="Autonomous Water Quality Monitoring Hardware" class="panoramic-bg-img" loading="lazy">
-            <div
-              style="position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 36px 32px; z-index: 2; background: linear-gradient(90deg, rgba(10,10,14,0.95) 0%, rgba(10,10,14,0.78) 54%, rgba(10,10,14,0.25) 100%);">
-              <span
-                style="font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.16em; color: var(--accent-amber); margin-bottom: 10px;">EMBEDDED
-                SENSOR FUSION &amp; REAL-TIME IOT</span>
-              <h3
-                style="font-family: var(--font-display); font-size: clamp(1.6rem, 2.8vw, 2.4rem); font-weight: 800; color: #FFFFFF; line-height: 1.15; max-width: 600px; margin-bottom: 10px;">
-                AUTONOMOUS WATER QUALITY MONITORING &amp; TELEMETRY
-              </h3>
-              <p
-                style="font-family: var(--font-body); font-size: 0.92rem; color: #C8C8D2; max-width: 520px; margin-bottom: 20px;">
-                Arduino micro-controller integration with multi-parameter sensor arrays measuring pH, turbidity, and
-                dissolved solids with automated threshold alerts.
-              </p>
-              <div>
-                <a href="Files/Report_Water Quality Monitoring.pdf" target="_blank" rel="noopener"
-                  class="corner-btn corner-btn-dark" onclick="event.stopPropagation()">
-                  <span class="c-mark c-tl"></span><span class="c-mark c-tr"></span>
-                  <span class="c-mark c-bl"></span><span class="c-mark c-br"></span>
-                  VIEW REPORT [PDF] ↗
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Duo Grid: Additional Hardware & Scientific Research -->
-        <div class="works-duo-grid">
-
-          <div class="works-card">
-            <div class="works-duo-box">
-              <span
-                style="font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; color: var(--accent-amber);">EMBEDDED
-                ELECTRONICS</span>
-              <h4 class="works-duo-title">
-                TOUCHLESS TRASH CAN / SMART IOT
-              </h4>
-              <p class="works-duo-copy">
-                Ultrasonic sensor range-finding with micro-servo actuator automation for zero-contact hygiene control.
-              </p>
-              <a href="https://www.linkedin.com/posts/medhavi-agrawal_iot-arduino-innovation-activity-7311979744302927873-dE4R"
-                target="_blank" rel="noopener" class="btn-card-link">
-                VIEW LINKEDIN DEMO ↗
-              </a>
-            </div>
-          </div>
-
-          <div class="works-card">
-            <div class="works-duo-box">
-              <span
-                style="font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; color: var(--accent-amber);">NATIONAL
-                RESEARCH</span>
-              <h4 class="works-duo-title">
-                CARBON PARTICULATE RECOVERY
-              </h4>
-              <p class="works-duo-copy">
-                National Children's Science Congress (NCSC) research on soot collection, carbon filtration, and
-                particulate ink synthesis.
-              </p>
-              <a href="Files/NCSC Presentation File.pdf" target="_blank" rel="noopener" class="btn-card-link">
-                VIEW NCSC REPORT [PDF] ↗
-              </a>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Center Corner Button -->
-        <div class="center-btn-row">
-          <a href="posters.html" class="corner-btn corner-btn-fill">
-            <span class="c-mark c-tl"></span>
-            <span class="c-mark c-tr"></span>
-            <span class="c-mark c-bl"></span>
-            <span class="c-mark c-br"></span>
-            SEE ALL 21+ VISUAL DESIGNS &amp; POSTERS →
-          </a>
+          <a href="https://github.com/m-agrawal09" target="_blank" rel="noopener" class="contact-inline-action">GitHub
+            Repositories ↗</a>
         </div>
       </div>
     </section>
 
-    <!-- ================= SECTION 05: /experience & PROVENANCE LEDGER ================= -->
-    <section class="editorial-row" id="experience">
-      <div class="track-rail-col">
-        <span class="track-section-num">05</span>
-        <span class="track-watermark-text">/experience</span>
-      </div>
+    <!-- ==========================================================================
+         /02 HONORS, SCHOLARSHIPS & CREDENTIALS
+         ========================================================================== -->
+    <section class="editorial-section" id="honors">
+      <div class="container">
+        <h2 class="section-index-heading" style="margin-bottom: 8px;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2V22M2 12H22M4.9 4.9L19.1 19.1M19.1 4.9L4.9 19.1" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" />
+          </svg>
+          <span>/02 HONORS, SCHOLARSHIPS &amp; CREDENTIALS</span>
+        </h2>
+        <p class="section-subcopy">Verified distinctions, national scholarships, and competition achievements.</p>
 
-      <div class="track-main-col">
-        <div class="track-top-meta">EXPERIENCE &amp; PROVENANCE</div>
+        <div class="honors-filter-bar" role="tablist" aria-label="Filter honors by category">
+          <button class="filter-pill-btn active" onclick="filterHonors('all', this)">All</button>
+          <button class="filter-pill-btn" onclick="filterHonors('scholarships', this)">Scholarships</button>
+          <button class="filter-pill-btn" onclick="filterHonors('hackathons', this)">Hackathons</button>
+          <button class="filter-pill-btn" onclick="filterHonors('bi', this)">BI Contests</button>
+        </div>
 
-        <h2 class="dotted-heading">provenance &amp; honors</h2>
-
-        <!-- Leadership & Stewardship Grid (Nov 2026 Resume) -->
-        <div class="leadership-grid">
-          <div class="leadership-card">
+        <div class="honors-ledger-box">
+          <div class="honor-row" data-category="scholarships">
             <div>
-              <div class="leadership-meta-row">
-                <span class="leadership-tag">STUDENT BODY EXECUTIVE</span>
-                <span class="leadership-date">SEPT 2025 – PRESENT</span>
-              </div>
-              <h3 class="leadership-title">President, Career Catalyst Club</h3>
-              <div class="leadership-org">Madhav Institute of Technology &amp; Science (MITS), Gwalior</div>
-              <p class="leadership-desc">
-                Leading a 28-member student team; organized four career-focused events, including the college’s first
-                IPL Auction Simulation combining quantitative analytics with real-time bidding strategy.
-              </p>
+              <div class="honor-title">Reliance Foundation UG Scholar</div>
+              <div class="honor-desc">Selected among 5,000 recipients from 125,000+ applicants nationwide</div>
             </div>
-            <div class="leadership-tags">
-              <span class="metric-tag">28-Member Team</span>
-              <span class="metric-tag">4 Career Events</span>
-              <span class="metric-tag">1st IPL Auction Simulation</span>
-            </div>
+            <div class="honor-org">National · 2025</div>
+            <span class="honor-pill ochre">Scholarship · Top 4%</span>
           </div>
 
-          <div class="leadership-card">
+          <div class="honor-row" data-category="scholarships">
             <div>
-              <div class="leadership-meta-row">
-                <span class="leadership-tag">DEPARTMENTAL GOVERNANCE</span>
-                <span class="leadership-date">AUG 2025 – AUG 2026</span>
-              </div>
-              <h3 class="leadership-title">Alumni Coordinator</h3>
-              <div class="leadership-org">Dept. of Electronics &amp; Telecommunication Engineering, MITS Gwalior</div>
-              <p class="leadership-desc">
-                Maintaining the departmental alumni database and coordinating structured mentorship sessions to strengthen
-                long-term alumni engagement and student career guidance.
-              </p>
+              <div class="honor-title">Eastman PowerUp Scholar</div>
+              <div class="honor-desc">1 of 32 students selected from 10,000+ applicants nationwide (Top 0.3%)</div>
             </div>
-            <div class="leadership-tags">
-              <span class="metric-tag">Alumni Database</span>
-              <span class="metric-tag">Mentorship Sessions</span>
-              <span class="metric-tag">ETE Department</span>
+            <div class="honor-org">Eastman Chemical · 2026–27</div>
+            <span class="honor-pill emerald">Top 0.3%</span>
+          </div>
+
+          <div class="honor-row" data-category="scholarships">
+            <div>
+              <div class="honor-title">Institute Rank 1 Honor</div>
+              <div class="honor-desc">Department of Electronics &amp; Telecommunication Engineering (9.84 CGPA)</div>
             </div>
+            <div class="honor-org">MITS Gwalior · 2024–26</div>
+            <span class="honor-pill coral">Rank 1 · 9.84 CGPA</span>
+          </div>
+
+          <div class="honor-row" data-category="scholarships">
+            <div>
+              <div class="honor-title">NPTEL Top 1% Achiever</div>
+              <div class="honor-desc">Digital Image Processing (Score: 87%, Elite + Silver Certification)</div>
+            </div>
+            <div class="honor-org">IIT Madras / NPTEL</div>
+            <span class="honor-pill ochre">Top 1%</span>
+          </div>
+
+          <div class="honor-row" data-category="hackathons">
+            <div>
+              <div class="honor-title">Ujjain Simhastha Hackathon Finalist</div>
+              <div class="honor-desc">Top 22 of 1,800+ competing teams nationwide</div>
+            </div>
+            <div class="honor-org">Govt. of Madhya Pradesh</div>
+            <span class="honor-pill emerald">National Finalist</span>
+          </div>
+
+          <div class="honor-row" data-category="hackathons">
+            <div>
+              <div class="honor-title">KSP Datathon &amp; MANIT Bhopal</div>
+              <div class="honor-desc">Rank 29 | Top 19 Finalist Teams | 2nd in Problem Statement</div>
+            </div>
+            <div class="honor-org">KSP / MANIT · 2026</div>
+            <span class="honor-pill coral">Rank 29</span>
+          </div>
+
+          <div class="honor-row" data-category="bi">
+            <div>
+              <div class="honor-title">1st Place — Dashboard Masters</div>
+              <div class="honor-desc">Dashboard Masters Competition Winner, TechnoSapiens 2K26</div>
+            </div>
+            <div class="honor-org">IITM Janakpuri, Delhi</div>
+            <span class="honor-pill emerald">1st Place</span>
+          </div>
+
+          <div class="honor-row" data-category="bi">
+            <div>
+              <div class="honor-title">1st Place — DATAVIZ &amp; Dashboard Dojo</div>
+              <div class="honor-desc">Power BI &amp; Data Visualization Championship Winner</div>
+            </div>
+            <div class="honor-org">MITS Gwalior</div>
+            <span class="honor-pill emerald">1st Place</span>
           </div>
         </div>
-
-        <!-- Facts & Figures Bento Grid -->
-        <div class="facts-figures-wrapper">
-          <div class="facts-title-slug">academic provenance &amp; figures</div>
-
-          <div class="facts-grid">
-            <div class="fact-cell">
-              <div class="fact-big-number">
-                <span class="count-up-stat" data-target="9.84" data-decimals="2">9.84</span>
-                <span class="fact-dot">●</span>
-              </div>
-              <div class="fact-desc">B.Tech ETE CGPA · Institute Rank 1 (2024–25 &amp; 2025–26)</div>
-            </div>
-
-            <div class="fact-cell">
-              <div class="fact-big-number">
-                <span class="count-up-stat" data-target="10.00" data-decimals="2">10.00</span>
-                <span class="fact-dot">●</span>
-              </div>
-              <div class="fact-desc">Semester 1 SGPA · Class XII: 93.4% · Class X: 92.6%</div>
-            </div>
-
-            <div class="fact-cell">
-              <div class="fact-big-number">
-                <span class="count-up-stat" data-target="21" data-suffix="+">21+</span>
-                <span class="fact-dot">●</span>
-              </div>
-              <div class="fact-desc">Visual design collaterals, dashboards &amp; posters</div>
-            </div>
-
-            <div class="fact-cell">
-              <div class="fact-big-number">
-                <span class="count-up-stat" data-target="4">4</span>
-                <span class="fact-dot">●</span>
-              </div>
-              <div class="fact-desc">Languages: English · Hindi · Telugu · Bhojpuri</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ================= VERIFIED CREDENTIALS & ACADEMIC HONORS ================= -->
-        <div style="margin-top: 40px; border-top: 1px solid var(--border-light); padding-top: 32px;">
-          <div
-            style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
-            <h4 class="provenance-section-title">
-              VERIFIED CREDENTIALS &amp; ACADEMIC HONORS
-            </h4>
-            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-muted);">CLICK TO VIEW
-              OFFICIAL CERTIFICATE ↗</span>
-          </div>
-
-          <div class="provenance-ledger-strip">
-            <div class="provenance-card"
-              onclick="openImageLightbox('Files/Certificates/IMG-20251009-WA0001.jpg', 'Python for Data Science — Certified Credential')">
-              <div class="provenance-meta">
-                <h5>Python for Data Science</h5>
-                <p>NPTEL / IIT Madras · Verified</p>
-              </div>
-              <span class="provenance-badge">VERIFIED ●</span>
-            </div>
-
-            <div class="provenance-card"
-              onclick="openImageLightbox('Files/Certificates/IMG-20250804-WA0007.jpg', 'Institute Rank 1 Academic Excellence Honor — MITS Gwalior')">
-              <div class="provenance-meta">
-                <h5>Institute Rank 1 Honor</h5>
-                <p>MITS Gwalior · Two Years</p>
-              </div>
-              <span class="provenance-badge">VERIFIED ●</span>
-            </div>
-
-            <div class="provenance-card"
-              onclick="openImageLightbox('Files/Certificates/IMG-20250804-WA0019.jpg', 'Technical Distinction Award')">
-              <div class="provenance-meta">
-                <h5>Technical Distinction</h5>
-                <p>Electronics &amp; Telecom</p>
-              </div>
-              <span class="provenance-badge">VERIFIED ●</span>
-            </div>
-
-            <div class="provenance-card"
-              onclick="openImageLightbox('Files/Certificates/IMG-20250804-WA0001.jpg', 'Competitive Merit Scholarship Credential')">
-              <div class="provenance-meta">
-                <h5>National Merit Award</h5>
-                <p>Eastman Chemical Scholar</p>
-              </div>
-              <span class="provenance-badge">VERIFIED ●</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- ================= MERGED AWARDS & COMPETITIONS LEDGER (FROM SECTION 07) ================= -->
-        <div class="honors-ledger-wrap" id="honors">
-          <div class="honors-ledger-top">
-            <h4 class="honors-ledger-heading">AWARDS, SCHOLARSHIPS &amp; COMPETITIONS</h4>
-            <div class="honors-filter-group" role="tablist" aria-label="Filter honors by category">
-              <button class="honors-filter-btn active" onclick="filterHonorsLedger('all', this)">All (9)</button>
-              <button class="honors-filter-btn" onclick="filterHonorsLedger('scholarship', this)">Scholarships</button>
-              <button class="honors-filter-btn" onclick="filterHonorsLedger('hackathon', this)">Hackathons</button>
-              <button class="honors-filter-btn" onclick="filterHonorsLedger('powerbi', this)">Power BI</button>
-            </div>
-          </div>
-
-          <div class="honors-ledger-table">
-            <div class="honor-ledger-head">
-              <span>#</span>
-              <span>HONOR / DISTINCTION</span>
-              <span>DETAILS</span>
-              <span>SCALE / RANK</span>
-              <span style="text-align: right;">ISSUER</span>
-            </div>
-
-            <div class="honor-ledger-row" data-honor-cat="scholarship">
-              <span class="honor-row-idx">01</span>
-              <span class="honor-row-title">Reliance Foundation UG Scholar</span>
-              <span class="honor-row-desc">Selected among 5,000 recipients from 125,000+ applicants nationwide</span>
-              <span class="honor-metric-pill honor-row-scale">5,000 / 125,000+</span>
-              <span class="honor-row-issuer">Reliance Foundation</span>
-            </div>
-
-            <div class="honor-ledger-row" data-honor-cat="scholarship">
-              <span class="honor-row-idx">02</span>
-              <span class="honor-row-title">Eastman PowerUp Eduskill 2026–27</span>
-              <span class="honor-row-desc">1 of 32 students selected from 10,000+ applicants nationwide (Top 0.3%)</span>
-              <span class="honor-metric-pill honor-row-scale">1 OF 32 NATIONWIDE</span>
-              <span class="honor-row-issuer">Eastman Chemical Co.</span>
-            </div>
-
-            <div class="honor-ledger-row" data-honor-cat="scholarship">
-              <span class="honor-row-idx">03</span>
-              <span class="honor-row-title">Institute Rank 1 Honor</span>
-              <span class="honor-row-desc">Two consecutive academic years (2024–25 &amp; 2025–26) in ETE</span>
-              <span class="honor-metric-pill honor-row-scale">9.84 CGPA · 2 YRS</span>
-              <span class="honor-row-issuer">MITS Gwalior</span>
-            </div>
-
-            <div class="honor-ledger-row" data-honor-cat="scholarship">
-              <span class="honor-row-idx">04</span>
-              <span class="honor-row-title">NPTEL Top 1% Achiever</span>
-              <span class="honor-row-desc">Digital Image Processing (87%, Elite + Silver; Top 1% of 2,200 students)</span>
-              <span class="honor-metric-pill honor-row-scale">TOP 1% · 87% ELITE</span>
-              <span class="honor-row-issuer">NPTEL / IIT Madras</span>
-            </div>
-
-            <div class="honor-ledger-row" data-honor-cat="hackathon">
-              <span class="honor-row-idx">05</span>
-              <span class="honor-row-title">Simhastha Mahakumbh Hackathon</span>
-              <span class="honor-row-desc">National Level Finalist, Top 22 of 1,800+ competing teams</span>
-              <span class="honor-metric-pill honor-row-scale">TOP 22 / 1,800+</span>
-              <span class="honor-row-issuer">Govt. of MP</span>
-            </div>
-
-            <div class="honor-ledger-row" data-honor-cat="hackathon">
-              <span class="honor-row-idx">06</span>
-              <span class="honor-row-title">KSP Datathon &amp; MANIT Bhopal</span>
-              <span class="honor-row-desc">Rank 29 KSP Datathon 2026 | Top 19 Finalist Teams, 2nd in Problem Statement</span>
-              <span class="honor-metric-pill honor-row-scale">RANK 29 · 2ND IN PS</span>
-              <span class="honor-row-issuer">KSP &amp; MANIT Bhopal</span>
-            </div>
-
-            <div class="honor-ledger-row" data-honor-cat="hackathon">
-              <span class="honor-row-idx">07</span>
-              <span class="honor-row-title">Multi-Hackathon National Finalist</span>
-              <span class="honor-row-desc">Hacksagon ABV-IIITM (2×) | Manipal Hackathon | Indore Police Hackathon</span>
-              <span class="honor-metric-pill honor-row-scale">4× NATIONAL FINALS</span>
-              <span class="honor-row-issuer">IIITM · Manipal · Police</span>
-            </div>
-
-            <div class="honor-ledger-row" data-honor-cat="powerbi">
-              <span class="honor-row-idx">08</span>
-              <span class="honor-row-title">Dashboard Masters, TechnoSapiens 2K26</span>
-              <span class="honor-row-desc">1st Place winner across competitive BI &amp; storytelling challenge</span>
-              <span class="honor-metric-pill honor-row-scale">1ST PLACE WINNER</span>
-              <span class="honor-row-issuer">IITM Janakpuri, Delhi</span>
-            </div>
-
-            <div class="honor-ledger-row" data-honor-cat="powerbi">
-              <span class="honor-row-idx">09</span>
-              <span class="honor-row-title">DATAVIZ, Dojo &amp; Dash-It-Up</span>
-              <span class="honor-row-desc">1st Place DATAVIZ Power BI &amp; Dashboard Dojo | 1st Runner-Up Dash-It-Up</span>
-              <span class="honor-metric-pill honor-row-scale">1ST PLACE &amp; RUNNER-UP</span>
-              <span class="honor-row-issuer">MITS Gwalior</span>
-            </div>
-          </div>
-
-          <div class="center-btn-row" style="margin-top: 8px;">
-            <a href="certificates.html" class="corner-btn corner-btn-fill">
-              <span class="c-mark c-tl"></span>
-              <span class="c-mark c-tr"></span>
-              <span class="c-mark c-bl"></span>
-              <span class="c-mark c-br"></span>
-              VIEW ALL VERIFIED CERTIFICATES &amp; CREDENTIALS →
-            </a>
-          </div>
-        </div>
-
       </div>
     </section>
 
-    <!-- ================= SECTION 06: .. services ================= -->
-    <section class="editorial-row" id="services">
-      <div class="track-rail-col">
-        <span class="track-section-num">06</span>
-        <span class="track-watermark-text">/services</span>
-      </div>
+    <!-- ==========================================================================
+         /03 LEADERSHIP & CAPABILITIES
+         ========================================================================== -->
+    <section class="editorial-section" id="about">
+      <div class="container">
+        <h2 class="section-index-heading">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2V22M2 12H22M4.9 4.9L19.1 19.1M19.1 4.9L4.9 19.1" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" />
+          </svg>
+          <span>/03 LEADERSHIP &amp; CAPABILITIES</span>
+        </h2>
 
-      <div class="track-main-col">
-        <div class="track-top-meta">SERVICES</div>
-
-        <h2 class="dotted-heading">services</h2>
-
-        <div class="services-list">
-
-          <!-- Service 01 -->
-          <div class="service-row-item">
-            <div class="service-info-col">
-              <h3>Business Intelligence &amp; DAX Architecture</h3>
-              <p>
-                End-to-end Power BI architecture, relational star schemas, complex DAX measures, automated ETL refresh
-                schedules, and executive KPI cockpit telemetry.
+        <!-- 2-Column Leadership Cards -->
+        <div class="leadership-grid-2">
+          <article class="flat-card">
+            <div>
+              <h3 class="leadership-card-title">President, Career Catalyst Club</h3>
+              <div class="leadership-meta">Sept 2025 – Present · MITS Gwalior</div>
+              <p class="leadership-body">
+                Leading a 28-member student team; organized four flagship career events, including the college's first
+                IPL Auction Simulation combining real-time bidding with quantitative analytics.
               </p>
             </div>
-            <div class="service-previews-col">
-              <div class="service-thumb-card"
-                onclick="openImageLightbox('Files/Project Img/ksp-dashboard.png', 'Power BI DAX Telemetry Architecture')">
-                <img src="Files/Project Img/ksp-dashboard.png" alt="KSP Intelligence">
-                <span class="thumb-caption">KSP INTELLIGENCE</span>
-              </div>
-              <div class="service-thumb-card"
-                onclick="openImageLightbox('Files/Project Img/Road Accidents.png', 'Highway Accident DAX Pipeline')">
-                <img src="Files/Project Img/Road Accidents.png" alt="Road Safety">
-                <span class="thumb-caption">HIGHWAY SAFETY</span>
-              </div>
+            <div class="system-tags-row" style="margin-bottom: 0;">
+              <span class="mono-tag-pill">28-Member Team</span>
+              <span class="mono-tag-pill">4 Career Events</span>
+              <span class="mono-tag-pill">IPL Auction Sim</span>
+            </div>
+          </article>
+
+          <article class="flat-card">
+            <div>
+              <h3 class="leadership-card-title">Alumni Coordinator — Dept. of ETE</h3>
+              <div class="leadership-meta">Aug 2025 – Aug 2026 · MITS Gwalior</div>
+              <p class="leadership-body">
+                Maintaining departmental alumni databases, organizing structured mentorship sessions, and strengthening
+                long-term professional guidance for 300+ students.
+              </p>
+            </div>
+            <div class="system-tags-row" style="margin-bottom: 0;">
+              <span class="mono-tag-pill">Alumni Relations</span>
+              <span class="mono-tag-pill">Mentorship</span>
+              <span class="mono-tag-pill">Database Management</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 3-Column Core Capabilities & Specializations -->
+        <h3 class="capabilities-subheading">CORE CAPABILITIES &amp; SPECIALIZATIONS</h3>
+
+        <div class="capabilities-grid-3">
+          <div class="flat-card">
+            <div>
+              <h4 class="capability-card-title">Business Intelligence &amp; DAX Architecture</h4>
+              <p class="capability-card-desc">
+                End-to-end Power BI architecture, relational star schemas, complex DAX measures, automated ETL refresh,
+                and executive KPI cockpit telemetry.
+              </p>
+            </div>
+            <div class="system-tags-row" style="margin-bottom: 0;">
+              <span class="mono-tag-pill">Power BI</span>
+              <span class="mono-tag-pill">DAX</span>
+              <span class="mono-tag-pill">Star Schema</span>
+              <span class="mono-tag-pill">Data Modeling</span>
             </div>
           </div>
 
-          <!-- Service 02 -->
-          <div class="service-row-item">
-            <div class="service-info-col">
-              <h3>Predictive Analytics &amp; Spatial Forensics</h3>
-              <p>
+          <div class="flat-card">
+            <div>
+              <h4 class="capability-card-title">Predictive Analytics &amp; Spatial Forensics</h4>
+              <p class="capability-card-desc">
                 Geospatial clustering, time-series forecasting, regression modeling, and statistical anomaly detection
                 across civic, police, and enterprise datasets.
               </p>
             </div>
-            <div class="service-previews-col">
-              <div class="service-thumb-card"
-                onclick="openImageLightbox('Files/Project Img/Dashboard.jpg', 'Smart Gullak — AI Personal Finance &amp; ESP32 RFID 2FA')">
-                <img src="Files/Project Img/Dashboard.jpg" alt="Smart Gullak Finance AI">
-                <span class="thumb-caption">SMART GULLAK</span>
-              </div>
-              <div class="service-thumb-card"
-                onclick="openImageLightbox('Files/Project Img/AP Election.png', 'AP Election Margin Dynamics')">
-                <img src="Files/Project Img/AP Election.png" alt="AP Elections">
-                <span class="thumb-caption">AP ELECTIONS</span>
-              </div>
+            <div class="system-tags-row" style="margin-bottom: 0;">
+              <span class="mono-tag-pill">Python</span>
+              <span class="mono-tag-pill">SQL</span>
+              <span class="mono-tag-pill">Geospatial</span>
+              <span class="mono-tag-pill">Forecasting</span>
             </div>
           </div>
 
-          <!-- Service 03 -->
-          <div class="service-row-item">
-            <div class="service-info-col">
-              <h3>Executive Design &amp; Data Storytelling</h3>
-              <p>
+          <div class="flat-card">
+            <div>
+              <h4 class="capability-card-title">Executive Design &amp; Data Storytelling</h4>
+              <p class="capability-card-desc">
                 Transforming dense analytical outputs into cognitive-optimized visual systems, executive presentations,
                 and publication-ready infographic dossiers.
               </p>
             </div>
-            <div class="service-previews-col">
-              <div class="service-thumb-card"
-                onclick="openImageLightbox('Files/Project Img/IPL Dashboard.png', 'IPL Player Valuation Dossier')">
-                <img src="Files/Project Img/IPL Dashboard.png" alt="IPL Valuation">
-                <span class="thumb-caption">IPL VALUATION</span>
-              </div>
-              <div class="service-thumb-card" onclick="location.href='posters.html'">
-                <img src="Files/Posters & Dashboards/Dataviz Dashboard.jpeg" alt="Design Collateral">
-                <span class="thumb-caption">21+ DESIGNS →</span>
-              </div>
+            <div class="system-tags-row" style="margin-bottom: 0;">
+              <span class="mono-tag-pill">Data Storytelling</span>
+              <span class="mono-tag-pill">UI/UX</span>
+              <span class="mono-tag-pill">Figma</span>
+              <span class="mono-tag-pill">Dashboard Design</span>
             </div>
           </div>
-
         </div>
-
-        <div class="center-btn-row">
-          <a href="#contact" class="corner-btn corner-btn-fill">
-            <span class="c-mark c-tl"></span>
-            <span class="c-mark c-tr"></span>
-            <span class="c-mark c-bl"></span>
-            <span class="c-mark c-br"></span>
-            CONTACT ME ↗
-          </a>
-        </div>
-
       </div>
     </section>
 
-    <!-- ================= SECTION 07: /faq ================= -->
-    <section class="editorial-row" id="faq">
-      <div class="track-rail-col">
-        <span class="track-section-num">07</span>
-        <span class="track-watermark-text">/faq</span>
-      </div>
+    <!-- ==========================================================================
+         /04 FAQ & TECHNICAL NOTES
+         ========================================================================== -->
+    <section class="editorial-section" id="faq">
+      <div class="container">
+        <h2 class="section-index-heading" style="margin-bottom: 8px;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2V22M2 12H22M4.9 4.9L19.1 19.1M19.1 4.9L4.9 19.1" stroke="#E85D2A" stroke-width="2.4"
+              stroke-linecap="round" />
+          </svg>
+          <span>/04 FAQ &amp; TECHNICAL NOTES</span>
+        </h2>
+        <p class="section-subcopy">Common questions on engineering architecture, validation methodology, and
+          availability.</p>
 
-      <div class="track-main-col">
-        <div class="track-top-meta">FAQ</div>
-
-        <h2 class="dotted-heading" style="margin-bottom: 1.2rem;">faq &amp; inquiries</h2>
-
-        <p class="faq-headline-statement">
-          Before you ask me about. There's what most people want to know.
-        </p>
-
-        <!-- Interactive FAQ Accordion -->
-        <div class="faq-accordion-list">
-
-          <div class="faq-accordion-item active">
-            <button class="faq-accordion-trigger" onclick="toggleFaqAccordion(this)">
-              <span>WHAT DATA &amp; BI TECH STACK DO YOU SPECIALIZE IN?</span>
-              <span class="faq-status-indicator"></span>
+        <div class="faq-stack">
+          <!-- FAQ 1 -->
+          <div class="faq-card active">
+            <button class="faq-trigger-btn" onclick="toggleFaqCard(this)" aria-expanded="true">
+              <span>What data &amp; BI stack do you specialize in?</span>
+              <span class="faq-right-meta">
+                <span class="faq-toggle-sign">−</span>
+              </span>
             </button>
-            <div class="faq-accordion-body">
-              <div class="faq-body-content">
-                My core stack is built around enterprise Power BI, complex DAX (iterators, context transition,
-                time-intelligence), SQL (PostgreSQL), Python (Pandas, NumPy, Scikit-learn), Zoho Catalyst, and MongoDB.
-                I focus on clean star-schema data modeling, ensuring high query performance and sub-second visual
-                refresh rates.
+            <div class="faq-answer-wrap">
+              <p class="faq-answer-text">
+                Enterprise Power BI, complex DAX (iterators, context transition, time intelligence), SQL (PostgreSQL,
+                MySQL), Python (Pandas, NumPy, FastAPI), and Excel modeling. Focused on clean star-schema architectures
+                and sub-second visual refresh rates.
+              </p>
+              <div class="system-tags-row" style="margin-bottom: 0;">
+                <span class="mono-tag-pill">Power BI</span>
+                <span class="mono-tag-pill">DAX</span>
+                <span class="mono-tag-pill">SQL</span>
+                <span class="mono-tag-pill">Python</span>
               </div>
             </div>
           </div>
 
-          <div class="faq-accordion-item">
-            <button class="faq-accordion-trigger" onclick="toggleFaqAccordion(this)">
-              <span>HOW DO YOU AUDIT DATA INTEGRITY AND STAR SCHEMA DESIGNS?</span>
-              <span class="faq-status-indicator"></span>
+          <!-- FAQ 2 -->
+          <div class="faq-card active">
+            <button class="faq-trigger-btn" onclick="toggleFaqCard(this)" aria-expanded="true">
+              <span>How do you validate star schemas and DAX performance?</span>
+              <span class="faq-right-meta">
+                <span class="faq-toggle-sign">−</span>
+              </span>
             </button>
-            <div class="faq-accordion-body">
-              <div class="faq-body-content">
-                Every project begins with a strict data audit: checking null distributions, cardinality, and referential
-                integrity. I design dimension tables with surrogate keys and isolate fact tables to prevent Cartesian
-                explosions and circular relationship traps in Power BI.
+            <div class="faq-answer-wrap">
+              <p class="faq-answer-text">
+                Through strict data lineage audits, null &amp; distribution checks, grain validation, star-schema
+                normalization, and DAX Studio query optimization prior to dashboard deployment.
+              </p>
+              <div class="system-tags-row" style="margin-bottom: 0;">
+                <span class="mono-tag-pill">DAX Studio</span>
+                <span class="mono-tag-pill">Star Schema</span>
+                <span class="mono-tag-pill">Data Auditing</span>
               </div>
             </div>
           </div>
 
-          <div class="faq-accordion-item">
-            <button class="faq-accordion-trigger" onclick="toggleFaqAccordion(this)">
-              <span>ARE YOU AVAILABLE FOR 2026 INTERNSHIPS OR ROLES?</span>
-              <span class="faq-status-indicator"></span>
+          <!-- FAQ 3 -->
+          <div class="faq-card active">
+            <button class="faq-trigger-btn" onclick="toggleFaqCard(this)" aria-expanded="true">
+              <span>Are you open to analytics, BI, or data engineering roles?</span>
+              <span class="faq-right-meta">
+                <span class="faq-status-pill">OPEN TO INTERNSHIPS &amp; ROLES 2026</span>
+                <span class="faq-toggle-sign">−</span>
+              </span>
             </button>
-            <div class="faq-accordion-body">
-              <div class="faq-body-content">
-                Yes. I am actively exploring high-impact Data Analyst, Business Intelligence Developer, or Analytics
-                Engineering internships and opportunities for 2026 where I can apply my analytical, modeling, and
-                presentation capabilities.
-              </div>
+            <div class="faq-answer-wrap">
+              <p class="faq-answer-text">
+                Yes, actively seeking Data Analytics, BI, and Data Engineering opportunities. Open to remote, hybrid, or
+                on-site roles globally.
+              </p>
             </div>
           </div>
 
-          <div class="faq-accordion-item">
-            <button class="faq-accordion-trigger" onclick="toggleFaqAccordion(this)">
-              <span>CAN YOU WORK WITH REMOTE OR DISTRIBUTED TEAMS?</span>
-              <span class="faq-status-indicator"></span>
+          <!-- FAQ 4 -->
+          <div class="faq-card active">
+            <button class="faq-trigger-btn" onclick="toggleFaqCard(this)" aria-expanded="true">
+              <span>Can I inspect original datasets, dashboards, and code?</span>
+              <span class="faq-right-meta">
+                <span class="faq-toggle-sign">−</span>
+              </span>
             </button>
-            <div class="faq-accordion-body">
-              <div class="faq-body-content">
-                Absolutely. I have extensive experience collaborating asynchronously across Git, cloud platforms, and
-                live telemetry dashboards with clean documentation, reproducible notebooks, and clear status milestones.
-              </div>
+            <div class="faq-answer-wrap">
+              <p class="faq-answer-text">
+                All featured systems include direct links to GitHub repositories, Power BI dashboards, or verified
+                dataset documentation.
+              </p>
             </div>
           </div>
-
-          <div class="faq-accordion-item">
-            <button class="faq-accordion-trigger" onclick="toggleFaqAccordion(this)">
-              <span>CAN I VERIFY AND ACCESS YOUR ORIGINAL DATASETS AND CODE?</span>
-              <span class="faq-status-indicator"></span>
-            </button>
-            <div class="faq-accordion-body">
-              <div class="faq-body-content">
-                Yes! All flagship projects feature direct download links to the primary raw datasets (e.g. road accident
-                telemetry, IPL auction records, AP election results) and public GitHub repositories for complete
-                verification.
-              </div>
-            </div>
-          </div>
-
         </div>
-
-        <!-- Still Have Questions Banner -->
-        <div class="faq-contact-card">
-          <div class="faq-contact-info">
-            <h4>Still have questions?</h4>
-            <p>
-              Feel free to get in touch — I'll gladly clarify the details and help you decide if this is the right fit
-              for your team or project.
-            </p>
-          </div>
-
-          <a href="mailto:magrawal09.contact@gmail.com" class="corner-btn corner-btn-fill"
-            onclick="copyContactEmail(); return false;">
-            <span class="c-mark c-tl"></span>
-            <span class="c-mark c-tr"></span>
-            <span class="c-mark c-bl"></span>
-            <span class="c-mark c-br"></span>
-            ASK ME ↗
-          </a>
-        </div>
-
       </div>
     </section>
 
   </main>
 
   <!-- ==========================================================================
-       CLOSING CONTACT & MASSIVE FOOTER (PRESERVED TOP-NOTCH DESIGN)
+       /05 GET IN TOUCH & FOOTER
        ========================================================================== -->
-  <footer class="closing-footer-section" id="contact">
-    <div class="closing-inner-container">
+  <footer class="contact-section" id="contact">
+    <div class="container">
+      <h2 class="section-index-heading">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="5" fill="#E85D2A" />
+          <path d="M12 2V5M12 19V22M2 12H5M19 12H22M4.9 4.9L7.1 7.1M16.9 16.9L19.1 19.1M19.1 4.9L16.9 7.1M7.1 16.9L4.9 19.1"
+            stroke="#E85D2A" stroke-width="2.2" stroke-linecap="round" />
+        </svg>
+        <span>/05 GET IN TOUCH</span>
+      </h2>
 
-      <!-- Top Channels Bar -->
-      <div class="closing-channels-bar">
-        <div class="closing-brand">MEDHAVI AGRAWAL</div>
-        <div class="closing-links">
-          <a href="https://www.linkedin.com/in/medhavi-agrawal/" target="_blank" rel="noopener">LINKEDIN</a>
-          <a href="https://github.com/m-agrawal09" target="_blank" rel="noopener">GITHUB</a>
-          <a href="mailto:magrawal09.contact@gmail.com">EMAIL</a>
-          <a href="Files/Resume_Medhavi Agrawal [Nov 2026].pdf" target="_blank" rel="noopener">RÉSUMÉ</a>
-          <a href="certificates.html">CERTIFICATES</a>
-          <a href="posters.html">POSTERS</a>
-        </div>
-      </div>
+      <div class="contact-display-headline">LET'S BUILD CLEAR DATA SYSTEMS.</div>
 
-      <!-- Available & CTA Row -->
-      <div class="closing-cta-strip">
-        <div class="closing-status-group">
-          <div class="closing-available-tag">
-            <span class="live-dot"></span>
-            <span>AVAILABLE FOR 2026 OPPORTUNITIES</span>
+      <div class="contact-cards-3">
+        <!-- Email Inquiry -->
+        <div class="flat-card">
+          <div>
+            <div class="contact-card-eyebrow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M22 6L12 13L2 6" />
+              </svg>
+              <span>EMAIL INQUIRY</span>
+            </div>
+            <div class="contact-card-value">magrawal09.contact@gmail.com</div>
           </div>
-          <h2 class="closing-headline">Let's work together</h2>
+          <button class="contact-inline-action" onclick="copyContactEmail()">
+            <span>Copy Email</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="9" y="9" width="13" height="13" rx="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </svg>
+          </button>
         </div>
 
-        <a href="mailto:magrawal09.contact@gmail.com" class="corner-btn corner-btn-dark">
-          <span class="c-mark c-tl"></span>
-          <span class="c-mark c-tr"></span>
-          <span class="c-mark c-bl"></span>
-          <span class="c-mark c-br"></span>
-          GET IN TOUCH ↗
-        </a>
-      </div>
-
-      <!-- Direct Contact Grid -->
-      <div class="footer-contact-grid">
-        <div class="footer-contact-card">
-          <span class="footer-contact-lbl">EMAIL INQUIRY</span>
-          <span class="footer-contact-val">magrawal09.contact@gmail.com</span>
-          <button class="btn-card-link" onclick="copyContactEmail()" style="align-self: flex-start;">COPY EMAIL</button>
+        <!-- Phone & WhatsApp -->
+        <div class="flat-card">
+          <div>
+            <div class="contact-card-eyebrow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span>PHONE &amp; WHATSAPP</span>
+            </div>
+            <div class="contact-card-value">+91 6299317545</div>
+          </div>
+          <a href="tel:+916299317545" class="contact-inline-action">Direct Call / WhatsApp →</a>
         </div>
 
-        <div class="footer-contact-card">
-          <span class="footer-contact-lbl">DIRECT PHONE / WHATSAPP</span>
-          <span class="footer-contact-val">+91 6299317545</span>
-          <a href="tel:+916299317545" class="btn-card-link" style="align-self: flex-start;">CALL / WHATSAPP ↗</a>
+        <!-- Location & Mobility -->
+        <div class="flat-card">
+          <div>
+            <div class="contact-card-eyebrow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>LOCATION &amp; MOBILITY</span>
+            </div>
+            <div class="contact-card-value">Gwalior, MP, India</div>
+          </div>
+          <div>
+            <span class="mono-tag-pill">Open to Remote &amp; On-Site</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bar -->
+      <div class="site-footer-bar">
+        <div>© 2026 Medhavi Agrawal · Data &amp; BI Engineer</div>
+
+        <div class="footer-center-links">
+          <a href="https://www.linkedin.com/in/medhavi-agrawal/" target="_blank" rel="noopener">[LinkedIn]</a>
+          <a href="https://github.com/m-agrawal09" target="_blank" rel="noopener">[GitHub]</a>
+          <a href="Files/Resume_Medhavi Agrawal [Nov 2026].pdf" target="_blank" rel="noopener">[Resume PDF]</a>
+          <a href="certificates.html">[Certificates]</a>
+          <a href="posters.html">[Designs]</a>
         </div>
 
-        <div class="footer-contact-card">
-          <span class="footer-contact-lbl">LOCATION &amp; MOBILITY</span>
-          <span class="footer-contact-val">Gwalior, MP, India</span>
-          <span class="metric-tag" style="align-self: flex-start;">OPEN TO REMOTE &amp; ON-SITE</span>
-        </div>
+        <a href="#top" class="footer-top-link">Back to Top ↑</a>
       </div>
-
-      <!-- Enormous Screen-Spanning Headline -->
-      <div class="massive-touch-wrapper">
-        <span class="massive-touch-text">GET IN TOUCH</span>
-      </div>
-
-      <!-- Glowing Amber Horizon Bar -->
-      <div class="horizon-glow-bar"></div>
-
-      <!-- Legal & Coordinates Strip -->
-      <div class="closing-legal-strip">
-        <div>© 2026 Medhavi Agrawal. All rights reserved.</div>
-        <div>GWALIOR, INDIA · REMOTE WORLDWIDE</div>
-      </div>
-
     </div>
   </footer>
 
   <!-- ==========================================================================
-       GLOBAL LIGHTBOX MODAL
+       PROJECT DETAIL MODAL
        ========================================================================== -->
-  <div class="global-lightbox-modal" id="globalLightbox" onclick="handleLightboxBackdrop(event)">
-    <div class="lightbox-content-box">
-      <button class="lightbox-close-btn" onclick="dismissLightbox()">[ESC / CLOSE ✕]</button>
-      <div class="lightbox-img-frame">
-        <img id="lightboxTargetImg" src="" alt="Enlarged Preview">
+  <div class="modal-backdrop" id="projectModalBackdrop" onclick="if(event.target.id==='projectModalBackdrop') closeProjectModal()">
+    <div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle">
+      <div class="modal-header-row">
+        <div>
+          <span class="mono-tag-pill" id="modalProjectMeta" style="margin-bottom: 8px; display: inline-block;"></span>
+          <h3 class="system-card-title" id="modalProjectTitle" style="font-size: 1.35rem; margin-bottom: 0;"></h3>
+        </div>
+        <button class="modal-close-pill" onclick="closeProjectModal()">CLOSE ✕</button>
       </div>
-      <div class="lightbox-caption-tag" id="lightboxTargetCaption"></div>
+
+      <div class="modal-img-stage">
+        <img id="modalProjectImg" src="" alt="Project Preview">
+      </div>
+
+      <p class="system-card-desc" id="modalProjectDesc" style="font-size: 0.96rem; margin-bottom: 16px;"></p>
+
+      <div class="system-tags-row" id="modalProjectTags" style="margin-bottom: 20px;"></div>
+
+      <div style="display: flex; gap: 12px; flex-wrap: wrap;" id="modalProjectActions"></div>
     </div>
   </div>
 
-  <!-- Toast Notification -->
+  <!-- Toast Badge -->
   <div class="toast-badge" id="toastBadge">
     <span id="toastBadgeText">Email copied to clipboard!</span>
   </div>
 
   <!-- ==========================================================================
-       INTERACTIVE JAVASCRIPT ENGINE & EXTRAORDINARY SIMULATOR
+       INTERACTIVE SCRIPTS
        ========================================================================== -->
-  <script type="module" src="Files/decrypted-text.js"></script>
-
   <script>
-    // 0. Visual Theme Controller with Dual-Key Persistence
+    // 1. Dual-Key Theme Controller
     function initTheme() {
       try {
-        const savedTheme = localStorage.getItem('theme') || localStorage.getItem('portfolio-theme') || 'dark';
+        const savedTheme = localStorage.getItem('theme') || localStorage.getItem('portfolio-theme') || 'light';
         const isLight = savedTheme === 'light';
         document.documentElement.setAttribute('data-theme', savedTheme);
         document.documentElement.classList.toggle('light-theme', isLight);
         document.body.classList.toggle('light-theme', isLight);
-        updateThemeToggleUI(isLight);
+        updateThemeIcons(isLight);
       } catch (e) { }
     }
 
     function togglePortfolioTheme() {
-      const isLight = document.body.classList.toggle('light-theme');
+      const isLight = !document.body.classList.contains('light-theme');
       const nextTheme = isLight ? 'light' : 'dark';
-      document.documentElement.classList.toggle('light-theme', isLight);
       document.documentElement.setAttribute('data-theme', nextTheme);
+      document.documentElement.classList.toggle('light-theme', isLight);
+      document.body.classList.toggle('light-theme', isLight);
       try {
         localStorage.setItem('theme', nextTheme);
         localStorage.setItem('portfolio-theme', nextTheme);
       } catch (e) { }
-      updateThemeToggleUI(isLight);
+      updateThemeIcons(isLight);
     }
 
-    function updateThemeToggleUI(isLight) {
+    function updateThemeIcons(isLight) {
       const sunIcon = document.getElementById('sunIcon');
       const moonIcon = document.getElementById('moonIcon');
       if (sunIcon && moonIcon) {
-        if (isLight) {
-          sunIcon.style.display = 'none';
-          moonIcon.style.display = 'inline-flex';
-        } else {
-          sunIcon.style.display = 'inline-flex';
-          moonIcon.style.display = 'none';
-        }
+        sunIcon.style.display = isLight ? 'none' : 'inline-flex';
+        moonIcon.style.display = isLight ? 'inline-flex' : 'none';
       }
     }
 
-    // Initialize theme immediately on DOM load
     document.addEventListener('DOMContentLoaded', initTheme);
     initTheme();
 
-    // 1. Live IST Clock Telemetry (optional)
-    function refreshLiveClock() {
-      const display = document.getElementById('liveClockDisplay');
-      if (!display) return;
-      const now = new Date();
-      const options = { timeZone: 'Asia/Kolkata', hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' };
-      const timeStr = now.toLocaleTimeString('en-GB', options);
-      const ms = String(Math.floor(now.getMilliseconds() / 100)).padStart(1, '0');
-      display.textContent = `GWALIOR / ${timeStr}.${ms} [IST]`;
-    }
-    if (document.getElementById('liveClockDisplay')) {
-      setInterval(refreshLiveClock, 100);
-      refreshLiveClock();
+    // 2. Mobile Navigation Menu
+    function toggleMobileMenu() {
+      const links = document.getElementById('siteNavLinks');
+      if (links) links.classList.toggle('open');
     }
 
-    // 2. Interactive Spotlight Cursor Follower on Hero
-    const heroSection = document.getElementById('hero');
-    const heroSpotlight = document.getElementById('heroSpotlight');
-    if (heroSection && heroSpotlight) {
-      heroSection.addEventListener('mousemove', (e) => {
-        const rect = heroSection.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        heroSpotlight.style.setProperty('--mouse-x', `${x}px`);
-        heroSpotlight.style.setProperty('--mouse-y', `${y}px`);
+    document.querySelectorAll('#siteNavLinks a').forEach(link => {
+      link.addEventListener('click', () => {
+        const links = document.getElementById('siteNavLinks');
+        if (links) links.classList.remove('open');
       });
-    }
+    });
 
-    // 3. 3D Parallax Tilt on Portrait Frame
-    const portraitFrame = document.getElementById('heroPortraitFrame');
-    const visualWrap = document.getElementById('heroVisualWrap');
-    if (portraitFrame && visualWrap) {
-      visualWrap.addEventListener('mousemove', (e) => {
-        const rect = visualWrap.getBoundingClientRect();
-        const x = e.clientX - rect.left - rect.width / 2;
-        const y = e.clientY - rect.top - rect.height / 2;
-        const rotX = -(y / rect.height) * 12;
-        const rotY = (x / rect.width) * 12;
-        portraitFrame.style.transform = `perspective(800px) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg) scale3d(1.02, 1.02, 1.02)`;
-      });
-
-      visualWrap.addEventListener('mouseleave', () => {
-        portraitFrame.style.transform = 'perspective(800px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
-      });
-    }
-
-    // 4. Interactive Project Dossier Tab Switcher
-    function switchDossierTab(projectKey, tabKey, btn) {
-      const card = document.getElementById(`card-${projectKey}`);
-      if (!card) return;
-
-      // Update Tab buttons
-      card.querySelectorAll('.dossier-tab-btn').forEach(b => b.classList.remove('active'));
+    // 3. Honors Category Filter
+    function filterHonors(category, btn) {
+      document.querySelectorAll('.honors-filter-bar .filter-pill-btn').forEach(b => b.classList.remove('active'));
       if (btn) btn.classList.add('active');
-
-      // Update Tab contents
-      card.querySelectorAll('.dossier-tab-content').forEach(c => c.classList.remove('active'));
-      const activeContent = document.getElementById(`${projectKey}-tab-${tabKey}`);
-      if (activeContent) activeContent.classList.add('active');
-    }
-
-    // 5. Interactive FAQ Accordion
-    function toggleFaqAccordion(triggerBtn) {
-      const item = triggerBtn.closest('.faq-accordion-item');
-      if (!item) return;
-      const isActive = item.classList.contains('active');
-
-      document.querySelectorAll('.faq-accordion-item').forEach(el => {
-        el.classList.remove('active');
-      });
-
-      if (!isActive) {
-        item.classList.add('active');
-      }
-    }
-
-    // 6. Honors Ledger Category Filter
-    function filterHonorsLedger(cat, btn) {
-      btn.parentElement.querySelectorAll('.honors-filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.querySelectorAll('[data-honor-cat]').forEach(row => {
-        const show = cat === 'all' || row.dataset.honorCat === cat;
+      document.querySelectorAll('#honors .honor-row').forEach(row => {
+        const show = category === 'all' || row.dataset.category === category;
         row.classList.toggle('is-hidden', !show);
       });
     }
 
-    // 7. Copy Email Helper with Toast
-    function copyContactEmail() {
-      const email = 'magrawal09.contact@gmail.com';
-      navigator.clipboard.writeText(email).then(() => {
-        showToast('Email copied to clipboard: ' + email);
-      }).catch(() => {
-        showToast('Contact: ' + email);
-      });
+    // 4. FAQ Accordion Toggles (+ / −)
+    function toggleFaqCard(triggerBtn) {
+      const card = triggerBtn.closest('.faq-card');
+      if (!card) return;
+      const isActive = card.classList.toggle('active');
+      triggerBtn.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+      const sign = triggerBtn.querySelector('.faq-toggle-sign');
+      if (sign) sign.textContent = isActive ? '−' : '+';
     }
 
-    function showToast(message) {
-      const toast = document.getElementById('toastBadge');
-      const text = document.getElementById('toastBadgeText');
-      if (!toast || !text) return;
-      text.textContent = message;
-      toast.classList.add('show');
-      setTimeout(() => {
-        toast.classList.remove('show');
-      }, 3000);
-    }
+    // 5. Project Detail Modal Data & Controller
+    const PROJECTS_DATA = {
+      ksp: {
+        meta: 'AUG – SEP 2026 · KARNATAKA STATE POLICE DATATHON (RANK 29)',
+        title: 'KSP Crime Intelligence Platform',
+        img: 'Files/Project Img/ksp-dashboard.png',
+        desc: 'Built an AI-powered crime intelligence platform for Karnataka State Police featuring geospatial crime hotspot maps, officer workload dashboards, temporal forecasting, and a bilingual (Kannada/English) AI insights layer for decision-ready reports.',
+        tags: ['React', 'Zoho Catalyst', 'Power BI', 'Python', 'Geospatial Maps'],
+        actionHref: 'https://ksp-crime-intelligence-50044050041.development.catalystappsail.in/#/',
+        actionLabel: 'Open Live Deployment ↗',
+        isDownload: false
+      },
+      gullak: {
+        meta: 'OCT 2026 · FINTECH ANALYTICS & HARDWARE 2FA',
+        title: 'Smart Gullak: AI Personal Finance Assistant',
+        img: 'Files/Project Img/Dashboard.jpg',
+        desc: 'Built an AI-powered personal finance assistant with transaction processing, affordability forecasting, and AI-assisted insights using React, Vite, Tailwind CSS, Recharts, and FastAPI. Integrated hardware two-factor authentication using an ESP32 and RC522 RFID reader.',
+        tags: ['React & Vite', 'Tailwind CSS', 'Recharts', 'Python FastAPI', 'ESP32 + RC522 RFID'],
+        actionHref: 'https://github.com/m-agrawal09',
+        actionLabel: 'View on GitHub ↗',
+        isDownload: false
+      },
+      road: {
+        meta: 'DEC 2025 · NATIONAL ROAD SAFETY ANALYTICS',
+        title: 'Road Accident Analysis & Safety Forensics',
+        img: 'Files/Project Img/Road Accidents.png',
+        desc: 'Built a multi-page Power BI dashboard with relational star-schema modeling, advanced DAX measures, and geospatial hotspot analysis to convert 1.4M+ nationwide accident records into actionable road safety insights.',
+        tags: ['Power BI', 'Advanced DAX', 'Power Query', 'Star Schema', '1.4M+ Records'],
+        actionHref: 'Files/accident_prediction_india.csv',
+        actionLabel: 'Download Dataset (CSV) ↓',
+        isDownload: true
+      },
+      ipl: {
+        meta: 'JAN 2026 · SPORTS ANALYTICS & BI',
+        title: 'IPL Mega Auction Analytics Dashboard',
+        img: 'Files/Project Img/IPL Dashboard.png',
+        desc: 'Built an interactive Power BI dashboard with advanced DAX and search-driven analytics to evaluate IPL mega auction spending, team composition, purse efficiency, and player performance.',
+        tags: ['Power BI', 'Advanced DAX', 'Search Analytics', 'Excel'],
+        actionHref: 'Files/IPL Dataset Final.xlsx',
+        actionLabel: 'Download Dataset (XLSX) ↓',
+        isDownload: true
+      },
+      ap: {
+        meta: 'JAN 2026 · ELECTORAL DATA TELEMETRY',
+        title: 'Andhra Pradesh Assembly Election Analytics',
+        img: 'Files/Project Img/AP Election.png',
+        desc: 'Developed an interactive Power BI dashboard with DAX-driven geo maps to analyze vote share, victory margins, and constituency-level results across the 2024 election.',
+        tags: ['Power BI', 'DAX Geo Maps', 'Electoral Analysis'],
+        actionHref: 'Files/APelections.csv',
+        actionLabel: 'Download Dataset (CSV) ↓',
+        isDownload: true
+      },
+      water: {
+        meta: 'EMBEDDED IOT · SENSOR FUSION TELEMETRY',
+        title: 'Autonomous Water Quality Monitoring System',
+        img: 'Files/Project Img/Water Quality Monitoring.jpg',
+        desc: 'Arduino microcontroller integration with multi-parameter sensor arrays measuring pH, turbidity, and dissolved solids with automated threshold alerts.',
+        tags: ['Arduino', 'Sensor Fusion', 'IoT Telemetry'],
+        actionHref: 'Files/Report_Water Quality Monitoring.pdf',
+        actionLabel: 'View Technical Report (PDF) ↗',
+        isDownload: false
+      }
+    };
 
-    // 8. Global Lightbox Controller
-    function openImageLightbox(src, caption) {
-      const modal = document.getElementById('globalLightbox');
-      const img = document.getElementById('lightboxTargetImg');
-      const cap = document.getElementById('lightboxTargetCaption');
-      if (!modal || !img) return;
-      img.src = src;
-      cap.textContent = caption || '';
-      modal.classList.add('active');
+    function openProjectModal(key) {
+      const data = PROJECTS_DATA[key];
+      const backdrop = document.getElementById('projectModalBackdrop');
+      if (!data || !backdrop) return;
+
+      document.getElementById('modalProjectMeta').textContent = data.meta;
+      document.getElementById('modalProjectTitle').textContent = data.title;
+      document.getElementById('modalProjectImg').src = data.img;
+      document.getElementById('modalProjectImg').alt = data.title;
+      document.getElementById('modalProjectDesc').textContent = data.desc;
+
+      const tagsEl = document.getElementById('modalProjectTags');
+      tagsEl.innerHTML = data.tags.map(t => `<span class="mono-tag-pill">${t}</span>`).join('');
+
+      const actionsEl = document.getElementById('modalProjectActions');
+      const dlAttr = data.isDownload ? 'download' : 'target="_blank" rel="noopener"';
+      actionsEl.innerHTML = `<a href="${data.actionHref}" ${dlAttr} class="btn-pill-dark">${data.actionLabel}</a>`;
+
+      backdrop.classList.add('active');
       document.body.style.overflow = 'hidden';
     }
 
-    function handleLightboxBackdrop(e) {
-      if (e.target.id === 'globalLightbox') {
-        dismissLightbox();
-      }
-    }
-
-    function dismissLightbox() {
-      const modal = document.getElementById('globalLightbox');
-      if (modal) {
-        modal.classList.remove('active');
+    function closeProjectModal() {
+      const backdrop = document.getElementById('projectModalBackdrop');
+      if (backdrop) {
+        backdrop.classList.remove('active');
         document.body.style.overflow = '';
       }
     }
 
+    document.querySelectorAll('.system-card').forEach(card => {
+      card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          card.click();
+        }
+      });
+    });
+
     document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') dismissLightbox();
+      if (e.key === 'Escape') closeProjectModal();
     });
 
-    // 9. Count-Up Animation for Numerical Stats
-    const countObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const el = entry.target;
-          const target = parseFloat(el.dataset.target);
-          const decimals = parseInt(el.dataset.decimals || '0', 10);
-          const suffix = el.dataset.suffix || '';
-          const prefix = el.dataset.prefix || '';
-          const duration = 1400;
-          const start = performance.now();
-          const startVal = decimals > 0 ? target * 0.75 : 0;
-
-          function tick(now) {
-            const progress = Math.min((now - start) / duration, 1);
-            const ease = 1 - Math.pow(1 - progress, 3);
-            const current = startVal + (target - startVal) * ease;
-            el.textContent = `${prefix}${decimals > 0 ? current.toFixed(decimals) : Math.round(current)}${suffix}`;
-            if (progress < 1) requestAnimationFrame(tick);
-          }
-          requestAnimationFrame(tick);
-          countObserver.unobserve(el);
-        }
+    // 6. One-Click Email Clipboard Toast
+    function copyContactEmail() {
+      const email = 'magrawal09.contact@gmail.com';
+      navigator.clipboard.writeText(email).then(() => {
+        showToast('Copied: ' + email);
+      }).catch(() => {
+        showToast('Email: ' + email);
       });
-    }, { threshold: 0.3 });
+    }
 
-    document.querySelectorAll('.count-up-stat').forEach(statEl => {
-      countObserver.observe(statEl);
-    });
+    function showToast(msg) {
+      const toast = document.getElementById('toastBadge');
+      const text = document.getElementById('toastBadgeText');
+      if (!toast || !text) return;
+      text.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2800);
+    }
 
-    // Subtle Scroll Reveal for Editorial Sections
-    const revealObs = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in-view');
-          revealObs.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.06 });
-
-    document.querySelectorAll('.editorial-row').forEach(row => {
-      row.classList.add('reveal-row');
-      revealObs.observe(row);
-    });
-
-    // Scroll Progress Bar & Navbar Scroll-Spy
-    const scrollProgressEl = document.getElementById('scrollProgressBar');
-    window.addEventListener('scroll', () => {
-      if (!scrollProgressEl) return;
-      const docMax = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = docMax > 0 ? (window.scrollY / docMax) * 100 : 0;
-      scrollProgressEl.style.width = `${pct}%`;
-    }, { passive: true });
-
-    const navAnchors = document.querySelectorAll('#siteNavLinks a[href^="#"]');
-    const spySections = Array.from(navAnchors).map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
-    const spyObserver = new IntersectionObserver((entries) => {
+    // 7. Scroll-Spy Navbar Highlight
+    const navLinks = document.querySelectorAll('#siteNavLinks a[href^="#"]');
+    const spyTargets = Array.from(navLinks).map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const spyObserver = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           const id = entry.target.getAttribute('id');
-          navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === `#${id}`));
+          navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === `#${id}`));
         }
       });
     }, { rootMargin: '-35% 0px -55% 0px' });
-    spySections.forEach(sec => spyObserver.observe(sec));
-
-    // Ambient Hero Spatial Constellation Canvas
-    (function initHeroCanvas() {
-      const canvas = document.getElementById('heroConstellationCanvas');
-      const hero = document.getElementById('hero');
-      if (!canvas || !hero) return;
-      const ctx = canvas.getContext('2d');
-      let w, h, nodes = [];
-      let mouse = { x: -999, y: -999 };
-
-      function resize() {
-        w = canvas.width = hero.offsetWidth;
-        h = canvas.height = hero.offsetHeight;
-        const count = Math.min(44, Math.floor((w * h) / 25000));
-        nodes = Array.from({ length: count }, () => ({
-          x: Math.random() * w,
-          y: Math.random() * h,
-          vx: (Math.random() - 0.5) * 0.32,
-          vy: (Math.random() - 0.5) * 0.32,
-          r: Math.random() * 1.4 + 0.8
-        }));
-      }
-
-      hero.addEventListener('mousemove', e => {
-        const rect = hero.getBoundingClientRect();
-        mouse.x = e.clientX - rect.left;
-        mouse.y = e.clientY - rect.top;
-      });
-      hero.addEventListener('mouseleave', () => { mouse.x = -999; mouse.y = -999; });
-      window.addEventListener('resize', resize);
-      resize();
-
-      function tick() {
-        ctx.clearRect(0, 0, w, h);
-        const isLight = document.body.classList.contains('light-theme');
-        const dotColor = isLight ? 'rgba(10, 10, 10, 0.18)' : 'rgba(255, 255, 255, 0.18)';
-        const linkColor = isLight ? 'rgba(10, 10, 10, 0.055)' : 'rgba(255, 255, 255, 0.045)';
-        const emberLink = 'rgba(255, 90, 0, 0.28)';
-
-        for (let i = 0; i < nodes.length; i++) {
-          const n = nodes[i];
-          n.x += n.vx;
-          n.y += n.vy;
-          if (n.x < 0 || n.x > w) n.vx *= -1;
-          if (n.y < 0 || n.y > h) n.vy *= -1;
-
-          ctx.fillStyle = dotColor;
-          ctx.beginPath();
-          ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-          ctx.fill();
-
-          for (let j = i + 1; j < nodes.length; j++) {
-            const m = nodes[j];
-            const dist = Math.hypot(n.x - m.x, n.y - m.y);
-            if (dist < 130) {
-              ctx.strokeStyle = linkColor;
-              ctx.lineWidth = 1;
-              ctx.beginPath();
-              ctx.moveTo(n.x, n.y);
-              ctx.lineTo(m.x, m.y);
-              ctx.stroke();
-            }
-          }
-
-          const mDist = Math.hypot(n.x - mouse.x, n.y - mouse.y);
-          if (mDist < 165) {
-            ctx.strokeStyle = emberLink;
-            ctx.lineWidth = 1;
-            ctx.beginPath();
-            ctx.moveTo(n.x, n.y);
-            ctx.lineTo(mouse.x, mouse.y);
-            ctx.stroke();
-          }
-        }
-        requestAnimationFrame(tick);
-      }
-      tick();
-    })();
-
-    // 10. Decrypted Text Trigger on Page Ready
-    window.addEventListener('DOMContentLoaded', () => {
-      if (window.initDecryptedText) {
-        window.initDecryptedText({
-          target: '#decryptedHeroTitle',
-          text: 'Data & BI Engineer.',
-          speed: 65,
-          maxIterations: 10,
-          animateOn: 'view',
-          characters: '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ&'
-        });
-      }
-    });
+    spyTargets.forEach(t => spyObserver.observe(t));
   </script>
 
 </body>
