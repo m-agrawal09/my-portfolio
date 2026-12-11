@@ -2250,19 +2250,44 @@ html:not(.motion-ready) .editorial-mark.coral {
   }
 }
 
-@keyframes stickerFloatA {
+/* Ambient Spin & Float on Stickers */
+@keyframes stickerSpinCW {
   0% { transform: translateY(0) rotate(0deg); }
-  100% { transform: translateY(-6px) rotate(12deg); }
+  50% { transform: translateY(-5px) rotate(180deg); }
+  100% { transform: translateY(0) rotate(360deg); }
 }
 
-@keyframes stickerFloatB {
+@keyframes stickerSpinCCW {
   0% { transform: translateY(0) rotate(0deg); }
-  100% { transform: translateY(5px) rotate(-14deg); }
+  50% { transform: translateY(5px) rotate(-180deg); }
+  100% { transform: translateY(0) rotate(-360deg); }
 }
 
 @keyframes badgeFloatGentle {
   0% { margin-bottom: 0; }
-  100% { margin-bottom: 4px; }
+  100% { margin-bottom: 5px; }
+}
+
+@keyframes pillRevealPop {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes timelineDotPop {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 @keyframes modalPopIn {
@@ -2336,35 +2361,68 @@ html.motion-ready .portrait-composition {
   animation: heroPortraitEnter 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
 }
 
-/* Portrait Interactive Mouse Parallax & Ambient Sticker Float */
+.site-nav-container {
+  transition: padding 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.site-nav.is-scrolled .site-nav-container {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+/* Portrait Interactive Mouse + Scroll Parallax & Ambient Sticker Spin */
 .geo-square-tl {
-  transform: translate3d(calc(var(--px, 0) * -9px), calc(var(--py, 0) * -9px), 0);
-  transition: transform 0.2s ease-out;
+  transform: translate3d(
+    calc(var(--px, 0) * -9px),
+    calc(var(--py, 0) * -9px + var(--hero-sy, 0) * -28px),
+    0
+  );
+  transition: transform 0.16s ease-out;
 }
 
 .geo-circle-tr {
-  transform: translate3d(calc(var(--px, 0) * 11px), calc(var(--py, 0) * -8px), 0);
-  transition: transform 0.2s ease-out;
+  transform: translate3d(
+    calc(var(--px, 0) * 11px),
+    calc(var(--py, 0) * -8px + var(--hero-sy, 0) * 34px),
+    0
+  );
+  transition: transform 0.16s ease-out;
 }
 
 .geo-circle-bl {
-  transform: translate3d(calc(var(--px, 0) * -11px), calc(var(--py, 0) * 9px), 0);
-  transition: transform 0.2s ease-out;
+  transform: translate3d(
+    calc(var(--px, 0) * -11px),
+    calc(var(--py, 0) * 9px + var(--hero-sy, 0) * -22px),
+    0
+  );
+  transition: transform 0.16s ease-out;
 }
 
 .geo-square-br {
-  transform: translate3d(calc(var(--px, 0) * 9px), calc(var(--py, 0) * 11px), 0);
-  transition: transform 0.2s ease-out;
+  transform: translate3d(
+    calc(var(--px, 0) * 9px),
+    calc(var(--py, 0) * 11px + var(--hero-sy, 0) * 26px),
+    0
+  );
+  transition: transform 0.16s ease-out;
 }
 
 .portrait-emerald-arch {
-  transform: translate3d(calc(var(--px, 0) * 4px), calc(var(--py, 0) * 4px), 0);
-  transition: transform 0.2s ease-out;
+  transform: translate3d(
+    calc(var(--px, 0) * 4px),
+    calc(var(--py, 0) * 4px + var(--hero-sy, 0) * 12px),
+    0
+  );
+  transition: transform 0.16s ease-out;
 }
 
 .portrait-float-badge {
-  transform: translate3d(calc(var(--px, 0) * -7px), calc(var(--py, 0) * -5px), 0);
-  transition: transform 0.22s ease-out, background-color 0.2s ease, color 0.2s ease;
+  transform: translate3d(
+    calc(var(--px, 0) * -7px),
+    calc(var(--py, 0) * -5px + var(--hero-sy, 0) * -14px),
+    0
+  );
+  transition: transform 0.18s ease-out, background-color 0.2s ease, color 0.2s ease;
 }
 
 .portrait-float-badge:hover {
@@ -2372,10 +2430,10 @@ html.motion-ready .portrait-composition {
   color: #141413;
 }
 
-html.motion-ready .sticker-tl { animation: stickerFloatA 4.2s ease-in-out infinite alternate; }
-html.motion-ready .sticker-mid-l { animation: stickerFloatB 4.8s ease-in-out 0.4s infinite alternate; }
-html.motion-ready .sticker-mid-r { animation: stickerFloatA 5.1s ease-in-out 0.7s infinite alternate; }
-html.motion-ready .sticker-br { animation: stickerFloatB 4.4s ease-in-out 0.2s infinite alternate; }
+html.motion-ready .sticker-tl { animation: stickerSpinCW 18s linear infinite; }
+html.motion-ready .sticker-mid-l { animation: stickerSpinCCW 22s linear infinite; }
+html.motion-ready .sticker-mid-r { animation: stickerSpinCW 24s linear infinite; }
+html.motion-ready .sticker-br { animation: stickerSpinCCW 20s linear infinite; }
 
 html.motion-ready .badge-rank-1 { animation: badgeFloatGentle 3.6s ease-in-out infinite alternate; }
 html.motion-ready .badge-ksp { animation: badgeFloatGentle 4.2s ease-in-out 0.5s infinite alternate; }
@@ -2415,14 +2473,51 @@ html.motion-ready .reveal-el.is-revealed {
 }
 
 .section-index-heading svg {
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: rotate(calc(var(--section-spin, 0) * 180deg));
+  transition: transform 0.14s linear;
 }
 
-.editorial-section:hover .section-index-heading svg,
-.credential-subsection:hover .section-index-heading svg,
-.contact-section:hover .section-index-heading svg {
-  transform: rotate(45deg);
+/* Scroll-Triggered Timeline Draw, Card Stagger Children & Waterfall Reveals */
+html.motion-ready .role-timeline-list::before {
+  transform-origin: top center;
+  transform: scaleY(0);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.12s;
 }
+
+html.motion-ready .roles-timeline-card.is-revealed .role-timeline-list::before {
+  transform: scaleY(1);
+}
+
+html.motion-ready .roles-timeline-card.is-revealed .role-timeline-dot {
+  animation: timelineDotPop 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+html.motion-ready .roles-timeline-card.is-revealed .role-timeline-item:nth-child(1) .role-timeline-dot { animation-delay: 0.16s; }
+html.motion-ready .roles-timeline-card.is-revealed .role-timeline-item:nth-child(2) .role-timeline-dot { animation-delay: 0.3s; }
+html.motion-ready .roles-timeline-card.is-revealed .role-timeline-item:nth-child(3) .role-timeline-dot { animation-delay: 0.44s; }
+html.motion-ready .roles-timeline-card.is-revealed .role-timeline-item:nth-child(4) .role-timeline-dot { animation-delay: 0.58s; }
+
+html.motion-ready .system-card.is-revealed .mono-tag-pill {
+  animation: pillRevealPop 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+html.motion-ready .system-card.is-revealed .mono-tag-pill:nth-child(1) { animation-delay: 0.08s; }
+html.motion-ready .system-card.is-revealed .mono-tag-pill:nth-child(2) { animation-delay: 0.16s; }
+html.motion-ready .system-card.is-revealed .mono-tag-pill:nth-child(3) { animation-delay: 0.24s; }
+
+html.motion-ready .system-card.is-revealed .preview-badge-pill {
+  animation: pillRevealPop 0.42s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both;
+}
+
+html.motion-ready .toolkit-card.is-revealed .toolkit-item {
+  animation: rowFadeIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+html.motion-ready .toolkit-card.is-revealed .toolkit-item:nth-child(1) { animation-delay: 0.06s; }
+html.motion-ready .toolkit-card.is-revealed .toolkit-item:nth-child(2) { animation-delay: 0.13s; }
+html.motion-ready .toolkit-card.is-revealed .toolkit-item:nth-child(3) { animation-delay: 0.20s; }
+html.motion-ready .toolkit-card.is-revealed .toolkit-item:nth-child(4) { animation-delay: 0.27s; }
+html.motion-ready .toolkit-card.is-revealed .toolkit-item:nth-child(5) { animation-delay: 0.34s; }
 
 .btn-pill-dark,
 .btn-pill-outline,

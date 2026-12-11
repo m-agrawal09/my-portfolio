@@ -17,12 +17,41 @@
   document.body.prepend(progressTrack);
 
   let scrollTicking = false;
-  function updateScrollProgress() {
+  const siteNav = document.getElementById('siteNav');
+  const heroSection = document.getElementById('hero');
+  const composition = document.querySelector('.portrait-composition');
+  const sectionHeadings = Array.from(document.querySelectorAll('.section-index-heading'));
+
+  function updateScrollDrivenAnimations() {
     scrollTicking = false;
     const doc = document.documentElement;
-    const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
-    const ratio = Math.min(1, Math.max(0, window.scrollY / maxScroll));
+    const scrollY = window.scrollY;
+    const vh = window.innerHeight || 1;
+    const maxScroll = Math.max(1, doc.scrollHeight - vh);
+    const ratio = Math.min(1, Math.max(0, scrollY / maxScroll));
     progressBar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+
+    if (siteNav) {
+      siteNav.classList.toggle('is-scrolled', scrollY > 36);
+    }
+
+    if (prefersReduced) return;
+
+    // Scroll-linked hero backdrop vertical drift (0 -> 1 over hero height)
+    if (heroSection && composition) {
+      const heroRect = heroSection.getBoundingClientRect();
+      const heroProgress = Math.min(1.2, Math.max(0, -heroRect.top / Math.max(1, heroRect.height)));
+      composition.style.setProperty('--hero-sy', heroProgress.toFixed(3));
+    }
+
+    // Continuous scroll-linked rotation on each section's geometric star/mark icon
+    sectionHeadings.forEach(heading => {
+      const rect = heading.getBoundingClientRect();
+      if (rect.top <= vh && rect.bottom >= -120) {
+        const localProgress = Math.min(1, Math.max(0, (vh - rect.top) / (vh + 160)));
+        heading.style.setProperty('--section-spin', localProgress.toFixed(3));
+      }
+    });
   }
 
   window.addEventListener(
@@ -30,12 +59,12 @@
     () => {
       if (!scrollTicking) {
         scrollTicking = true;
-        window.requestAnimationFrame(updateScrollProgress);
+        window.requestAnimationFrame(updateScrollDrivenAnimations);
       }
     },
     { passive: true }
   );
-  updateScrollProgress();
+  updateScrollDrivenAnimations();
 
   if (prefersReduced) return;
 
@@ -47,12 +76,16 @@
     '.toolkit-editorial-note',
     '.system-card',
     '.toolkit-card',
+    '.archive-filter-bar',
+    '.archive-list-col',
     '.archive-preview-card',
     '.roles-timeline-card',
     '.flat-card',
+    '.honors-filter-bar',
     '.honors-ledger-box',
     '.credential-thumb-card',
     '.faq-card',
+    '.contact-display-headline',
     '.contact-social-tile',
     '.cert-header-block',
     '.designs-header-block',
@@ -149,7 +182,6 @@
 
   // 5. Hero Portrait Interactive Mouse Parallax (Fine Pointer Desktop)
   const stage = document.querySelector('.hero-portrait-stage');
-  const composition = document.querySelector('.portrait-composition');
   if (stage && composition && window.matchMedia('(pointer: fine)').matches) {
     let targetX = 0;
     let targetY = 0;
