@@ -17,7 +17,7 @@
   <meta property="og:image" content="Files/img.png">
 
   <!-- Stylesheet & Favicon -->
-  <link rel="stylesheet" href="styles/styles.css?v=4.6">
+  <link rel="stylesheet" href="styles/styles.css?v=4.7">
   <link rel="icon" type="image/svg+xml" href="Files/Icons/favicon.svg">
 
   <!-- Zero-Flicker Theme Init (Light Default matching editorial specification) -->
@@ -113,7 +113,7 @@
 
           <h1 class="hero-display-headline">
             Data Into Clear<br>
-            <span class="ochre-word-pill">Decisions.</span>
+            <span class="ochre-word-pill" id="decryptedDecisions" title="Hover or click to scramble">Decisions.</span>
           </h1>
 
           <p class="hero-intro-copy">
@@ -130,7 +130,7 @@
           <div class="hero-metrics-pair">
             <div class="hero-metric-card">
               <div class="hero-metric-top">
-                <span class="hero-metric-val">9.84 CGPA</span>
+                <span class="hero-metric-val" id="metricCgpa">9.84 CGPA</span>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="#249E5A" stroke="#141413" stroke-width="1.3"
                   aria-hidden="true">
                   <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
@@ -141,7 +141,7 @@
 
             <div class="hero-metric-card">
               <div class="hero-metric-top">
-                <span class="hero-metric-val">Rank 29</span>
+                <span class="hero-metric-val" id="metricRank">Rank 29</span>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <circle cx="12" cy="9" r="6" fill="#F2A900" stroke="#141413" stroke-width="1.4" />
                   <path d="M9 14L8 22L12 19.5L16 22L15 14" fill="#E85D2A" stroke="#141413" stroke-width="1.3"
@@ -1806,9 +1806,12 @@
         badgeEl.className = `preview-badge-pill ${data.badgeClass || 'bg-emerald'}`;
       }
       if (metaEl) metaEl.textContent = data.meta ? data.meta.split('·')[0].trim() : 'ARCHIVE';
-      if (imgEl) {
+      if (imgEl && imgEl.getAttribute('src') !== data.img) {
+        imgEl.classList.remove('is-swapping');
+        void imgEl.offsetWidth;
         imgEl.src = data.img;
         imgEl.alt = data.title;
+        imgEl.classList.add('is-swapping');
       }
       if (titleEl) titleEl.textContent = data.title;
       if (descEl) descEl.textContent = data.summary || (rowEl ? rowEl.querySelector('.archive-row-summary')?.textContent : '') || data.outcome;
@@ -1924,6 +1927,24 @@
       syncBackToTop();
       backToTopBtn.addEventListener('click', () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+  </script>
+
+  <script src="Files/portfolio-motion.js" defer></script>
+  <script type="module">
+    import { initDecryptedText } from './Files/decrypted-text.js';
+    const prefersReduced = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!prefersReduced) {
+      initDecryptedText({
+        target: '#decryptedDecisions',
+        text: 'Decisions.',
+        speed: 65,
+        sequential: true,
+        revealDirection: 'start',
+        useOriginalCharsOnly: true,
+        animateOn: 'inViewHover',
+        startDelay: 250
       });
     }
   </script>
