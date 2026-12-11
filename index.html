@@ -17,7 +17,7 @@
   <meta property="og:image" content="Files/img.png">
 
   <!-- Stylesheet & Favicon -->
-  <link rel="stylesheet" href="styles/styles.css?v=2.4">
+  <link rel="stylesheet" href="styles/styles.css?v=3.7">
   <link rel="icon" type="image/svg+xml" href="Files/Icons/favicon.svg">
 
   <!-- Zero-Flicker Theme Init (Light Default matching editorial specification) -->
@@ -116,9 +116,8 @@
           </h1>
 
           <p class="hero-intro-copy">
-            Building sub-second Power BI architectures, spatial intelligence systems, and predictive ML pipelines.
-            B.Tech in Electronics &amp; Telecommunication at MITS Gwalior (9.84 CGPA, Institute Rank 1). KSP Datathon
-            Finalist.
+            B.Tech ETE student at MITS Gwalior (9.84 CGPA, Rank 1) turning raw datasets into clear KPIs and
+            decision-ready Power BI, SQL, and Python systems—while exploring Machine Learning for predictive insights.
           </p>
 
           <div class="hero-cta-row">
@@ -203,10 +202,25 @@
 
   <main>
 
+    <div class="container">
+      <p class="toolkit-editorial-note">
+        I’m Medhavi Agrawal, a B.Tech Electronics &amp; Telecommunication student at MITS Gwalior (<mark
+          class="editorial-mark emerald">9.84 CGPA</mark>) focused on turning raw, messy data into <mark
+          class="editorial-mark">clear KPIs and decision-ready insights</mark>. Using <mark
+          class="editorial-mark emerald">SQL, Python, Power BI, DAX, and Excel</mark>, I build structured dashboards and
+        analytical workflows—spanning crime intelligence, multi-year road safety trends, election and auction
+        analytics, and timed dashboard sprints—while also exploring <mark class="editorial-mark coral">Machine
+          Learning</mark> for predictive and pattern-driven analysis. Alongside analytics, I enjoy building end-to-end
+        systems like <mark class="editorial-mark">Smart Gullak</mark> and hardware prototypes, and leading teams as
+        <mark class="editorial-mark coral">President of the Career Catalyst Club</mark>—bringing strong data hygiene,
+        structured thinking, and execution under pressure.
+      </p>
+    </div>
+
     <!-- ==========================================================================
          /01 FEATURED SYSTEMS (3-COLUMN EQUAL-HEIGHT GRID)
          ========================================================================== -->
-    <section class="editorial-section" id="work">
+    <section class="editorial-section work-after-note" id="work">
       <div class="container">
         <div class="section-header-row">
           <h2 class="section-index-heading">
@@ -216,10 +230,8 @@
               <rect x="2" y="11" width="7" height="7" rx="2" fill="#E85D2A" />
               <circle cx="14.5" cy="14.5" r="3.5" fill="#E85D2A" />
             </svg>
-            <span>FEATURED SYSTEMS</span>
+            <span>FEATURED PROJECTS</span>
           </h2>
-
-          <a href="posters.html" class="contact-inline-action">View 21+ Dashboards &amp; Visuals →</a>
         </div>
 
         <div class="featured-systems-grid">
@@ -240,9 +252,12 @@
             </div>
 
             <div class="system-preview-box tint-emerald">
-              <span class="preview-badge-pill bg-emerald">Rank 29</span>
               <div class="system-preview-img-wrap">
                 <img src="Files/Project Img/ksp-dashboard.png" alt="KSP Crime Intelligence Dashboard" loading="lazy">
+              </div>
+              <div class="preview-footer-bar">
+                <span class="preview-badge-pill bg-emerald">Rank 29</span>
+                <span class="preview-case-trigger">View Case Study →</span>
               </div>
             </div>
           </article>
@@ -263,32 +278,39 @@
             </div>
 
             <div class="system-preview-box tint-ochre">
-              <span class="preview-badge-pill bg-ochre">IoT &amp; AI</span>
               <div class="system-preview-img-wrap">
                 <img src="Files/Project Img/Dashboard.jpg" alt="Smart Gullak Financial Dashboard" loading="lazy">
+              </div>
+              <div class="preview-footer-bar">
+                <span class="preview-badge-pill bg-ochre">IoT &amp; AI</span>
+                <span class="preview-case-trigger">View Case Study →</span>
               </div>
             </div>
           </article>
 
-          <!-- Card 3: Road Accident Forensics -->
-          <article class="system-card" onclick="openProjectModal('road')" tabindex="0" role="button"
-            aria-label="Inspect Road Accident Forensics System">
+          <!-- Card 3: Automotive Sales & Margin BI -->
+          <article class="system-card" onclick="openProjectModal('automotive')" tabindex="0" role="button"
+            aria-label="Inspect Automotive Sales & Margin BI System">
             <div>
-              <h3 class="system-card-title">ROAD ACCIDENT FORENSICS</h3>
+              <h3 class="system-card-title">AUTOMOTIVE SALES &amp; MARGIN BI</h3>
               <div class="system-tags-row">
                 <span class="mono-tag-pill">Power BI</span>
+                <span class="mono-tag-pill">Power Query</span>
                 <span class="mono-tag-pill">DAX</span>
-                <span class="mono-tag-pill">1.4M+ Records</span>
               </div>
               <p class="system-card-desc">
-                Nationwide traffic accident safety telemetry, geospatial modeling, and executive decision reports.
+                60-minute Dashboard Masters 1st-place sprint covering 33 companies across 77 cities, engine power
+                rankings, and fuel-type insights.
               </p>
             </div>
 
-            <div class="system-preview-box tint-coral">
-              <span class="preview-badge-pill bg-coral">Safety Analytics</span>
+            <div class="system-preview-box tint-emerald">
               <div class="system-preview-img-wrap">
-                <img src="Files/Project Img/Road Accidents.png" alt="Road Accident Forensics Dashboard" loading="lazy">
+                <img src="Files/Project Img/Car Sales.jpg" alt="Automotive Sales & Margin BI Dashboard" loading="lazy">
+              </div>
+              <div class="preview-footer-bar">
+                <span class="preview-badge-pill bg-emerald">1st Place · 60-Min Sprint</span>
+                <span class="preview-case-trigger">View Case Study →</span>
               </div>
             </div>
           </article>
@@ -297,7 +319,9 @@
 
         <div class="systems-archive-row">
           <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
-            <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-secondary);">MORE SYSTEMS:</span>
+            <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-secondary);">MORE
+              SYSTEMS:</span>
+            <button class="mono-tag-pill" onclick="openProjectModal('road')">Road Accident Forensics ↗</button>
             <button class="mono-tag-pill" onclick="openProjectModal('ipl')">IPL Auction Valuation ↗</button>
             <button class="mono-tag-pill" onclick="openProjectModal('ap')">AP Election Forensics ↗</button>
             <button class="mono-tag-pill" onclick="openProjectModal('water')">Water Quality IoT ↗</button>
@@ -309,95 +333,364 @@
     </section>
 
     <!-- ==========================================================================
-         /02 HONORS, SCHOLARSHIPS & CREDENTIALS
+         TOOLKIT (4-COLUMN MATRIX)
          ========================================================================== -->
-    <section class="editorial-section" id="honors">
+    <section class="editorial-section" id="toolkit">
+      <div class="container">
+        <h2 class="section-index-heading" style="margin-bottom: 22px;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="7" height="7" rx="2" fill="#249E5A" />
+            <rect x="11" y="2" width="7" height="7" rx="2" fill="#F2A900" />
+            <rect x="2" y="11" width="7" height="7" rx="2" fill="#E85D2A" />
+            <circle cx="14.5" cy="14.5" r="3.5" fill="currentColor" />
+          </svg>
+          <span>TOOLKIT</span>
+        </h2>
+
+        <div class="toolkit-grid-4">
+          <!-- Column 1: Analytics & BI -->
+          <div class="toolkit-card">
+            <h3 class="toolkit-card-head">ANALYTICS &amp; BI</h3>
+            <div class="toolkit-list">
+              <div class="toolkit-item">
+                <span class="toolkit-name">Power BI</span>
+                <span class="toolkit-level">ADVANCED</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">SQL (PostgreSQL/MySQL)</span>
+                <span class="toolkit-level">ADVANCED</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">MS Excel (VBA/Formulas)</span>
+                <span class="toolkit-level">EXPERT</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">Advanced DAX</span>
+                <span class="toolkit-level">ADVANCED</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">Power Query &amp; M</span>
+                <span class="toolkit-level">ADVANCED</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Programming & Data -->
+          <div class="toolkit-card">
+            <h3 class="toolkit-card-head">PROGRAMMING &amp; DATA</h3>
+            <div class="toolkit-list">
+              <div class="toolkit-item">
+                <span class="toolkit-name">Python</span>
+                <span class="toolkit-level">ADVANCED</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">Pandas &amp; DataFrames</span>
+                <span class="toolkit-level">EXPERT</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">NumPy</span>
+                <span class="toolkit-level">ADVANCED</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">Scikit-learn</span>
+                <span class="toolkit-level">INTERMEDIATE</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">Matplotlib &amp; Seaborn</span>
+                <span class="toolkit-level">ADVANCED</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3: Creative & Visual -->
+          <div class="toolkit-card">
+            <h3 class="toolkit-card-head">CREATIVE &amp; VISUAL</h3>
+            <div class="toolkit-list">
+              <div class="toolkit-item">
+                <span class="toolkit-name">Figma (UI/UX)</span>
+                <span class="toolkit-level">ADVANCED</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">Canva</span>
+                <span class="toolkit-level">EXPERT</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">Executive Presentations</span>
+                <span class="toolkit-level">EXPERT</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">Data Storytelling</span>
+                <span class="toolkit-level">EXPERT</span>
+              </div>
+            </div>
+            <div class="toolkit-card-cta">
+              <a href="posters.html" class="btn-pill-dark toolkit-cta-btn">EXPLORE ALL VISUAL DESIGNS →</a>
+            </div>
+          </div>
+
+          <!-- Column 4: Systems & Dev -->
+          <div class="toolkit-card">
+            <h3 class="toolkit-card-head">SYSTEMS &amp; DEV</h3>
+            <div class="toolkit-list">
+              <div class="toolkit-item">
+                <span class="toolkit-name">Git &amp; GitHub</span>
+                <span class="toolkit-level">ADVANCED</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">Arduino &amp; IoT</span>
+                <span class="toolkit-level">ADVANCED</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">HTML5 &amp; CSS3</span>
+                <span class="toolkit-level">ADVANCED</span>
+              </div>
+              <div class="toolkit-item">
+                <span class="toolkit-name">Tailwind &amp; React</span>
+                <span class="toolkit-level">INTERMEDIATE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PROJECTS ARCHIVE (FILTERABLE LIST + RIGHT-SIDE IMAGE PREVIEW)
+         ========================================================================== -->
+    <section class="editorial-section" id="archive">
       <div class="container">
         <h2 class="section-index-heading" style="margin-bottom: 20px;">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M12 2V22M2 12H22M4.9 4.9L19.1 19.1M19.1 4.9L4.9 19.1" stroke="currentColor" stroke-width="2.2"
               stroke-linecap="round" />
           </svg>
-          <span>RECOGNITION &amp; HONORS</span>
+          <span>PROJECTS ARCHIVE</span>
         </h2>
 
-        <div class="honors-filter-bar" role="tablist" aria-label="Filter honors by category">
-          <button class="filter-pill-btn active" onclick="filterHonors('all', this)">All</button>
-          <button class="filter-pill-btn" onclick="filterHonors('hackathons', this)">Hackathons</button>
-          <button class="filter-pill-btn" onclick="filterHonors('bi', this)">BI Contests</button>
+        <div class="archive-filter-bar" role="tablist" aria-label="Filter projects archive by category">
+          <button class="filter-pill-btn active" onclick="filterArchive('all', this)">All</button>
+          <button class="filter-pill-btn" onclick="filterArchive('dashboards', this)">Dashboards</button>
+          <button class="filter-pill-btn" onclick="filterArchive('hardware', this)">Hardware &amp; Research</button>
         </div>
 
-        <div class="honors-ledger-box">
-          <div class="honor-row" data-category="scholarships">
-            <div>
-              <div class="honor-title">Reliance Foundation UG Scholar</div>
-              <div class="honor-desc">Selected among 5,000 recipients from 125,000+ applicants nationwide</div>
+        <div class="archive-split-grid">
+          <!-- Left Column: Compact Bordered Project Rows -->
+          <div class="archive-list-col" id="archiveListCol">
+            <div class="archive-row active-preview" data-key="ksp" data-category="dashboards" tabindex="0"
+              role="button" onmouseenter="previewArchiveProject('ksp', this)"
+              onfocus="previewArchiveProject('ksp', this)" onclick="openProjectModal('ksp')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">KSP Crime Intelligence Platform</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">Power BI</span>
+                    <span class="mono-tag-pill">Python</span>
+                    <span class="mono-tag-pill">Geospatial</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">Rank 29 Finalist · AI crime intelligence with geospatial maps and officer dashboards.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
             </div>
-            <div class="honor-org">National · 2025</div>
-            <span class="honor-pill ochre">Scholarship · Top 4%</span>
+
+            <div class="archive-row" data-key="gullak" data-category="hardware" tabindex="0" role="button"
+              onmouseenter="previewArchiveProject('gullak', this)" onfocus="previewArchiveProject('gullak', this)"
+              onclick="openProjectModal('gullak')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">Smart Gullak: AI Finance</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">FastAPI</span>
+                    <span class="mono-tag-pill">ESP32</span>
+                    <span class="mono-tag-pill">RFID 2FA</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">AI Finance &amp; Hardware · Affordability forecasting with ESP32 RFID authentication.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
+            </div>
+
+            <div class="archive-row" data-key="automotive" data-category="dashboards" tabindex="0" role="button"
+              onmouseenter="previewArchiveProject('automotive', this)"
+              onfocus="previewArchiveProject('automotive', this)" onclick="openProjectModal('automotive')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">Automotive Sales &amp; Margin Dashboard</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">Power BI</span>
+                    <span class="mono-tag-pill">Power Query</span>
+                    <span class="mono-tag-pill">DAX</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">1st Place, Dashboard Masters 2026 · 33 Companies · 77 Cities sprint insights.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
+            </div>
+
+            <div class="archive-row" data-key="ipl" data-category="dashboards" tabindex="0" role="button"
+              onmouseenter="previewArchiveProject('ipl', this)" onfocus="previewArchiveProject('ipl', this)"
+              onclick="openProjectModal('ipl')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">MITS IPL Mega Auction 2026 Dashboard</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">Power BI</span>
+                    <span class="mono-tag-pill">DAX</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">Multi-page auction &amp; player analytics evaluating purse spend and squad balance.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
+            </div>
+
+            <div class="archive-row" data-key="india-election" data-category="dashboards" tabindex="0"
+              role="button" onmouseenter="previewArchiveProject('india-election', this)"
+              onfocus="previewArchiveProject('india-election', this)" onclick="openProjectModal('india-election')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">India General Elections 2024 Analytics Dashboard</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">Power BI</span>
+                    <span class="mono-tag-pill">DAX</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">Constituency, vote share &amp; regional trends across parliamentary seats.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
+            </div>
+
+            <div class="archive-row" data-key="ap" data-category="dashboards" tabindex="0" role="button"
+              onmouseenter="previewArchiveProject('ap', this)" onfocus="previewArchiveProject('ap', this)"
+              onclick="openProjectModal('ap')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">Andhra Pradesh Assembly Election Analysis 2024</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">Power BI</span>
+                    <span class="mono-tag-pill">DAX</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">Seat &amp; party dynamics analysis with interactive DAX geographic constituency maps.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
+            </div>
+
+            <div class="archive-row" data-key="road" data-category="dashboards" tabindex="0" role="button"
+              onmouseenter="previewArchiveProject('road', this)" onfocus="previewArchiveProject('road', this)"
+              onclick="openProjectModal('road')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">Road Accident Analysis in India (2018–2023)</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">Power BI</span>
+                    <span class="mono-tag-pill">DAX</span>
+                    <span class="mono-tag-pill">Geospatial</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">Multi-year road safety &amp; severity analytics across 1.4M+ traffic records.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
+            </div>
+
+            <div class="archive-row" data-key="amazon" data-category="dashboards" tabindex="0" role="button"
+              onmouseenter="previewArchiveProject('amazon', this)" onfocus="previewArchiveProject('amazon', this)"
+              onclick="openProjectModal('amazon')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">Amazon Store Sales Dashboard</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">Power BI</span>
+                    <span class="mono-tag-pill">DAX</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">E-commerce revenue, segment &amp; margin tracking across 1.57M sales and 3K+ orders.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
+            </div>
+
+            <div class="archive-row" data-key="bike-buyers" data-category="dashboards" tabindex="0" role="button"
+              onmouseenter="previewArchiveProject('bike-buyers', this)"
+              onfocus="previewArchiveProject('bike-buyers', this)" onclick="openProjectModal('bike-buyers')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">Bike Buyers Analysis Dashboard</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">Microsoft Excel</span>
+                    <span class="mono-tag-pill">Pivot Tables</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">Customer demographics &amp; buyer behavior modeled with dynamic Pivot slicers.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
+            </div>
+
+            <div class="archive-row" data-key="water" data-category="hardware" tabindex="0" role="button"
+              onmouseenter="previewArchiveProject('water', this)" onfocus="previewArchiveProject('water', this)"
+              onclick="openProjectModal('water')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">Water Quality Monitoring System (Rural Communities)</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">Arduino UNO</span>
+                    <span class="mono-tag-pill">Sensors</span>
+                    <span class="mono-tag-pill">16x2 LCD</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">Demo Video &amp; Report included · Real-time pH, turbidity &amp; TDS sensor telemetry.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
+            </div>
+
+            <div class="archive-row" data-key="roff" data-category="hardware" tabindex="0" role="button"
+              onmouseenter="previewArchiveProject('roff', this)" onfocus="previewArchiveProject('roff', this)"
+              onclick="openProjectModal('roff')">
+              <div>
+                <div class="archive-row-top">
+                  <span class="archive-row-title">Reutilization of Fossil Fuels</span>
+                  <div class="archive-row-tags">
+                    <span class="mono-tag-pill">Research</span>
+                    <span class="mono-tag-pill">Chemistry &amp; Sustainability</span>
+                  </div>
+                </div>
+                <p class="archive-row-summary">NCSC 2020 · State Rank 5 · Exhaust carbon particulate capture &amp; ink synthesis.</p>
+              </div>
+              <span class="archive-row-trigger">→</span>
+            </div>
           </div>
 
-          <div class="honor-row" data-category="scholarships">
-            <div>
-              <div class="honor-title">Eastman PowerUp Scholar</div>
-              <div class="honor-desc">1 of 32 students selected from 10,000+ applicants nationwide (Top 0.3%)</div>
-            </div>
-            <div class="honor-org">Eastman Chemical · 2026–27</div>
-            <span class="honor-pill emerald">Top 0.3%</span>
-          </div>
+          <!-- Right Column: Sticky Image Preview Panel -->
+          <div class="archive-preview-col">
+            <div class="archive-preview-card">
+              <div class="archive-preview-header">
+                <span class="preview-badge-pill bg-emerald" id="archivePreviewBadge">Rank 29</span>
+                <span class="mono-tag-pill" id="archivePreviewMeta">AUG – SEP 2026</span>
+              </div>
 
-          <div class="honor-row" data-category="scholarships">
-            <div>
-              <div class="honor-title">Institute Rank 1 Honor</div>
-              <div class="honor-desc">Department of Electronics &amp; Telecommunication Engineering (9.84 CGPA)</div>
-            </div>
-            <div class="honor-org">MITS Gwalior · 2024–26</div>
-            <span class="honor-pill coral">Rank 1 · 9.84 CGPA</span>
-          </div>
+              <div class="archive-preview-img-box">
+                <img id="archivePreviewImg" src="Files/Project Img/ksp-dashboard.png"
+                  alt="KSP Crime Intelligence Platform">
+              </div>
 
-          <div class="honor-row" data-category="scholarships">
-            <div>
-              <div class="honor-title">NPTEL Top 1% Achiever</div>
-              <div class="honor-desc">Digital Image Processing (Score: 87%, Elite + Silver Certification)</div>
-            </div>
-            <div class="honor-org">IIT Madras / NPTEL</div>
-            <span class="honor-pill ochre">Top 1%</span>
-          </div>
+              <div>
+                <h3 class="archive-preview-title" id="archivePreviewTitle">KSP Crime Intelligence Platform</h3>
+                <p class="archive-preview-desc" id="archivePreviewDesc">
+                  Rank 29 Finalist · AI crime intelligence with geospatial maps and officer dashboards.
+                </p>
+              </div>
 
-          <div class="honor-row" data-category="hackathons">
-            <div>
-              <div class="honor-title">Ujjain Simhastha Hackathon Finalist</div>
-              <div class="honor-desc">Top 22 of 1,800+ competing teams nationwide</div>
-            </div>
-            <div class="honor-org">Govt. of Madhya Pradesh</div>
-            <span class="honor-pill emerald">National Finalist</span>
-          </div>
+              <div class="system-tags-row" id="archivePreviewTags" style="margin-bottom: 0;">
+                <span class="mono-tag-pill">Power BI</span>
+                <span class="mono-tag-pill">Python</span>
+                <span class="mono-tag-pill">Geospatial</span>
+              </div>
 
-          <div class="honor-row" data-category="hackathons">
-            <div>
-              <div class="honor-title">KSP Datathon &amp; MANIT Bhopal</div>
-              <div class="honor-desc">Rank 29 | Top 19 Finalist Teams | 2nd in Problem Statement</div>
+              <div>
+                <button type="button" class="btn-pill-dark" id="archivePreviewBtn"
+                  onclick="openProjectModal('ksp')" style="width: 100%; justify-content: center;">
+                  View Case Study →
+                </button>
+              </div>
             </div>
-            <div class="honor-org">KSP / MANIT · 2026</div>
-            <span class="honor-pill coral">Rank 29</span>
-          </div>
-
-          <div class="honor-row" data-category="bi">
-            <div>
-              <div class="honor-title">1st Place — Dashboard Masters</div>
-              <div class="honor-desc">Dashboard Masters Competition Winner, TechnoSapiens 2K26</div>
-            </div>
-            <div class="honor-org">IITM Janakpuri, Delhi</div>
-            <span class="honor-pill emerald">1st Place</span>
-          </div>
-
-          <div class="honor-row" data-category="bi">
-            <div>
-              <div class="honor-title">1st Place — DATAVIZ &amp; Dashboard Dojo</div>
-              <div class="honor-desc">Power BI &amp; Data Visualization Championship Winner</div>
-            </div>
-            <div class="honor-org">MITS Gwalior</div>
-            <span class="honor-pill emerald">1st Place</span>
           </div>
         </div>
       </div>
@@ -546,119 +839,146 @@
     </section>
 
     <!-- ==========================================================================
-         TOOLKIT (4-COLUMN MATRIX)
+         /02 HONORS, SCHOLARSHIPS & CREDENTIALS
          ========================================================================== -->
-    <section class="editorial-section" id="toolkit">
+    <section class="editorial-section" id="honors">
       <div class="container">
-        <h2 class="section-index-heading" style="margin-bottom: 22px;">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <rect x="2" y="2" width="7" height="7" rx="2" fill="#249E5A" />
-            <rect x="11" y="2" width="7" height="7" rx="2" fill="#F2A900" />
-            <rect x="2" y="11" width="7" height="7" rx="2" fill="#E85D2A" />
-            <circle cx="14.5" cy="14.5" r="3.5" fill="currentColor" />
+        <h2 class="section-index-heading" style="margin-bottom: 20px;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2V22M2 12H22M4.9 4.9L19.1 19.1M19.1 4.9L4.9 19.1" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" />
           </svg>
-          <span>TOOLKIT</span>
+          <span>RECOGNITION &amp; HONORS</span>
         </h2>
 
-        <div class="toolkit-grid-4">
-          <!-- Column 1: Analytics & BI -->
-          <div class="toolkit-card">
-            <h3 class="toolkit-card-head">ANALYTICS &amp; BI</h3>
-            <div class="toolkit-list">
-              <div class="toolkit-item">
-                <span class="toolkit-name">Power BI</span>
-                <span class="toolkit-level">ADVANCED</span>
+        <div class="honors-filter-bar" role="tablist" aria-label="Filter honors by category">
+          <button class="filter-pill-btn active" onclick="filterHonors('all', this)">All</button>
+          <button class="filter-pill-btn" onclick="filterHonors('hackathons', this)">Hackathons</button>
+          <button class="filter-pill-btn" onclick="filterHonors('bi', this)">BI Contests</button>
+        </div>
+
+        <div class="honors-ledger-box">
+          <div class="honor-row" data-category="scholarships">
+            <div>
+              <div class="honor-title">Reliance Foundation UG Scholar</div>
+              <div class="honor-desc">Selected among 5,000 recipients from 125,000+ applicants nationwide</div>
+            </div>
+            <div class="honor-org">National · 2025</div>
+            <span class="honor-pill ochre">Scholarship · Top 4%</span>
+          </div>
+
+          <div class="honor-row" data-category="scholarships">
+            <div>
+              <div class="honor-title">Eastman PowerUp Scholar</div>
+              <div class="honor-desc">1 of 32 students selected from 10,000+ applicants nationwide (Top 0.3%)</div>
+            </div>
+            <div class="honor-org">Eastman Chemical · 2026–27</div>
+            <span class="honor-pill emerald">Top 0.3%</span>
+          </div>
+
+          <div class="honor-row" data-category="scholarships">
+            <div>
+              <div class="honor-title">Institute Rank 1 Honor</div>
+              <div class="honor-desc">Department of Electronics &amp; Telecommunication Engineering (9.84 CGPA)</div>
+            </div>
+            <div class="honor-org">MITS Gwalior · 2024–26</div>
+            <span class="honor-pill coral">Rank 1 · 9.84 CGPA</span>
+          </div>
+
+          <div class="honor-row" data-category="scholarships">
+            <div>
+              <div class="honor-title">NPTEL Top 1% Achiever</div>
+              <div class="honor-desc">Digital Image Processing (Score: 87%, Elite + Silver Certification)</div>
+            </div>
+            <div class="honor-org">IIT Madras / NPTEL</div>
+            <span class="honor-pill ochre">Top 1%</span>
+          </div>
+
+          <div class="honor-row" data-category="hackathons">
+            <div>
+              <div class="honor-title">Ujjain Simhastha Hackathon Finalist</div>
+              <div class="honor-desc">Top 22 of 1,800+ competing teams nationwide</div>
+            </div>
+            <div class="honor-org">Govt. of Madhya Pradesh</div>
+            <span class="honor-pill emerald">National Finalist</span>
+          </div>
+
+          <div class="honor-row" data-category="hackathons">
+            <div>
+              <div class="honor-title">KSP Datathon &amp; MANIT Bhopal</div>
+              <div class="honor-desc">Rank 29 | Top 19 Finalist Teams | 2nd in Problem Statement</div>
+            </div>
+            <div class="honor-org">KSP / MANIT · 2026</div>
+            <span class="honor-pill coral">Rank 29</span>
+          </div>
+
+          <div class="honor-row" data-category="bi">
+            <div>
+              <div class="honor-title">1st Place — Dashboard Masters</div>
+              <div class="honor-desc">Dashboard Masters Competition Winner, TechnoSapiens 2K26</div>
+            </div>
+            <div class="honor-org">IITM Janakpuri, Delhi</div>
+            <span class="honor-pill emerald">1st Place</span>
+          </div>
+
+          <div class="honor-row" data-category="bi">
+            <div>
+              <div class="honor-title">1st Place — DATAVIZ &amp; Dashboard Dojo</div>
+              <div class="honor-desc">Power BI &amp; Data Visualization Championship Winner</div>
+            </div>
+            <div class="honor-org">MITS Gwalior</div>
+            <span class="honor-pill emerald">1st Place</span>
+          </div>
+        </div>
+
+        <!-- Credential Subsection -->
+        <div class="credential-subsection">
+          <h3 class="section-index-heading" style="margin-bottom: 20px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2V22M2 12H22M4.9 4.9L19.1 19.1M19.1 4.9L4.9 19.1" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" />
+            </svg>
+            <span>CREDENTIAL</span>
+          </h3>
+
+          <div class="credential-grid-4">
+            <div class="credential-thumb-card" role="button" tabindex="0"
+              aria-label="Inspect Aarunya 2025 1st Position Certificate" onclick="openProjectModal('cert-aarunya')">
+              <div class="credential-thumb-frame">
+                <img src="Files/Certificates/IMG-20250804-WA0019.jpg"
+                  alt="Aarunya 2025 Certificate of Achievement — 1st Position" loading="lazy">
               </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">SQL (PostgreSQL/MySQL)</span>
-                <span class="toolkit-level">ADVANCED</span>
+            </div>
+
+            <div class="credential-thumb-card" role="button" tabindex="0"
+              aria-label="Inspect TechnoSapiens 2K26 Dashboard Masters 1st Position Certificate"
+              onclick="openProjectModal('cert-technosapiens')">
+              <div class="credential-thumb-frame">
+                <img src="Files/Certificates/IMG-202603-04-WA0002.jpeg"
+                  alt="TechnoSapiens 2K26 Dashboard Masters 1st Position Certificate" loading="lazy">
               </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">MS Excel (VBA/Formulas)</span>
-                <span class="toolkit-level">EXPERT</span>
+            </div>
+
+            <div class="credential-thumb-card" role="button" tabindex="0"
+              aria-label="Inspect Ujjain Mahakumbh Hackathon Certificate" onclick="openProjectModal('cert-ujjain')">
+              <div class="credential-thumb-frame">
+                <img src="Files/Certificates/IMG-20251009-WA0001.jpg"
+                  alt="Ujjain Mahakumbh Hackathon Certificate of Appreciation" loading="lazy">
               </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">Advanced DAX</span>
-                <span class="toolkit-level">ADVANCED</span>
-              </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">Power Query &amp; M</span>
-                <span class="toolkit-level">ADVANCED</span>
+            </div>
+
+            <div class="credential-thumb-card" role="button" tabindex="0"
+              aria-label="Inspect Swatantra 2K23 Certificate of Excellence"
+              onclick="openProjectModal('cert-excellence')">
+              <div class="credential-thumb-frame">
+                <img src="Files/Certificates/IMG-20250804-WA0007.jpg"
+                  alt="Certificate of Excellence — 1st Place Swatantra 2K23" loading="lazy">
               </div>
             </div>
           </div>
 
-          <!-- Column 2: Programming & Data -->
-          <div class="toolkit-card">
-            <h3 class="toolkit-card-head">PROGRAMMING &amp; DATA</h3>
-            <div class="toolkit-list">
-              <div class="toolkit-item">
-                <span class="toolkit-name">Python</span>
-                <span class="toolkit-level">ADVANCED</span>
-              </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">Pandas &amp; DataFrames</span>
-                <span class="toolkit-level">EXPERT</span>
-              </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">NumPy</span>
-                <span class="toolkit-level">ADVANCED</span>
-              </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">Scikit-learn</span>
-                <span class="toolkit-level">INTERMEDIATE</span>
-              </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">Matplotlib &amp; Seaborn</span>
-                <span class="toolkit-level">ADVANCED</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Column 3: Creative & Visual -->
-          <div class="toolkit-card">
-            <h3 class="toolkit-card-head">CREATIVE &amp; VISUAL</h3>
-            <div class="toolkit-list">
-              <div class="toolkit-item">
-                <span class="toolkit-name">Figma (UI/UX)</span>
-                <span class="toolkit-level">ADVANCED</span>
-              </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">Canva</span>
-                <span class="toolkit-level">EXPERT</span>
-              </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">Executive Presentations</span>
-                <span class="toolkit-level">EXPERT</span>
-              </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">Data Storytelling</span>
-                <span class="toolkit-level">EXPERT</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Column 4: Systems & Dev -->
-          <div class="toolkit-card">
-            <h3 class="toolkit-card-head">SYSTEMS &amp; DEV</h3>
-            <div class="toolkit-list">
-              <div class="toolkit-item">
-                <span class="toolkit-name">Git &amp; GitHub</span>
-                <span class="toolkit-level">ADVANCED</span>
-              </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">Arduino &amp; IoT</span>
-                <span class="toolkit-level">ADVANCED</span>
-              </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">HTML5 &amp; CSS3</span>
-                <span class="toolkit-level">ADVANCED</span>
-              </div>
-              <div class="toolkit-item">
-                <span class="toolkit-name">Tailwind &amp; React</span>
-                <span class="toolkit-level">INTERMEDIATE</span>
-              </div>
-            </div>
+          <div class="credential-explore-wrap">
+            <a href="certificates.html" class="btn-pill-dark">EXPLORE ALL 25+ CERTIFICATIONS →</a>
           </div>
         </div>
       </div>
@@ -770,7 +1090,8 @@
       <h2 class="section-index-heading">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <circle cx="12" cy="12" r="5" fill="#E85D2A" />
-          <path d="M12 2V5M12 19V22M2 12H5M19 12H22M4.9 4.9L7.1 7.1M16.9 16.9L19.1 19.1M19.1 4.9L16.9 7.1M7.1 16.9L4.9 19.1"
+          <path
+            d="M12 2V5M12 19V22M2 12H5M19 12H22M4.9 4.9L7.1 7.1M16.9 16.9L19.1 19.1M19.1 4.9L16.9 7.1M7.1 16.9L4.9 19.1"
             stroke="#E85D2A" stroke-width="2.2" stroke-linecap="round" />
         </svg>
         <span>GET IN TOUCH</span>
@@ -778,7 +1099,7 @@
 
       <div class="contact-display-headline">LET'S BUILD CLEAR DATA SYSTEMS.</div>
 
-      <div class="contact-cards-3">
+      <div class="contact-cards-2">
         <!-- Email Inquiry -->
         <div class="flat-card">
           <div>
@@ -799,21 +1120,6 @@
               <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
             </svg>
           </button>
-        </div>
-
-        <!-- Phone & WhatsApp -->
-        <div class="flat-card">
-          <div>
-            <div class="contact-card-eyebrow">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
-              </svg>
-              <span>PHONE &amp; WHATSAPP</span>
-            </div>
-            <div class="contact-card-value">+91 6299317545</div>
-          </div>
-          <a href="tel:+916299317545" class="contact-inline-action">Direct Call / WhatsApp →</a>
         </div>
 
         <!-- Location & Mobility -->
@@ -838,15 +1144,6 @@
       <!-- Footer Bar -->
       <div class="site-footer-bar">
         <div>© 2026 Medhavi Agrawal · Data &amp; BI Engineer</div>
-
-        <div class="footer-center-links">
-          <a href="https://www.linkedin.com/in/medhavi-agrawal/" target="_blank" rel="noopener">[LinkedIn]</a>
-          <a href="https://github.com/m-agrawal09" target="_blank" rel="noopener">[GitHub]</a>
-          <a href="Files/Resume_Medhavi Agrawal [Nov 2026].pdf" target="_blank" rel="noopener">[Resume PDF]</a>
-          <a href="certificates.html">[Certificates]</a>
-          <a href="posters.html">[Designs]</a>
-        </div>
-
         <a href="#top" class="footer-top-link">Back to Top ↑</a>
       </div>
     </div>
@@ -855,15 +1152,21 @@
   <!-- ==========================================================================
        PROJECT DETAIL MODAL
        ========================================================================== -->
-  <div class="modal-backdrop" id="projectModalBackdrop" onclick="if(event.target.id==='projectModalBackdrop') closeProjectModal()">
+  <div class="modal-backdrop" id="projectModalBackdrop"
+    onclick="if(event.target.id==='projectModalBackdrop') closeProjectModal()">
     <div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle">
       <div class="modal-header-row">
         <div>
-          <span class="mono-tag-pill" id="modalProjectMeta" style="margin-bottom: 8px; display: inline-block;"></span>
+          <div class="modal-meta-row">
+            <span class="preview-badge-pill bg-emerald" id="modalProjectBadge" style="display: none;"></span>
+            <span class="mono-tag-pill" id="modalProjectMeta"></span>
+          </div>
           <h3 class="system-card-title" id="modalProjectTitle" style="font-size: 1.35rem; margin-bottom: 0;"></h3>
         </div>
         <button class="modal-close-pill" onclick="closeProjectModal()">CLOSE ✕</button>
       </div>
+
+      <div class="system-tags-row" id="modalProjectTags" style="margin-bottom: 16px;"></div>
 
       <div class="modal-img-stage">
         <img id="modalProjectImg" src="" alt="Project Preview">
@@ -871,7 +1174,20 @@
 
       <p class="system-card-desc" id="modalProjectDesc" style="font-size: 0.96rem; margin-bottom: 16px;"></p>
 
-      <div class="system-tags-row" id="modalProjectTags" style="margin-bottom: 20px;"></div>
+      <div class="modal-case-blocks" id="modalCaseBlocks" style="display: none;">
+        <div class="modal-case-block">
+          <div class="modal-case-label">Context / Problem</div>
+          <p class="modal-case-text" id="modalProjectContext"></p>
+        </div>
+        <div class="modal-case-block">
+          <div class="modal-case-label">What I Built / Methodology</div>
+          <p class="modal-case-text" id="modalProjectMethodology"></p>
+        </div>
+        <div class="modal-case-block">
+          <div class="modal-case-label">Key Outcome</div>
+          <p class="modal-case-text" id="modalProjectOutcome"></p>
+        </div>
+      </div>
 
       <div style="display: flex; gap: 12px; flex-wrap: wrap;" id="modalProjectActions"></div>
     </div>
@@ -959,63 +1275,305 @@
     // 5. Project Detail Modal Data & Controller
     const PROJECTS_DATA = {
       ksp: {
-        meta: 'AUG – SEP 2026 · KARNATAKA STATE POLICE DATATHON (RANK 29)',
-        title: 'KSP Crime Intelligence Platform',
+        badge: 'Rank 29',
+        badgeClass: 'bg-emerald',
+        meta: 'AUG – SEP 2026 · KARNATAKA STATE POLICE DATATHON',
+        title: 'KSP Crime Intelligence',
         img: 'Files/Project Img/ksp-dashboard.png',
-        desc: 'Built an AI-powered crime intelligence platform for Karnataka State Police featuring geospatial crime hotspot maps, officer workload dashboards, temporal forecasting, and a bilingual (Kannada/English) AI insights layer for decision-ready reports.',
-        tags: ['React', 'Zoho Catalyst', 'Power BI', 'Python', 'Geospatial Maps'],
-        actionHref: 'https://ksp-crime-intelligence-50044050041.development.catalystappsail.in/#/',
-        actionLabel: 'Open Live Deployment ↗',
-        isDownload: false
+        tags: ['Power BI', 'Python', 'Geospatial', 'React', 'Zoho Catalyst'],
+        context: 'Law enforcement agencies manage high-volume, multivariable FIR and incident records across police jurisdictions, making rapid hotspot isolation and patrol scheduling difficult.',
+        methodology: 'Built an AI-powered crime intelligence platform featuring geospatial crime hotspot maps, officer workload dashboards, temporal trend forecasting, and a bilingual (Kannada/English) AI insights layer via React and Zoho Catalyst.',
+        outcome: 'Ranked 29th nationally at the Karnataka State Police Datathon 2026 across 7 police ranges, converting raw crime telemetry into decision-ready field intelligence reports.',
+        actions: [
+          {
+            href: 'https://ksp-crime-intelligence-50044050041.development.catalystappsail.in/#/',
+            label: 'Live App / Case Notes ↗',
+            primary: true,
+            download: false
+          },
+          {
+            href: 'https://github.com/m-agrawal09',
+            label: 'GitHub ↗',
+            primary: false,
+            download: false
+          }
+        ]
       },
       gullak: {
+        badge: 'IoT & AI',
+        badgeClass: 'bg-ochre',
         meta: 'OCT 2026 · FINTECH ANALYTICS & HARDWARE 2FA',
-        title: 'Smart Gullak: AI Personal Finance Assistant',
+        title: 'Smart Gullak: AI Finance',
         img: 'Files/Project Img/Dashboard.jpg',
-        desc: 'Built an AI-powered personal finance assistant with transaction processing, affordability forecasting, and AI-assisted insights using React, Vite, Tailwind CSS, Recharts, and FastAPI. Integrated hardware two-factor authentication using an ESP32 and RC522 RFID reader.',
-        tags: ['React & Vite', 'Tailwind CSS', 'Recharts', 'Python FastAPI', 'ESP32 + RC522 RFID'],
-        actionHref: 'https://github.com/m-agrawal09',
-        actionLabel: 'View on GitHub ↗',
-        isDownload: false
+        tags: ['FastAPI', 'ESP32', 'RFID 2FA', 'React & Vite', 'Recharts', 'Tailwind CSS'],
+        context: 'Personal finance tools often separate expense forecasting from hardware-level access control for safeguarding personal savings.',
+        methodology: 'Built an AI personal finance assistant with transaction processing, affordability forecasting, and interactive Recharts analytics backed by Python FastAPI, while owning frontend UX and ESP32 + RC522 RFID physical two-factor authentication.',
+        outcome: 'Delivered live expense analytics paired with physical RFID hardware authentication in a unified full-stack IoT & AI prototype.',
+        actions: [
+          {
+            href: 'https://youtu.be/sH9E5jp9Z38?si=yFtF7n8TXwpW9shT',
+            label: 'Demo Video ↗',
+            primary: true,
+            download: false
+          },
+          {
+            href: 'https://github.com/m-agrawal09',
+            label: 'GitHub ↗',
+            primary: false,
+            download: false
+          }
+        ]
+      },
+      automotive: {
+        badge: '1st Place · 60-Min Sprint',
+        badgeClass: 'bg-emerald',
+        meta: 'FEB 2026 · DASHBOARD MASTERS (TECHNOSAPIENS 2K26)',
+        title: 'Automotive Sales & Margin BI',
+        img: 'Files/Project Img/Car Sales.jpg',
+        tags: ['Power BI', 'Power Query', 'DAX', 'Star Schema', 'Excel'],
+        context: 'Dealership groups lacked immediate consolidated visibility into manufacturer engine power rankings, fuel-type splits, transmission trends, and pricing across multi-city inventory.',
+        methodology: 'Built an executive Power BI report (Shree Balaji Car Sales, 1988–2022) in a live 60-minute competition sprint using Power Query transformations and custom DAX measures covering 33 companies, 17 color variants, and 77 cities.',
+        outcome: 'Won 1st Place at the Dashboard Masters Competition (IITM Janakpuri, New Delhi), surfacing Diesel (50.95%) vs Petrol (45.75%) demand, Manual (55.03%) share, and top engine power makes (Toyota 2.31K cc, BMW 2.25K cc).',
+        actions: [
+          {
+            href: 'https://www.linkedin.com/posts/medhavi-agrawal_dashboardmasters-powerbi-dataanalytics-activity-7424660476350881792-hOgH?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFKDmTkBufb1bu0V2vMZAPX8Kt0ZWOh_hAQ',
+            label: 'Report / Case Notes ↗',
+            primary: true,
+            download: false
+          },
+          {
+            href: 'Files/Car_Details.csv',
+            label: 'Dataset (CSV) ↓',
+            primary: false,
+            download: true
+          }
+        ]
       },
       road: {
+        badge: 'Safety Analytics',
+        badgeClass: 'bg-coral',
         meta: 'DEC 2025 · NATIONAL ROAD SAFETY ANALYTICS',
-        title: 'Road Accident Analysis & Safety Forensics',
+        title: 'Road Accident Forensics',
         img: 'Files/Project Img/Road Accidents.png',
-        desc: 'Built a multi-page Power BI dashboard with relational star-schema modeling, advanced DAX measures, and geospatial hotspot analysis to convert 1.4M+ nationwide accident records into actionable road safety insights.',
         tags: ['Power BI', 'Advanced DAX', 'Power Query', 'Star Schema', '1.4M+ Records'],
-        actionHref: 'Files/accident_prediction_india.csv',
-        actionLabel: 'Download Dataset (CSV) ↓',
-        isDownload: true
+        context: 'Traffic safety planners required clear statistical visibility into high-fatality classifications, temporal peak clusters, and weather-risk patterns across large-scale nationwide records.',
+        methodology: 'Normalized nationwide accident telemetry with Power Query, engineered relational star-schema modeling and DAX measures, and built geospatial hotspot views in a multi-page Power BI report.',
+        outcome: 'Converted 1.4M+ nationwide road accident records into interactive safety diagnostics and regional risk insights.',
+        actions: [
+          {
+            href: 'https://github.com/m-agrawal09/Road-Safety-Accident-Analysis-India',
+            label: 'GitHub Repo ↗',
+            primary: true,
+            download: false
+          },
+          {
+            href: 'Files/accident_prediction_india.csv',
+            label: 'Dataset (CSV) ↓',
+            primary: false,
+            download: true
+          }
+        ]
       },
       ipl: {
+        badge: 'BI & DAX',
+        badgeClass: 'bg-ochre',
         meta: 'JAN 2026 · SPORTS ANALYTICS & BI',
-        title: 'IPL Mega Auction Analytics Dashboard',
+        title: 'IPL Mega Auction Analytics',
         img: 'Files/Project Img/IPL Dashboard.png',
-        desc: 'Built an interactive Power BI dashboard with advanced DAX and search-driven analytics to evaluate IPL mega auction spending, team composition, purse efficiency, and player performance.',
         tags: ['Power BI', 'Advanced DAX', 'Search Analytics', 'Excel'],
-        actionHref: 'Files/IPL Dataset Final.xlsx',
-        actionLabel: 'Download Dataset (XLSX) ↓',
-        isDownload: true
+        context: 'Evaluating franchise auction strategy across purse limits, squad balance, and player valuations requires responsive multi-criteria comparison.',
+        methodology: 'Designed an interactive Power BI dashboard with search-driven player filtering, DAX spend-efficiency metrics, and franchise composition views over structured auction records.',
+        outcome: 'Delivered instant visibility into team purse utilization and role valuation trends, directly informing MITS Career Catalyst Club’s first IPL Auction Simulation.',
+        actions: [
+          {
+            href: 'https://github.com/m-agrawal09/MITS-IPL-Mega-Auction-2026-Dashboard',
+            label: 'GitHub Repo ↗',
+            primary: true,
+            download: false
+          },
+          {
+            href: 'Files/IPL Dataset Final.xlsx',
+            label: 'Dataset (XLSX) ↓',
+            primary: false,
+            download: true
+          }
+        ]
       },
       ap: {
+        badge: 'Geo Analytics',
+        badgeClass: 'bg-emerald',
         meta: 'JAN 2026 · ELECTORAL DATA TELEMETRY',
         title: 'Andhra Pradesh Assembly Election Analytics',
         img: 'Files/Project Img/AP Election.png',
-        desc: 'Developed an interactive Power BI dashboard with DAX-driven geo maps to analyze vote share, victory margins, and constituency-level results across the 2024 election.',
         tags: ['Power BI', 'DAX Geo Maps', 'Electoral Analysis'],
-        actionHref: 'Files/APelections.csv',
-        actionLabel: 'Download Dataset (CSV) ↓',
-        isDownload: true
+        context: 'Analyzing constituency-level swings, vote-share margins, and regional party dominance across 2024 election outcomes requires spatial granularity.',
+        methodology: 'Built an interactive Power BI dashboard integrating DAX-driven geographic maps with vote-share and victory-margin breakdowns across constituencies.',
+        outcome: 'Provided clear visual exploration of constituency results, winning margins, and vote-share distributions across the 2024 Assembly election.',
+        actions: [
+          {
+            href: 'https://github.com/m-agrawal09/Andhra-Pradesh-Assembly-Election-2024-Analysis',
+            label: 'GitHub Repo ↗',
+            primary: true,
+            download: false
+          },
+          {
+            href: 'Files/APelections.csv',
+            label: 'Dataset (CSV) ↓',
+            primary: false,
+            download: true
+          }
+        ]
       },
       water: {
-        meta: 'EMBEDDED IOT · SENSOR FUSION TELEMETRY',
-        title: 'Autonomous Water Quality Monitoring System',
+        badge: 'Hardware IoT · Video & Report',
+        badgeClass: 'bg-coral',
+        meta: 'ARDUINO UNO · 16x2 LCD · SENSOR FUSION',
+        title: 'Water Quality Monitoring System (Rural Communities)',
         img: 'Files/Project Img/Water Quality Monitoring.jpg',
-        desc: 'Arduino microcontroller integration with multi-parameter sensor arrays measuring pH, turbidity, and dissolved solids with automated threshold alerts.',
-        tags: ['Arduino', 'Sensor Fusion', 'IoT Telemetry'],
-        actionHref: 'Files/Report_Water Quality Monitoring.pdf',
-        actionLabel: 'View Technical Report (PDF) ↗',
+        tags: ['Arduino UNO', 'Sensors', '16x2 LCD', 'Embedded IoT'],
+        summary: 'Demo Video & Report included · Real-time pH, turbidity & TDS sensor telemetry.',
+        context: 'Rural water sources often lack affordable real-time monitoring to detect unsafe TDS, turbidity, pH drift, and temperature spikes before consumption.',
+        methodology: 'Built an Arduino UNO-based embedded system integrating TDS, turbidity, pH, and temperature sensors with real-time readout on a 16x2 LCD display and threshold alert logic.',
+        outcome: 'Delivered a working low-cost community field prototype documented with a live demonstration video and full engineering report.',
+        actions: [
+          {
+            href: 'https://drive.google.com/file/d/1vg2pMWfwMgP2_pNlRC5I-Y7WTNnRSiyo/view?usp=drivesdk',
+            label: 'Demo Video ↗',
+            primary: true,
+            download: false
+          },
+          {
+            href: 'Files/Report_Water Quality Monitoring.pdf',
+            label: 'Report / Case Notes (PDF) ↗',
+            primary: false,
+            download: false
+          }
+        ]
+      },
+      'india-election': {
+        badge: '543 Constituencies · 2024',
+        badgeClass: 'bg-emerald',
+        meta: 'POWER BI · DAX · ELECTORAL ANALYTICS',
+        title: 'India General Elections 2024 Analytics Dashboard',
+        img: 'Files/Project Img/india-election-preview.svg',
+        tags: ['Power BI', 'DAX', 'Data Modeling', 'Electoral Trends'],
+        summary: 'Constituency, vote share & regional trends across parliamentary seats.',
+        context: 'Analyzing nationwide Lok Sabha election performance requires consolidating constituency results, party alliances, and state-level vote shares into a unified interactive model.',
+        methodology: 'Engineered a Power BI analytical model with custom DAX vote-share calculations, regional drill-downs, and constituency seat swing metrics.',
+        outcome: 'Surfaced national and state-level party vote share, constituency competitiveness, and regional performance trends in a clean interactive dashboard.',
+        actions: [
+          {
+            href: 'https://github.com/m-agrawal09',
+            label: 'GitHub ↗',
+            primary: true,
+            download: false
+          }
+        ]
+      },
+      amazon: {
+        badge: '1.57M Sales · 3K+ Orders',
+        badgeClass: 'bg-ochre',
+        meta: 'POWER BI · DAX · E-COMMERCE ANALYTICS',
+        title: 'Amazon Store Sales Dashboard',
+        img: 'Files/Project Img/Amazon Sales.png',
+        tags: ['Power BI', 'DAX', 'E-Commerce', 'Time-Series'],
+        summary: 'E-commerce revenue, segment & margin tracking across 1.57M sales and 3K+ orders.',
+        context: 'E-commerce operations needed clear visibility into shipping mode preferences, consumer segment profitability, payment channels, and return rates across US regions.',
+        methodology: 'Built a Power BI dashboard analyzing 1.57M sales, 175.26K profit, 3.003K orders, and 22K units sold across Ship Mode, Segment, Payment Mode, Return Status, and Category margins.',
+        outcome: 'Identified Consumer segment lead (50.79%), Standard Class dominance (58.48%), low return leakage (1.27%), and top revenue-generating product lines.',
+        actions: [
+          {
+            href: 'Files/Amazon Store Sales Data.xlsx - Sheet1 (1) - Copy.csv',
+            label: 'Dataset (CSV) ↓',
+            primary: true,
+            download: true
+          },
+          {
+            href: 'https://github.com/m-agrawal09',
+            label: 'GitHub ↗',
+            primary: false,
+            download: false
+          }
+        ]
+      },
+      'bike-buyers': {
+        badge: 'Excel & Pivot Tables',
+        badgeClass: 'bg-emerald',
+        meta: 'MICROSOFT EXCEL · DEMOGRAPHIC SEGMENTATION',
+        title: 'Bike Buyers Analysis Dashboard',
+        img: 'Files/Project Img/bike-buyers-preview.svg',
+        tags: ['Microsoft Excel', 'Pivot Tables', 'Slicers', 'Data Cleaning'],
+        summary: 'Customer demographics & buyer behavior modeled with dynamic Pivot slicers.',
+        context: 'Retail sales teams needed to understand which customer income brackets, commute distances, marital statuses, and age segments convert highest for bike purchases.',
+        methodology: 'Cleaned raw customer survey records in Microsoft Excel, standardized demographic buckets, and linked interactive Pivot Tables, charts, and slicers.',
+        outcome: 'Pinpointed high-conversion buyer segments across income tiers and commute distance bands for targeted marketing campaigns.',
+        actions: [
+          {
+            href: 'https://github.com/m-agrawal09',
+            label: 'GitHub ↗',
+            primary: true,
+            download: false
+          }
+        ]
+      },
+      roff: {
+        badge: 'NCSC 2020 · State Rank 5',
+        badgeClass: 'bg-ochre',
+        meta: 'CHEMISTRY & SUSTAINABILITY RESEARCH',
+        title: 'Reutilization of Fossil Fuels',
+        img: 'Files/Project Img/ROFF.jpg',
+        tags: ['Research', 'Chemistry & Sustainability', 'NCSC 2020', 'State Rank 5'],
+        summary: 'NCSC 2020 · State Rank 5 · Exhaust carbon particulate capture & ink synthesis.',
+        context: 'Vehicular and fossil-fuel exhaust releases hazardous unburnt carbon soot particulates that worsen air quality unless captured and repurposed.',
+        methodology: 'Investigated low-cost exhaust carbon filtration and chemical reutilization of collected soot particulates into usable ink and pigment formulations.',
+        outcome: 'Awarded State Rank 5 and selected for the National Children’s Science Congress (NCSC 2020), featured in regional press coverage.',
+        actions: [
+          {
+            href: 'Files/NCSC Presentation File.pdf',
+            label: 'Report / Presentation (PDF) ↗',
+            primary: true,
+            download: false
+          }
+        ]
+      },
+      'cert-aarunya': {
+        meta: 'MARCH 2025 · MITS GWALIOR AARUNYA',
+        title: 'Certificate of Achievement — 1st Position (IEEE Poster Presentation)',
+        img: 'Files/Certificates/IMG-20250804-WA0019.jpg',
+        desc: 'Awarded 1st Position in IEEE Poster Presentation at Aarunya, the Annual Festival of MITS Deemed University, Gwalior.',
+        tags: ['MITS Gwalior', '1st Position', 'Verified Credential'],
+        actionHref: 'certificates.html',
+        actionLabel: 'Explore All 25+ Certifications →',
+        isDownload: false
+      },
+      'cert-technosapiens': {
+        meta: 'FEBRUARY 2026 · IITM JANAKPURI, NEW DELHI',
+        title: 'TechnoSapiens 2K26 — 1st Position (Dashboard Masters)',
+        img: 'Files/Certificates/IMG-202603-04-WA0002.jpeg',
+        desc: 'Secured 1st Position in the Dashboard Masters Competition at Techno Sapiens 2026, organized by AIEC & Dept. of CS, IITM Janakpuri.',
+        tags: ['IITM Delhi', 'Dashboard Masters', '1st Place'],
+        actionHref: 'certificates.html',
+        actionLabel: 'Explore All 25+ Certifications →',
+        isDownload: false
+      },
+      'cert-ujjain': {
+        meta: 'OCTOBER 2025 · GOVT. OF MADHYA PRADESH',
+        title: 'Ujjain Mahakumbh Hackathon — National Finalist',
+        img: 'Files/Certificates/IMG-20251009-WA0001.jpg',
+        desc: 'National Tech Challenge Finalist (Top 22 of 1,800+ teams) organized by the Department of Science & Technology, Government of Madhya Pradesh.',
+        tags: ['Govt. of MP', 'National Finalist', 'Simhastha 2028'],
+        actionHref: 'certificates.html',
+        actionLabel: 'Explore All 25+ Certifications →',
+        isDownload: false
+      },
+      'cert-excellence': {
+        meta: 'STUDENTMITRA · YOUR DREAM INDIA INITIATIVE',
+        title: 'Certificate of Excellence — 1st Place (Swatantra 2K23)',
+        img: 'Files/Certificates/IMG-20250804-WA0007.jpg',
+        desc: 'Awarded Certificate of Excellence for securing First Place in Swatantra 2K23 under the Your Dream India initiative.',
+        tags: ['1st Place', 'Certificate of Excellence', 'Verified Credential'],
+        actionHref: 'certificates.html',
+        actionLabel: 'Explore All 25+ Certifications →',
         isDownload: false
       }
     };
@@ -1025,18 +1583,46 @@
       const backdrop = document.getElementById('projectModalBackdrop');
       if (!data || !backdrop) return;
 
+      const badgeEl = document.getElementById('modalProjectBadge');
+      if (data.badge) {
+        badgeEl.textContent = data.badge;
+        badgeEl.className = `preview-badge-pill ${data.badgeClass || 'bg-emerald'}`;
+        badgeEl.style.display = 'inline-flex';
+      } else {
+        badgeEl.style.display = 'none';
+      }
+
       document.getElementById('modalProjectMeta').textContent = data.meta;
       document.getElementById('modalProjectTitle').textContent = data.title;
       document.getElementById('modalProjectImg').src = data.img;
       document.getElementById('modalProjectImg').alt = data.title;
-      document.getElementById('modalProjectDesc').textContent = data.desc;
+
+      const descEl = document.getElementById('modalProjectDesc');
+      const caseBlocksEl = document.getElementById('modalCaseBlocks');
+      if (data.context && data.methodology && data.outcome) {
+        descEl.style.display = 'none';
+        caseBlocksEl.style.display = 'grid';
+        document.getElementById('modalProjectContext').textContent = data.context;
+        document.getElementById('modalProjectMethodology').textContent = data.methodology;
+        document.getElementById('modalProjectOutcome').textContent = data.outcome;
+      } else {
+        caseBlocksEl.style.display = 'none';
+        descEl.style.display = 'block';
+        descEl.textContent = data.desc || '';
+      }
 
       const tagsEl = document.getElementById('modalProjectTags');
       tagsEl.innerHTML = data.tags.map(t => `<span class="mono-tag-pill">${t}</span>`).join('');
 
       const actionsEl = document.getElementById('modalProjectActions');
-      const dlAttr = data.isDownload ? 'download' : 'target="_blank" rel="noopener"';
-      actionsEl.innerHTML = `<a href="${data.actionHref}" ${dlAttr} class="btn-pill-dark">${data.actionLabel}</a>`;
+      const actionList = data.actions || [
+        { href: data.actionHref, label: data.actionLabel, primary: true, download: data.isDownload }
+      ];
+      actionsEl.innerHTML = actionList.map(act => {
+        const cls = act.primary ? 'btn-pill-dark' : 'btn-pill-outline';
+        const attr = act.download ? 'download' : 'target="_blank" rel="noopener"';
+        return `<a href="${act.href}" ${attr} class="${cls}">${act.label}</a>`;
+      }).join('');
 
       backdrop.classList.add('active');
       document.body.style.overflow = 'hidden';
@@ -1050,7 +1636,7 @@
       }
     }
 
-    document.querySelectorAll('.system-card').forEach(card => {
+    document.querySelectorAll('.system-card, .credential-thumb-card, .archive-row').forEach(card => {
       card.addEventListener('keydown', e => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
@@ -1058,6 +1644,64 @@
         }
       });
     });
+
+    // 5b. Projects Archive Filter & Right-Side Image Preview
+    function previewArchiveProject(key, rowEl) {
+      const data = PROJECTS_DATA[key];
+      if (!data) return;
+
+      document.querySelectorAll('.archive-row').forEach(r => r.classList.remove('active-preview'));
+      if (rowEl) rowEl.classList.add('active-preview');
+
+      const badgeEl = document.getElementById('archivePreviewBadge');
+      const metaEl = document.getElementById('archivePreviewMeta');
+      const imgEl = document.getElementById('archivePreviewImg');
+      const titleEl = document.getElementById('archivePreviewTitle');
+      const descEl = document.getElementById('archivePreviewDesc');
+      const tagsEl = document.getElementById('archivePreviewTags');
+      const btnEl = document.getElementById('archivePreviewBtn');
+
+      if (badgeEl) {
+        badgeEl.textContent = data.badge || 'Project';
+        badgeEl.className = `preview-badge-pill ${data.badgeClass || 'bg-emerald'}`;
+      }
+      if (metaEl) metaEl.textContent = data.meta ? data.meta.split('·')[0].trim() : 'ARCHIVE';
+      if (imgEl) {
+        imgEl.src = data.img;
+        imgEl.alt = data.title;
+      }
+      if (titleEl) titleEl.textContent = data.title;
+      if (descEl) descEl.textContent = data.summary || (rowEl ? rowEl.querySelector('.archive-row-summary')?.textContent : '') || data.outcome;
+      if (tagsEl) {
+        tagsEl.innerHTML = (data.tags || []).slice(0, 4).map(t => `<span class="mono-tag-pill">${t}</span>`).join('');
+      }
+      if (btnEl) {
+        btnEl.setAttribute('onclick', `openProjectModal('${key}')`);
+      }
+    }
+
+    function filterArchive(category, btn) {
+      document.querySelectorAll('.archive-filter-bar .filter-pill-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+
+      const rows = Array.from(document.querySelectorAll('#archiveListCol .archive-row'));
+      let firstVisible = null;
+      let activeStillVisible = false;
+
+      rows.forEach(row => {
+        const cats = (row.dataset.category || '').split(/\s+/);
+        const show = category === 'all' || cats.includes(category);
+        row.classList.toggle('is-hidden', !show);
+        if (show) {
+          if (!firstVisible) firstVisible = row;
+          if (row.classList.contains('active-preview')) activeStillVisible = true;
+        }
+      });
+
+      if (!activeStillVisible && firstVisible) {
+        previewArchiveProject(firstVisible.dataset.key, firstVisible);
+      }
+    }
 
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape') closeProjectModal();
