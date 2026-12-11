@@ -328,7 +328,6 @@ button {
    ========================================================================== */
 .hero-section {
   padding: 54px 0 64px;
-  border-bottom: 1px solid var(--border-ink);
 }
 
 .hero-grid {
@@ -644,7 +643,6 @@ button {
    ========================================================================== */
 .editorial-section {
   padding: 58px 0;
-  border-bottom: 1px solid var(--border-ink);
 }
 
 .section-header-row {
